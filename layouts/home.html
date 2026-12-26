@@ -1,0 +1,41 @@
+{{ define "main" }}
+<div class="edu-shell">
+  <aside class="edu-side" aria-label="Temas">
+    <div class="edu-side-heading">EXPLORE</div>
+    <a class="edu-side-active" href="{{ "/" | relURL }}">Início</a>
+    {{ range (slice (dict "s" "filmes" "n" "Filmes") (dict "s" "series" "n" "Séries") (dict "s" "livros" "n" "Livros") (dict "s" "inteligencia-artificial" "n" "Inteligência artificial") (dict "s" "tecnologia" "n" "Tecnologia") (dict "s" "noticias" "n" "Notícias") (dict "s" "musica" "n" "Músicas") (dict "s" "vida-pessoal" "n" "Vida pessoal") (dict "s" "geral" "n" "Geral")) }}
+      <a href="{{ printf "temas/%s/" .s | relURL }}">{{ .n }}</a>
+    {{ end }}
+    <div class="edu-side-foot">Um espaço independente.<br>Sem um único assunto.</div>
+  </aside>
+  <main id="content" class="edu-main">
+    <header class="edu-intro">
+      <span class="edu-kicker"><span></span> CULTURA • TECNOLOGIA • COTIDIANO</span>
+      <h1>Ideias em<br><em>movimento.</em></h1>
+      <p>Um lugar para pensar, descobrir, compartilhar e escrever sobre tudo o que desperta curiosidade.</p>
+      <a class="edu-btn" href="{{ "blog/" | relURL }}">Explorar artigos <span>↗</span></a>
+    </header>
+    <section class="edu-feed">
+      <div class="edu-section-label"><h2>Últimas publicações</h2><a href="{{ "blog/" | relURL }}">Ver todas →</a></div>
+      {{ range first 6 (where site.RegularPages "Section" "blog") }}
+        <article class="edu-post">
+          <div class="edu-post-meta">{{ .Date.Format "02/01/2006" }}{{ if .Draft }} · PRÉVIA{{ end }}</div>
+          <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+          <p>{{ .Description | default .Summary }}</p>
+          <a class="edu-read" href="{{ .RelPermalink }}">Ler artigo →</a>
+        </article>
+      {{ else }}
+        <p class="edu-empty">Os primeiros artigos estão a caminho. Explore os temas e volte em breve.</p>
+      {{ end }}
+    </section>
+    <section class="edu-topics">
+      <div class="edu-section-label"><h2>Por assunto</h2><a href="{{ "temas/" | relURL }}">Todos os temas →</a></div>
+      <div class="edu-grid">
+      {{ range (slice (dict "s" "filmes" "n" "Filmes" "i" "01" "d" "Cinema e resenhas") (dict "s" "series" "n" "Séries" "i" "02" "d" "Histórias e opiniões") (dict "s" "livros" "n" "Livros" "i" "03" "d" "Leituras e ideias") (dict "s" "inteligencia-artificial" "n" "IA" "i" "04" "d" "Modelos e descobertas") (dict "s" "tecnologia" "n" "Tecnologia" "i" "05" "d" "Projetos e ferramentas") (dict "s" "noticias" "n" "Notícias" "i" "06" "d" "O mundo em pauta") (dict "s" "musica" "n" "Músicas" "i" "07" "d" "Sons e cultura") (dict "s" "vida-pessoal" "n" "Vida pessoal" "i" "08" "d" "Reflexões do cotidiano") (dict "s" "geral" "n" "Geral" "i" "09" "d" "Tudo que não cabe numa caixa")) }}
+        <a class="edu-card" href="{{ printf "temas/%s/" .s | relURL }}"><span class="edu-number">{{ .i }}</span><strong>{{ .n }} <span>↗</span></strong><small>{{ .d }}</small></a>
+      {{ end }}
+      </div>
+    </section>
+  </main>
+</div>
+{{ end }}

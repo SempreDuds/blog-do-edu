@@ -1,0 +1,57 @@
+baseURL: "https://sempreduds.github.io/blog-do-edu/"
+title: Blog do Edu
+theme: hextra
+languageCode: pt-br
+defaultContentLanguage: pt-br
+enableRobotsTXT: true
+taxonomies:
+  tag: tags
+  category: temas
+markup:
+  goldmark:
+    renderer:
+      unsafe: false
+  highlight:
+    noClasses: false
+menu:
+  main:
+    - name: Início
+      pageRef: /
+      weight: 1
+    - name: Artigos
+      pageRef: /blog
+      weight: 2
+    - name: Temas
+      pageRef: /temas
+      weight: 3
+    - name: Sobre
+      pageRef: /about
+      weight: 4
+    - name: Buscar
+      weight: 5
+      params:
+        type: search
+params:
+  description: "Um espaço para ideias, cultura, tecnologia e vida cotidiana."
+  navbar:
+    displayTitle: true
+    displayLogo: false
+  theme:
+    default: system
+    displayToggle: true
+  footer:
+    displayCopyright: false
+    displayPoweredBy: false
+  editURL:
+    enable: false
+  blog:
+    list:
+      displayTags: true
+      sortBy: date
+      sortOrder: desc
+      pagerSize: 12
+  search:
+    enable: true
+    type: flexsearch
+  favicon:
+    path: favicon.svg
