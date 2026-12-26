@@ -35,7 +35,7 @@ draft: true
 ```
 Escreva o texto abaixo do cabeçalho. Quando estiver pronto para tornar o texto público, altere `draft: true` para `draft: false`. A publicação exclui rascunhos.
 
-Temas disponíveis: filmes, series, livros, inteligencia-artificial, tecnologia, noticias, musica, vida-pessoal, geral.
+Temas disponíveis: filmes, series, livros, inteligencia-artificial, tecnologia, noticias, musica, esportes, vida-pessoal, geral.
 
 Para alterar o nome do site, edite `title` em hugo.yaml e `content/_index.md`.
 Para alterar a apresentação inicial e os cards, edite `layouts/home.html`.

@@ -1,0 +1,33 @@
+---
+title: "Você pode estar contando a história do samba pela metade"
+date: 2026-12-26T20:49:08-03:00
+description: "Muito antes de se tornar símbolo nacional, o samba já possuía raízes culturais profundas na Bahia."
+temas: ["musica"]
+tags: ["Samba","Cultura brasileira","História","Bahia","UNESCO"]
+image: "images/samba-historia-alem-do-rio.svg"
+draft: false
+---
+
+![Ilustração editorial: AS RAÍZES DO SAMBA](https://sempreduds.github.io/blog-do-edu/images/samba-historia-alem-do-rio.svg)
+
+Quando falamos de samba, muita gente imediatamente imagina o Rio de Janeiro, as escolas de samba e o Carnaval.
+
+Mas parte fundamental dessa história começa longe da Avenida Marquês de Sapucaí.
+
+Segundo a UNESCO, o samba de roda desenvolvido no Recôncavo Baiano possui raízes que remontam ao século XVII. A manifestação reúne elementos de música, dança e poesia, com forte influência das tradições afro-brasileiras.
+
+Migrantes levaram essas tradições ao Rio de Janeiro, onde influenciaram o desenvolvimento do samba urbano, posteriormente reconhecido como um dos grandes símbolos culturais do Brasil.
+
+## Uma tradição reconhecida mundialmente
+
+Em 2005, o samba de roda do Recôncavo Baiano recebeu reconhecimento internacional da UNESCO, sendo incorporado em 2008 à Lista Representativa do Patrimônio Cultural Imaterial da Humanidade.
+
+Isso não significa que todos os estilos de samba sejam iguais ou tenham uma única origem. O gênero passou por inúmeras transformações, incorporando experiências, comunidades e características regionais.
+
+É uma história construída por muitas gerações.
+
+**Fonte:** [UNESCO – Samba de Roda do Recôncavo da Bahia](https://ich.unesco.org/en/RL/samba-de-roda-of-the-recncavo-of-bahia-00101).
+
+## Minha opinião
+
+O brasileiro deveria conhecer mais a própria cultura antes de tratá-la como algo ultrapassado. Não é necessário gostar de todos os estilos musicais, mas entender de onde eles vieram muda completamente a maneira como enxergamos a música.

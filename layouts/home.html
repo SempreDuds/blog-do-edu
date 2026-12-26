@@ -1,6 +1,6 @@
 {{ define "main" }}
 {{ $posts := (where site.RegularPages "Section" "blog").ByDate.Reverse }}
-{{ $topics := slice (dict "s" "noticias" "n" "Notícias") (dict "s" "tecnologia" "n" "Tecnologia") (dict "s" "inteligencia-artificial" "n" "IA") (dict "s" "filmes" "n" "Filmes") (dict "s" "series" "n" "Séries") (dict "s" "livros" "n" "Livros") (dict "s" "musica" "n" "Músicas") (dict "s" "vida-pessoal" "n" "Vida pessoal") (dict "s" "geral" "n" "Geral") }}
+{{ $topics := slice (dict "s" "noticias" "n" "Notícias") (dict "s" "esportes" "n" "Esportes") (dict "s" "tecnologia" "n" "Tecnologia") (dict "s" "inteligencia-artificial" "n" "IA") (dict "s" "filmes" "n" "Filmes") (dict "s" "series" "n" "Séries") (dict "s" "livros" "n" "Livros") (dict "s" "musica" "n" "Músicas") (dict "s" "vida-pessoal" "n" "Vida pessoal") (dict "s" "geral" "n" "Geral") }}
 {{ partial "sidebar.html" (dict "context" . "disableSidebar" true "displayPlaceholder" false) }}
 <main id="content" class="journal">
   <header class="journal-masthead">
@@ -16,7 +16,7 @@
   <section class="journal-front" aria-label="Manchetes">
     {{ with index $posts 0 }}
     <article class="journal-lead">
-      <div class="journal-label">{{ if in .Params.temas "tecnologia" }}TECNOLOGIA · OPINIÃO{{ else if in .Params.temas "noticias" }}NOTÍCIAS{{ else }}EM DESTAQUE{{ end }}</div>
+      <div class="journal-label">{{ with .Params.temas }}{{ $slug := index . 0 }}{{ with site.GetPage (printf "/temas/%s" $slug) }}{{ upper .Title }}{{ else }}{{ upper $slug }}{{ end }}{{ else }}BLOG{{ end }}</div>
       <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
       <p class="journal-deck">{{ .Description | default .Summary }}</p>
       <div class="journal-meta">{{ .Date.Format "02/01/2006" }} · {{ .ReadingTime }} min de leitura</div>
@@ -30,7 +30,7 @@
       <h2 class="journal-column-title">Mais destaques</h2>
       {{ range first 4 (after 1 $posts) }}
       <article class="journal-brief">
-        <div class="journal-label">{{ if in .Params.temas "noticias" }}NOTÍCIAS{{ else if in .Params.temas "tecnologia" }}TECNOLOGIA{{ else }}BLOG{{ end }}</div>
+        <div class="journal-label">{{ with .Params.temas }}{{ $slug := index . 0 }}{{ with site.GetPage (printf "/temas/%s" $slug) }}{{ upper .Title }}{{ else }}{{ upper $slug }}{{ end }}{{ else }}BLOG{{ end }}</div>
         <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
         {{ $page := . }}{{ $thumb := .Params.image }}{{ if not $thumb }}{{ if in .Params.tags "Ponte Preta" }}{{ $thumb = "images/futebol-editorial.svg" }}{{ else if in .Params.temas "tecnologia" }}{{ $thumb = "images/computacao-editorial.svg" }}{{ end }}{{ end }}{{ with $thumb }}<a class="journal-thumb" href="{{ $page.RelPermalink }}" aria-label="{{ $page.Title }}"><img src="{{ . | relURL }}" alt="Ilustração editorial" width="800" height="420" loading="lazy"></a>{{ end }}
         <p>{{ .Description | default .Summary }}</p>

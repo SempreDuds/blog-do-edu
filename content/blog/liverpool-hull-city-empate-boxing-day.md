@@ -2,7 +2,7 @@
 title: "Liverpool perde chance de ouro: um empate que pode sair muito caro"
 date: 2026-12-26T19:50:21-03:00
 description: "Os Reds saíram na frente, mas sofreram o empate do Hull City e perderam terreno na disputa pelas primeiras posições."
-temas: ["noticias"]
+temas: ["esportes", "noticias"]
 tags: ["Premier League","Liverpool","Hull City","Futebol"]
 image: "images/hull-liverpool-boxing-day.svg"
 draft: false

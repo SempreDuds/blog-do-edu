@@ -2,7 +2,7 @@
 title: "Ponte Preta: crise financeira reacende debate sobre a SAF"
 date: 2026-12-26
 description: "Entenda o debate sobre a SAF, as votações de 2026 e os desafios da Macaca para 2027."
-temas: ["noticias"]
+temas: ["esportes", "noticias"]
 tags: ["Ponte Preta", "Futebol", "SAF"]
 draft: false
 ---

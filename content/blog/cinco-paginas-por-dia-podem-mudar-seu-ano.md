@@ -1,0 +1,39 @@
+---
+title: "Leia apenas 5 páginas por dia e veja o que acontece em um ano"
+date: 2026-12-26T20:49:00-03:00
+description: "Uma meta pequena pode render mais de 1.800 páginas lidas em 2027."
+temas: ["vida-pessoal"]
+tags: ["Livros","Hábitos","Disciplina","Metas","2027"]
+image: "images/cinco-paginas-por-dia-podem-mudar-seu-ano.svg"
+draft: false
+---
+
+![Ilustração editorial: 5 PÁGINAS POR DIA](https://sempreduds.github.io/blog-do-edu/images/cinco-paginas-por-dia-podem-mudar-seu-ano.svg)
+
+Todo começo de ano é praticamente igual: queremos ler mais livros, estudar, praticar exercícios, aprender um idioma e transformar nossa vida completamente. O problema é que, muitas vezes, tentamos mudar tudo ao mesmo tempo.
+
+E se começássemos com algo ridiculamente simples? Ler cinco páginas por dia.
+
+## Faça as contas
+
+Em 365 dias, cinco páginas diárias representam 1.825 páginas. Isso equivale a mais de seis livros de 300 páginas, sem exigir que você passe horas lendo diariamente.
+
+O segredo está em transformar uma ação pequena em uma rotina repetida.
+
+## E os famosos 21 dias?
+
+Existe a ideia popular de que qualquer hábito pode ser criado em 21 dias. Pesquisadores da University College London observaram, porém, que o tempo para uma atividade se tornar mais automática varia bastante entre pessoas e comportamentos.
+
+Em um estudo sobre formação de hábitos, o valor central estimado ficou em aproximadamente 66 dias, com grande variação individual. Não existe um prazo mágico.
+
+## Comece de um jeito fácil
+
+Escolha um livro interessante, deixe-o próximo da cama e estabeleça um momento fixo para a leitura. Pode ser depois do café ou antes de dormir. Se perder um dia, retome no seguinte.
+
+O objetivo não é transformar a leitura em uma obrigação desagradável. É criar espaço para ela na sua vida.
+
+**Fonte:** [University College London – Quanto tempo leva para formar um hábito?](https://blogs.ucl.ac.uk/bsh/tag/66-days/).
+
+## Minha opinião
+
+Prefiro uma meta pequena que realmente seja cumprida a uma meta gigantesca abandonada em fevereiro. Cinco páginas hoje já são melhores do que nenhuma.

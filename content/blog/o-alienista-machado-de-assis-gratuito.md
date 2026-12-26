@@ -1,0 +1,31 @@
+---
+title: "Este livro brasileiro de 1882 está disponível de graça e continua assustadoramente atual"
+date: 2026-12-26T20:49:07-03:00
+description: "O Alienista, de Machado de Assis, utiliza humor e ironia para discutir poder, ciência e os limites daquilo que consideramos normal."
+temas: ["livros"]
+tags: ["Machado de Assis","O Alienista","Literatura brasileira","Leitura","Domínio público"]
+image: "images/o-alienista-machado-de-assis-gratuito.svg"
+draft: false
+---
+
+![Ilustração editorial: UM CLÁSSICO INQUIETANTE](https://sempreduds.github.io/blog-do-edu/images/o-alienista-machado-de-assis-gratuito.svg)
+
+A ideia de começar a ler clássicos brasileiros pode parecer intimidante. Muita gente associa essas obras às provas escolares, à linguagem antiga ou às leituras obrigatórias. Mas existe um excelente ponto de partida: *O Alienista*, de Machado de Assis.
+
+A obra integrou a coletânea *Papéis Avulsos*, publicada em 1882, e acompanha o médico Simão Bacamarte em uma investigação sobre os limites entre a sanidade e a loucura.
+
+Sem revelar os acontecimentos da história, é possível dizer que Machado utiliza essa premissa para levantar questões que continuam relevantes mais de um século depois.
+
+## Quem tem autoridade para definir o que é normal?
+
+A narrativa permite refletir sobre o exercício do poder, a confiança depositada em especialistas e o comportamento das pessoas diante de figuras de autoridade.
+
+O humor e a ironia são elementos fundamentais da escrita de Machado de Assis. Por meio da ficção, o autor mostra como determinadas convicções podem se transformar em instrumentos de controle.
+
+E existe uma vantagem: você não precisa gastar dinheiro para conhecer a obra. O Ministério da Educação disponibiliza gratuitamente uma versão digital da coletânea.
+
+**Leia gratuitamente:** [Papéis Avulsos, no portal Machado de Assis do MEC](https://machado.mec.gov.br/obra-completa-lista/item/download/29_008edfdf58623bb13d27157722a7281e).
+
+## Minha opinião
+
+Ler não precisa ser uma obrigação complicada. Antes de gastar dinheiro comprando vários livros novos, vale a pena conhecer os clássicos que estão gratuitamente disponíveis. O Brasil produziu autores extraordinários, e deveríamos dar mais valor a isso.

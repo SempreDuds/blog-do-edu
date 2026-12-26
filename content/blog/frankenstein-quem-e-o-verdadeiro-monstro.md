@@ -1,0 +1,33 @@
+---
+title: "Você provavelmente chamou o personagem errado de Frankenstein a vida inteira"
+date: 2026-12-26T20:49:01-03:00
+description: "O romance de Mary Shelley é muito mais do que uma história de monstros. Conheça sua premissa sem spoilers."
+temas: ["livros"]
+tags: ["Mary Shelley","Frankenstein","Literatura","Ficção científica"]
+image: "images/frankenstein-quem-e-o-verdadeiro-monstro.svg"
+draft: false
+---
+
+![Ilustração editorial: QUEM É FRANKENSTEIN?](https://sempreduds.github.io/blog-do-edu/images/frankenstein-quem-e-o-verdadeiro-monstro.svg)
+
+Quando alguém diz Frankenstein, é provável que você pense imediatamente em uma criatura assustadora. Mas o nome pertence ao cientista que a criou: Victor Frankenstein.
+
+A criatura do romance de Mary Shelley não recebe um nome próprio. Essa confusão, que se tornou comum na cultura popular, revela como as adaptações podem transformar nossa relação com um clássico.
+
+## Uma história escrita em 1818
+
+Publicado originalmente em 1818, o romance acompanha um cientista fascinado pela possibilidade de criar vida. A experiência funciona, mas o protagonista se depara com consequências que não havia previsto.
+
+Sem revelar o final: a história é muito mais do que terror. Ao explorar a relação entre o criador e sua criação, Shelley levanta questões sobre abandono, responsabilidade e o que acontece quando a ambição científica ultrapassa a reflexão ética.
+
+## Por que ainda vale ler?
+
+Mais de dois séculos depois, o livro oferece uma discussão atual sobre o progresso tecnológico. O fato de sermos capazes de criar algo novo significa necessariamente que estamos preparados para lidar com essa criação?
+
+O texto original em inglês está disponível gratuitamente em domínio público.
+
+**Leia:** [Frankenstein, edição original de 1818 no Project Gutenberg](https://www.gutenberg.org/ebooks/41445). Veja também a [edição comentada para cientistas e engenheiros na Biblioteca do Congresso dos EUA](https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/66/80/13/2019668013/2019668013.pdf).
+
+## Minha opinião
+
+A humanidade vai continuar criando tecnologias extraordinárias. O desafio é assumir a responsabilidade pelas consequências delas. É por isso que uma história publicada há tanto tempo ainda parece conversar com o futuro.
