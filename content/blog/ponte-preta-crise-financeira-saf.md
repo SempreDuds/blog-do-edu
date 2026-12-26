@@ -25,6 +25,16 @@ A criação de uma SAF permanece uma possibilidade, mas não está aprovada. A c
 
 O desafio para 2027 será conciliar a recuperação financeira com a reconstrução esportiva e preservar a história de um dos clubes mais tradicionais do futebol brasileiro.
 
+### Minha opinião: ou a Ponte vira SAF, ou corre o risco de desaparecer
+
+Na minha opinião, a Ponte Preta chegou a um ponto em que a SAF deixou de ser apenas uma opção. É a última e única alternativa que considero viável para tirar o clube dessa situação.
+
+As pessoas precisam acordar. Não dá mais para tratar essa discussão como uma simples disputa política. Estamos falando da sobrevivência da Ponte Preta. Se nada mudar, existe o risco de o clube falir, fechar as portas e, no pior cenário, deixar de existir como o conhecemos.
+
+Defendo que os associados votem pela criação da SAF, com transparência, responsabilidade e garantias para a preservação da identidade da Macaca. Não é uma solução mágica, mas, diante da crise, acredito que é a chance que ainda temos.
+
+A história da Ponte Preta é grande demais para terminar por falta de coragem de mudar.
+
 **Fontes:** [Comunicado oficial sobre a votação de junho](https://pontepreta.com.br/conselho-deliberativo-aprova-com-83-dos-presentes-o-prosseguimento-do-processo-de-constituicao-da-saf/) · [Resultado da assembleia de setembro (ge)](https://ge.globo.com/sp/campinas-e-regiao/futebol/times/ponte-preta/noticia/2026/09/19/associados-da-ponte-rejeitam-criacao-da-saf-veja-como-foi-a-votacao.ghtml) · [Posicionamento oficial sobre a recuperação judicial](https://pontepreta.com.br/nota-oficial-para-imprensa-credores-entidades-desportivas-e-nacao-pontepretana/).
 
 [Reportagem sobre a retomada do debate (ge)](https://ge.globo.com/sp/campinas-e-regiao/futebol/times/ponte-preta/noticia/2026/11/25/ponte-preta-quer-retomar-discussao-sobre-saf-para-aliviar-crise-financeira.ghtml) · [Decisão sobre o questionamento da oposição (ge)](https://ge.globo.com/sp/campinas-e-regiao/futebol/times/ponte-preta/noticia/2026/08/03/justica-determina-pericia-em-cadastro-de-socios-da-ponte-mas-mantem-caminho-livre-para-saf.ghtml).
