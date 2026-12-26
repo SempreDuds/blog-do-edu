@@ -32,7 +32,7 @@
       <article class="journal-brief">
         <div class="journal-label">{{ if in .Params.temas "noticias" }}NOTÍCIAS{{ else if in .Params.temas "tecnologia" }}TECNOLOGIA{{ else }}BLOG{{ end }}</div>
         <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
-        {{ $page := . }}{{ if in .Params.tags "Ponte Preta" }}<a class="journal-thumb" href="{{ .RelPermalink }}" aria-label="{{ .Title }}"><img src="{{ "images/futebol-editorial.svg" | relURL }}" alt="Ilustração de futebol" width="800" height="420"></a>{{ end }}
+        {{ $page := . }}{{ $thumb := .Params.image }}{{ if not $thumb }}{{ if in .Params.tags "Ponte Preta" }}{{ $thumb = "images/futebol-editorial.svg" }}{{ else if in .Params.temas "tecnologia" }}{{ $thumb = "images/computacao-editorial.svg" }}{{ end }}{{ end }}{{ with $thumb }}<a class="journal-thumb" href="{{ $page.RelPermalink }}" aria-label="{{ $page.Title }}"><img src="{{ . | relURL }}" alt="Ilustração editorial" width="800" height="420" loading="lazy"></a>{{ end }}
         <p>{{ .Description | default .Summary }}</p>
         <div class="journal-meta">{{ .Date.Format "02/01/2006" }} · {{ .ReadingTime }} min</div>
       </article>
