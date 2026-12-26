@@ -2,7 +2,7 @@ baseURL: "https://sempreduds.github.io/blog-do-edu/"
 title: Blog do Edu
 theme: hextra
 languageCode: pt-br
-defaultContentLanguage: pt-br
+defaultContentLanguage: pt
 enableRobotsTXT: true
 taxonomies:
   tag: tags
