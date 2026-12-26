@@ -1,41 +1,61 @@
 {{ define "main" }}
-<div class="edu-shell">
-  <aside class="edu-side" aria-label="Temas">
-    <div class="edu-side-heading">EXPLORE</div>
-    <a class="edu-side-active" href="{{ site.Home.RelPermalink }}">Início</a>
-    {{ range (slice (dict "s" "filmes" "n" "Filmes") (dict "s" "series" "n" "Séries") (dict "s" "livros" "n" "Livros") (dict "s" "inteligencia-artificial" "n" "Inteligência artificial") (dict "s" "tecnologia" "n" "Tecnologia") (dict "s" "noticias" "n" "Notícias") (dict "s" "musica" "n" "Músicas") (dict "s" "vida-pessoal" "n" "Vida pessoal") (dict "s" "geral" "n" "Geral")) }}
-      <a href="{{ printf "temas/%s/" .s | relURL }}">{{ .n }}</a>
+{{ $posts := (where site.RegularPages "Section" "blog").ByDate.Reverse }}
+{{ $topics := slice (dict "s" "noticias" "n" "Notícias") (dict "s" "tecnologia" "n" "Tecnologia") (dict "s" "inteligencia-artificial" "n" "IA") (dict "s" "filmes" "n" "Filmes") (dict "s" "series" "n" "Séries") (dict "s" "livros" "n" "Livros") (dict "s" "musica" "n" "Músicas") (dict "s" "vida-pessoal" "n" "Vida pessoal") (dict "s" "geral" "n" "Geral") }}
+{{ partial "sidebar.html" (dict "context" . "disableSidebar" true "displayPlaceholder" false) }}
+<main id="content" class="journal">
+  <header class="journal-masthead">
+    <div class="journal-topline"><span>PUBLICAÇÃO INDEPENDENTE</span><span>{{ if $posts }}{{ with index $posts 0 }}Edição · {{ .Date.Format "02/01/2006" }}{{ end }}{{ else }}Edição inaugural{{ end }}</span><a href="{{ "index.xml" | relURL }}">RSS</a></div>
+    <h1><a href="{{ site.Home.RelPermalink }}">Blog do Edu</a></h1>
+    <p>Notícias, cultura, tecnologia e opinião</p>
+    <nav class="journal-sections" aria-label="Editorias">
+      {{ range $topics }}<a href="{{ printf "temas/%s/" .s | relURL }}">{{ .n }}</a>{{ end }}
+    </nav>
+  </header>
+  <div class="journal-heading"><h2>Em destaque</h2><span>Últimas publicações</span></div>
+  {{ if $posts }}
+  <section class="journal-front" aria-label="Manchetes">
+    {{ with index $posts 0 }}
+    <article class="journal-lead">
+      <div class="journal-label">{{ if in .Params.temas "tecnologia" }}TECNOLOGIA · OPINIÃO{{ else if in .Params.temas "noticias" }}NOTÍCIAS{{ else }}EM DESTAQUE{{ end }}</div>
+      <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+      <p class="journal-deck">{{ .Description | default .Summary }}</p>
+      <div class="journal-meta">{{ .Date.Format "02/01/2006" }} · {{ .ReadingTime }} min de leitura</div>
+      {{ $page := . }}{{ $illustration := .Params.image }}
+      {{ if not $illustration }}{{ if in .Params.temas "tecnologia" }}{{ $illustration = "images/computacao-editorial.svg" }}{{ else if in .Params.tags "Ponte Preta" }}{{ $illustration = "images/futebol-editorial.svg" }}{{ end }}{{ end }}
+      {{ with $illustration }}<a href="{{ $page.RelPermalink }}" aria-label="{{ $page.Title }}" class="journal-art"><img src="{{ . | relURL }}" alt="Ilustração editorial" width="800" height="420"></a>{{ end }}
+      <a class="journal-read" href="{{ .RelPermalink }}">Ler artigo completo</a>
+    </article>
     {{ end }}
-    <div class="edu-side-foot">Um espaço independente.<br>Sem um único assunto.</div>
-  </aside>
-  <main id="content" class="edu-main">
-    <header class="edu-intro">
-      <span class="edu-kicker"><span></span> CULTURA • TECNOLOGIA • COTIDIANO</span>
-      <h1>Ideias em<br><em>movimento.</em></h1>
-      <p>Um lugar para pensar, descobrir, compartilhar e escrever sobre tudo o que desperta curiosidade.</p>
-      <a class="edu-btn" href="{{ "blog/" | relURL }}">Explorar artigos</a>
-    </header>
-    <section class="edu-feed">
-      <div class="edu-section-label"><h2>Últimas publicações</h2><a href="{{ "blog/" | relURL }}">Ver todas</a></div>
-      {{ range first 6 (where site.RegularPages "Section" "blog") }}
-        <article class="edu-post">
-          <div class="edu-post-meta">{{ .Date.Format "02/01/2006" }}{{ if .Draft }} · PRÉVIA{{ end }}</div>
-          <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
-          <p>{{ .Description | default .Summary }}</p>
-          <a class="edu-read" href="{{ .RelPermalink }}">Ler artigo</a>
-        </article>
-      {{ else }}
-        <p class="edu-empty">Os primeiros artigos estão a caminho. Explore os temas e volte em breve.</p>
+    <div class="journal-secondary">
+      <h2 class="journal-column-title">Mais destaques</h2>
+      {{ range first 4 (after 1 $posts) }}
+      <article class="journal-brief">
+        <div class="journal-label">{{ if in .Params.temas "noticias" }}NOTÍCIAS{{ else if in .Params.temas "tecnologia" }}TECNOLOGIA{{ else }}BLOG{{ end }}</div>
+        <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+        {{ $page := . }}{{ if in .Params.tags "Ponte Preta" }}<a class="journal-thumb" href="{{ .RelPermalink }}" aria-label="{{ .Title }}"><img src="{{ "images/futebol-editorial.svg" | relURL }}" alt="Ilustração de futebol" width="800" height="420"></a>{{ end }}
+        <p>{{ .Description | default .Summary }}</p>
+        <div class="journal-meta">{{ .Date.Format "02/01/2006" }} · {{ .ReadingTime }} min</div>
+      </article>
+      {{ else }}<p class="journal-muted">Novos artigos serão publicados em breve.</p>{{ end }}
+    </div>
+    <aside class="journal-editions">
+      <h2 class="journal-column-title">Editorias</h2>
+      {{ range $topics }}
+        {{ $term := site.GetPage (printf "/temas/%s" .s) }}
+        <a href="{{ printf "temas/%s/" .s | relURL }}"><span>{{ .n }}</span>{{ with $term }}<span>{{ len .RegularPages }}</span>{{ end }}</a>
       {{ end }}
-    </section>
-    <section class="edu-topics">
-      <div class="edu-section-label"><h2>Por assunto</h2><a href="{{ "temas/" | relURL }}">Todos os temas</a></div>
-      <div class="edu-grid">
-      {{ range (slice (dict "s" "filmes" "n" "Filmes" "i" "01" "d" "Cinema e resenhas") (dict "s" "series" "n" "Séries" "i" "02" "d" "Histórias e opiniões") (dict "s" "livros" "n" "Livros" "i" "03" "d" "Leituras e ideias") (dict "s" "inteligencia-artificial" "n" "IA" "i" "04" "d" "Modelos e descobertas") (dict "s" "tecnologia" "n" "Tecnologia" "i" "05" "d" "Projetos e ferramentas") (dict "s" "noticias" "n" "Notícias" "i" "06" "d" "O mundo em pauta") (dict "s" "musica" "n" "Músicas" "i" "07" "d" "Sons e cultura") (dict "s" "vida-pessoal" "n" "Vida pessoal" "i" "08" "d" "Reflexões do cotidiano") (dict "s" "geral" "n" "Geral" "i" "09" "d" "Tudo que não cabe numa caixa")) }}
-        <a class="edu-card" href="{{ printf "temas/%s/" .s | relURL }}"><span class="edu-number">{{ .i }}</span><strong>{{ .n }}</strong><small>{{ .d }}</small></a>
-      {{ end }}
-      </div>
-    </section>
-  </main>
-</div>
+      <div class="journal-about"><h3>Sobre o jornal</h3><p>Um espaço pessoal para acompanhar o mundo, compartilhar ideias e refletir sobre o cotidiano.</p><a href="{{ "about/" | relURL }}">Conheça o blog</a></div>
+    </aside>
+  </section>
+  {{ else }}<p class="journal-empty">Os primeiros artigos estão a caminho.</p>{{ end }}
+  <section class="journal-archive">
+    <div class="journal-heading"><h2>Todos os artigos</h2><a href="{{ "blog/" | relURL }}">Ver arquivo completo</a></div>
+    <div class="journal-archive-grid">
+    {{ range $posts }}
+      <article><div class="journal-meta">{{ .Date.Format "02/01/2006" }}</div><h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3><p>{{ .Description | default .Summary }}</p></article>
+    {{ end }}
+    </div>
+  </section>
+  <footer class="journal-bottom"><span>Blog do Edu</span><a href="{{ "about/" | relURL }}">Sobre</a><a href="{{ "index.xml" | relURL }}">RSS</a></footer>
+</main>
 {{ end }}

@@ -37,7 +37,7 @@ params:
     displayTitle: true
     displayLogo: false
   theme:
-    default: system
+    default: dark
     displayToggle: true
   footer:
     displayCopyright: false

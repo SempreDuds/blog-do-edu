@@ -1,0 +1,14 @@
+<script>
+try {
+  if (!localStorage.getItem("edu-editorial-theme-v1")) {
+    const saved = localStorage.getItem("color-theme");
+    if (!saved || saved === "system") {
+      localStorage.setItem("color-theme", "dark");
+      document.documentElement.classList.remove("light");
+      document.documentElement.classList.add("dark");
+      document.documentElement.style.colorScheme = "dark";
+    }
+    localStorage.setItem("edu-editorial-theme-v1", "1");
+  }
+} catch (_) {}
+</script>
