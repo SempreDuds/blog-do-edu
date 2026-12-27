@@ -6,6 +6,8 @@
   const bar = progress.querySelector('span');
   const status = document.querySelector('#edu-reader-status');
   const focusToggle = document.querySelector('#edu-focus-toggle');
+  const disclosure = document.querySelector('#edu-reader-disclosure');
+  const trigger = disclosure && disclosure.querySelector('summary');
   const exitFocus = document.querySelector('#edu-focus-exit');
   const play = document.querySelector('#edu-speak');
   const stop = document.querySelector('#edu-stop');
@@ -23,8 +25,8 @@
   applyFont(); addEventListener('scroll', schedule, {passive:true}); addEventListener('resize', schedule); if ('ResizeObserver' in window) new ResizeObserver(schedule).observe(content);
   main.querySelectorAll('[data-reader-font]').forEach(b => b.addEventListener('click', () => { const change = Number(b.dataset.readerFont); font = change === 0 ? 18 : Math.max(16, Math.min(28, font + change * 2)); try { localStorage.setItem('edu-reader-font', font); } catch (_) {} applyFont(); status.textContent = `Tamanho da fonte: ${font}`; }));
   function setFocus(on) { document.body.classList.toggle('edu-focus-mode', on); focusToggle.setAttribute('aria-pressed', String(on)); focusToggle.textContent = on ? 'Sair do modo leitura' : 'Modo leitura'; exitFocus.hidden = !on; schedule(); }
-  focusToggle.addEventListener('click', () => setFocus(!document.body.classList.contains('edu-focus-mode')));
-  exitFocus.addEventListener('click', () => {setFocus(false); focusToggle.focus({preventScroll:true});});
+  focusToggle.addEventListener('click', () => { const on = !document.body.classList.contains('edu-focus-mode'); setFocus(on); if (on && disclosure) { disclosure.open = false; trigger?.focus({preventScroll:true}); } });
+  exitFocus.addEventListener('click', () => {setFocus(false); (trigger || focusToggle).focus({preventScroll:true});});
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && document.body.classList.contains('edu-focus-mode')) setFocus(false); });
   const synth = window.speechSynthesis;
   if (!synth || !('SpeechSynthesisUtterance' in window)) { play.disabled = true; play.textContent = 'Narração indisponível'; return; }
