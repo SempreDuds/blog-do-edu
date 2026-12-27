@@ -5,6 +5,8 @@ description: "Um artigo de opinião sobre como a inteligência artificial e os d
 temas: ["inovacao"]
 tags: ["IA", "Futuro", "Computação", "Tecnologia"]
 editorial: opiniao
+assunto: "ia"
+resumo: ["Hipótese do autor: telas e teclados podem perder protagonismo para assistentes de IA e dispositivos vestíveis.", "Interações por voz poderiam facilitar tarefas profissionais, estudos e atividades cotidianas.", "O texto também alerta para riscos à privacidade, à autonomia e à responsabilidade humana."]
 draft: false
 ---
 

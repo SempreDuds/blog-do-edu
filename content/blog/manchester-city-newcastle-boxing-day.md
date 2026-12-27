@@ -5,6 +5,8 @@ description: "Haaland e Doku garantem o 2 a 1 fora de casa e o City volta a pres
 temas: ["esportes"]
 tags: ["Premier League","Manchester City","Newcastle","Futebol"]
 image: "images/city-newcastle-boxing-day.svg"
+assunto: "futebol"
+resumo: ["O Manchester City derrotou o Newcastle por 2 a 1 no Boxing Day.", "Haaland e Doku marcaram para os visitantes; Jacob Murphy fez o gol do Newcastle.", "A vitória levou o City a 34 pontos e manteve a disputa pelo título aberta."]
 draft: false
 ---
 

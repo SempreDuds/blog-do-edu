@@ -5,6 +5,8 @@ description: "O monstro japonês conquistou uma vitória histórica e provou que
 temas: ["cultura-e-vida"]
 tags: ["Godzilla","Oscar","Cinema japonês","Hollywood","Efeitos visuais"]
 image: "images/godzilla-minus-one-oscar-historico.svg"
+assunto: "cinema"
+resumo: ["Godzilla Minus One ganhou o Oscar de Melhores Efeitos Visuais em 2024.", "A vitória foi inédita na história da franquia e superou grandes produções internacionais.", "O reconhecimento destaca como o cinema japonês combina tecnologia e narrativa."]
 draft: false
 ---
 

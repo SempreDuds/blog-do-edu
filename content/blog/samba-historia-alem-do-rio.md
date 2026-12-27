@@ -5,6 +5,8 @@ description: "Muito antes de se tornar símbolo nacional, o samba já possuía r
 temas: ["cultura-e-vida"]
 tags: ["Samba","Cultura brasileira","História","Bahia","UNESCO"]
 image: "images/samba-historia-alem-do-rio.svg"
+assunto: "musica"
+resumo: ["O samba de roda do Recôncavo Baiano tem raízes afro-brasileiras que remontam ao século XVII.", "A migração dessas tradições influenciou o desenvolvimento do samba urbano no Rio.", "A UNESCO reconheceu o samba de roda em 2005 e o incorporou à lista representativa em 2008."]
 draft: false
 ---
 

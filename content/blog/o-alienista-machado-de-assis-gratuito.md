@@ -5,6 +5,8 @@ description: "O Alienista, de Machado de Assis, utiliza humor e ironia para disc
 temas: ["cultura-e-vida"]
 tags: ["Machado de Assis","O Alienista","Literatura brasileira","Leitura","Domínio público"]
 image: "images/o-alienista-machado-de-assis-gratuito.svg"
+assunto: "livros"
+resumo: ["O Alienista integra Papéis Avulsos, publicado em 1882.", "Machado de Assis explora ciência, poder e autoridade por meio de humor e ironia.", "A coletânea está disponível gratuitamente no portal do Ministério da Educação."]
 draft: false
 ---
 

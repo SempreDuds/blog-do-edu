@@ -5,6 +5,7 @@ description: "Ayrton Senna venceu seis vezes uma das provas mais tradicionais da
 temas: ["esportes"]
 tags: ["Fórmula 1","Ayrton Senna","Automobilismo","Mônaco"]
 image: "images/senna-monaco-seis-vitorias.svg"
+resumo: ["Ayrton Senna venceu seis vezes o Grande Prêmio de Mônaco.", "A última vitória no principado foi em 1993, pela McLaren.", "O circuito de rua valoriza precisão e classificação, além da velocidade."]
 draft: false
 ---
 

@@ -5,6 +5,8 @@ description: "Conheça a proposta editorial do Blog do Edu."
 
 O **Blog do Edu é um jornal independente de notícias e opinião pessoal**. A proposta é acompanhar os acontecimentos, explicar o que está em jogo e abrir espaço para reflexão em assuntos variados: inteligência artificial, tecnologia, esportes, filmes, séries, livros, música e cotidiano.
 
+Conheça também [Edu, o autor do jornal](../autor/).
+
 ## Nossa linha editorial
 
 - **Notícias e informações:** os fatos, o contexto e as fontes ficam no corpo da matéria. Quando algo não está confirmado, essa diferença deve estar clara.

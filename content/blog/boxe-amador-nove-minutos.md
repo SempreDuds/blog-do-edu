@@ -5,6 +5,7 @@ description: "Lutas mais curtas não significam adversários mais fáceis. Enten
 temas: ["esportes"]
 tags: ["Boxe","Esporte amador","Olimpíadas"]
 image: "images/boxe-amador-nove-minutos.svg"
+resumo: ["Nas competições de elite citadas, são três rounds de três minutos.", "Os juízes levam em conta golpes válidos, técnica e competitividade, não apenas força.", "Treinamento orientado e preparação adequada são fundamentais para competir."]
 draft: false
 ---
 

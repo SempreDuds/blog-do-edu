@@ -5,6 +5,8 @@ description: "O filme de Christopher Nolan contou com um físico renomado para t
 temas: ["cultura-e-vida"]
 tags: ["Interestelar","Christopher Nolan","NASA","Ciência","Astronomia"]
 image: "images/interestelar-buraco-negro-ciencia-real.svg"
+assunto: "cinema"
+resumo: ["Interestelar (2014) recorreu à consultoria científica do físico Kip Thorne.", "Em 2019, o Event Horizon Telescope apresentou a primeira imagem de um buraco negro, na galáxia M87.", "A visualização do filme não era uma fotografia nem uma previsão exata da imagem real."]
 draft: false
 ---
 

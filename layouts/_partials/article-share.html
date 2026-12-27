@@ -1,0 +1,10 @@
+<section class="journal-share" aria-label="Compartilhar matéria">
+  <h2>Compartilhar</h2>
+  <div class="journal-share-actions">
+    <a href="{{ printf "https://wa.me/?text=%s" (printf "%s — %s" .Title .Permalink | urlquery) | safeURL }}" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+    <a href="{{ printf "https://twitter.com/intent/tweet?text=%s&url=%s" (.Title | urlquery) (.Permalink | urlquery) | safeURL }}" target="_blank" rel="noopener noreferrer">X</a>
+    <button type="button" class="journal-copy-link" data-link="{{ .Permalink }}">Copiar link</button>
+  </div>
+  <span class="journal-share-status" role="status" aria-live="polite"></span>
+</section>
+<script defer src="{{ "js/share-article.js" | relURL }}"></script>

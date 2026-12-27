@@ -5,6 +5,8 @@ description: "Os Reds saíram na frente, mas sofreram o empate do Hull City e pe
 temas: ["esportes"]
 tags: ["Premier League","Liverpool","Hull City","Futebol"]
 image: "images/hull-liverpool-boxing-day.svg"
+assunto: "futebol"
+resumo: ["Liverpool e Hull City empataram por 1 a 1 na rodada de Boxing Day.", "Mac Allister abriu o placar; John Egan empatou no segundo tempo.", "O Liverpool ficou com 30 pontos e desperdiçou a chance de avançar na classificação."]
 draft: false
 ---
 

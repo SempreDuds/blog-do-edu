@@ -5,6 +5,8 @@ description: "Uma aplicação da IA está transformando a maneira como cientista
 temas: ["inovacao"]
 tags: ["IA","Ciência","AlphaFold","Prêmio Nobel"]
 image: "images/inteligencia-artificial-nobel-alphafold.svg"
+assunto: "ia"
+resumo: ["Metade do Nobel de Química de 2024 foi concedida a Demis Hassabis e John Jumper pela previsão de estruturas de proteínas.", "O AlphaFold utiliza IA para prever estruturas tridimensionais.", "Previsões ajudam a pesquisa, mas não substituem testes laboratoriais."]
 draft: false
 ---
 

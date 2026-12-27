@@ -5,6 +5,8 @@ description: "Uma estratégia simples de backup pode evitar a perda definitiva d
 temas: ["inovacao"]
 tags: ["Backup","Celular","Segurança digital","Armazenamento"]
 image: "images/seu-celular-pode-apagar-suas-memorias.svg"
+assunto: "seguranca-digital"
+resumo: ["A regra 3-2-1 recomenda três cópias, dois tipos de armazenamento e uma cópia fora do local principal.", "Sincronização em nuvem não é necessariamente um backup independente.", "Testar a recuperação dos arquivos ajuda a evitar surpresas."]
 draft: false
 ---
 

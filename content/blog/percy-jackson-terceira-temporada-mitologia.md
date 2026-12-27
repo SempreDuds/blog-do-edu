@@ -5,6 +5,8 @@ description: "A terceira temporada adapta A Maldição do Titã e aproxima mitol
 temas: ["cultura-e-vida"]
 tags: ["Percy Jackson","Disney+","Rick Riordan","Mitologia grega","Fantasia"]
 image: "images/percy-jackson-terceira-temporada-mitologia.svg"
+assunto: "series"
+resumo: ["A terceira temporada adapta A Maldição do Titã, terceiro livro da saga.", "A série aproxima o público moderno de personagens inspirados na mitologia grega.", "Trata-se de ficção; a adaptação não substitui os relatos mitológicos tradicionais."]
 draft: false
 ---
 

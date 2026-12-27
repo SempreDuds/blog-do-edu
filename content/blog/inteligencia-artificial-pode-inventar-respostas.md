@@ -5,6 +5,8 @@ description: "Textos convincentes não são garantia de verdade. Entenda por que
 temas: ["inovacao"]
 tags: ["IA","Chatbots","Tecnologia","Desinformação"]
 image: "images/inteligencia-artificial-pode-inventar-respostas.svg"
+assunto: "ia"
+resumo: ["Uma IA pode gerar informações incorretas com aparência convincente.", "O fenômeno é conhecido como alucinação e pode envolver citações inventadas.", "Conferir documentos e fontes independentes continua indispensável."]
 draft: false
 ---
 

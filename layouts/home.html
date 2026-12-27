@@ -50,14 +50,6 @@
     </aside>
   </section>
   {{ else }}<p class="journal-empty">Os primeiros artigos estão a caminho.</p>{{ end }}
-  <section class="journal-archive">
-    <div class="journal-heading"><h2>Todos os artigos</h2><a href="{{ "blog/" | relURL }}">Ver arquivo completo</a></div>
-    <div class="journal-archive-grid">
-    {{ range $posts }}
-      <article><div class="journal-meta">{{ .Date.Format "02/01/2006" }}</div><h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3><p>{{ .Description | default .Summary }}</p></article>
-    {{ end }}
-    </div>
-  </section>
-  <footer class="journal-bottom"><span>Blog do Edu</span><a href="{{ "about/" | relURL }}">Sobre</a><a href="{{ "index.xml" | relURL }}">RSS</a></footer>
+  <footer class="journal-bottom"><span>Blog do Edu</span><a href="{{ "about/" | relURL }}">Sobre</a><a href="{{ "autor/" | relURL }}">Autor</a><a href="{{ "index.xml" | relURL }}">RSS</a></footer>
 </main>
 {{ end }}

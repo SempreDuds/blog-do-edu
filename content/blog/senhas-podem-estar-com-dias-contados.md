@@ -5,6 +5,8 @@ description: "As passkeys prometem substituir uma das etapas mais irritantes e v
 temas: ["inovacao"]
 tags: ["Segurança digital","Passkeys","Internet","Privacidade"]
 image: "images/senhas-podem-estar-com-dias-contados.svg"
+assunto: "seguranca-digital"
+resumo: ["Passkeys usam chaves criptográficas em vez de senhas compartilhadas.", "A tecnologia aumenta a resistência ao phishing e pode usar o desbloqueio do aparelho.", "A adoção varia conforme o serviço, e a recuperação de contas precisa ser planejada."]
 draft: false
 ---
 

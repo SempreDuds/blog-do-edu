@@ -27,11 +27,14 @@ menu:
     - name: Sobre
       pageRef: /about
       weight: 4
+    - name: Autor
+      pageRef: /autor
+      weight: 5
     - name: Mais lidas
       pageRef: /estatisticas
-      weight: 5
-    - name: Buscar
       weight: 6
+    - name: Buscar
+      weight: 7
       params:
         type: search
 params:

@@ -5,6 +5,8 @@ description: "Uma informação falsa em um painel de busca assustou os fãs da c
 temas: ["mundo"]
 tags: ["MC Loma","Google","Desinformação","Internet"]
 image: "images/mc-loma-informacao-falsa.svg"
+assunto: "musica"
+resumo: ["MC Loma está viva; a informação de falecimento exibida pelo Google era falsa.", "Segundo a cobertura citada, a cantora publicou registros de uma viagem e o dado incorreto foi corrigido.", "Não há evidência apresentada de que a IA tenha causado o erro."]
 draft: false
 ---
 

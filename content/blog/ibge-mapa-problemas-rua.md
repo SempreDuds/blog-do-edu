@@ -5,6 +5,7 @@ description: "Informações do Censo 2022 ganharam uma apresentação mais detal
 temas: ["mundo"]
 tags: ["IBGE","Infraestrutura","Cidades","Dados públicos"]
 image: "images/ibge-mapa-problemas-rua.svg"
+resumo: ["O IBGE divulgou dados experimentais de infraestrutura urbana por face de quadra.", "É possível investigar aspectos como iluminação, calçadas, arborização e pavimentação.", "Os dados vêm do Censo 2022 e não comprovam as condições atuais de cada rua."]
 draft: false
 ---
 
