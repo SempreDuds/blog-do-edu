@@ -112,3 +112,16 @@ body.edu-focus-mode .edu-article-shell{max-width:850px;margin:auto;width:100%}bo
 @media(max-width:767px){.journal-contrast-compact .contrast-label{display:none}.journal-contrast-compact{padding:6px;min-width:38px;min-height:38px}}
 
 .journal-editorial-cover{margin:0 0 26px!important}.journal-editorial-cover img{width:100%;height:auto;border:1px solid var(--j-rule);display:block;margin:0!important}.journal-editorial-cover figcaption{font:400 12px/1.55 system-ui,sans-serif;color:var(--j-muted);margin:8px 0 0}.edu-high-contrast .journal-editorial-cover figcaption{color:#fff!important}
+
+/* Compact mobile menu, comfortable touch targets and no clipped article trail. */
+@media(max-width:767px){
+  .journal-mobile-sections{border-top:1px solid var(--j-rule);padding-top:9px;margin-top:6px}
+  .journal-mobile-sections>span{display:block;color:var(--j-ink)}
+  .hextra-sidebar-container .hextra-sidebar-item>a{min-height:44px}
+  .hextra-hamburger-menu,.journal-contrast-compact{min-width:44px;min-height:44px}
+  .journal-sections{gap:0 14px;padding:4px 0}
+  .journal-sections a{display:inline-flex;align-items:center;min-height:44px}
+  .journal-reader-tools button,.journal-share-actions a,.journal-share-actions button{min-height:44px}
+  .edu-article-shell #content>div:first-child>div:last-child{min-width:0;overflow:hidden;text-overflow:ellipsis}
+  .edu-article-shell #content>div:first-child>div:first-child{flex-shrink:0}
+}
