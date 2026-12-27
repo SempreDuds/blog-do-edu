@@ -11,7 +11,7 @@
           {{ partial "components/page-context-menu" . }}
         </div>
         {{ end }}
-        <div class="hx:mt-4 hx:mb-16 hx:text-gray-500 hx:dark:text-gray-400 hx:text-sm hx:flex hx:items-center hx:flex-wrap hx:gap-y-2">
+        <div class="hx:mt-4 hx:mb-4 hx:text-gray-500 hx:dark:text-gray-400 hx:text-sm hx:flex hx:items-center hx:flex-wrap hx:gap-y-2">
           {{- with $date := .Date }}<span class="hx:mr-1">{{ partial "utils/format-date" $date }}</span>{{ end -}}
           {{- $lazyLoading := site.Params.enableImageLazyLoading | default true -}}
           {{ if and .Date .Params.authors }}<span class="hx:mx-1">·</span>{{ end -}}
@@ -40,7 +40,6 @@
             {{- end -}}
           {{- end -}}
         </div>
-        <div class="journal-article-note">{{ if eq .Params.editorial "opiniao" }}<strong>Artigo de opinião</strong> · <a href="{{ "autor/" | relURL }}">Edu</a><br>Visão pessoal do autor; previsões e interpretações não são fatos confirmados.{{ else if eq .Params.editorial "analise" }}<strong>Informação e análise editorial</strong> · Blog do Edu<br>Dados e fontes verificados; interpretações editoriais apresentadas separadamente, sem atribuir uma experiência ou opinião pessoal não informada pelo autor.{{ else }}<strong>Informação e opinião</strong> · <a href="{{ "autor/" | relURL }}">Edu</a><br>Informações e contexto na matéria; a opinião pessoal do autor aparece separadamente ao final, quando aplicável.{{ end }}<br><a class="journal-ai-note" href="{{ "transparencia/" | relURL }}">{{ if eq .Params.editorial "analise" }}Produção com auxílio de IA · transparência editorial{{ else }}Produção com auxílio de IA · opinião editorial do Edu{{ end }}</a></div>
         {{ partial "reader-tools.html" . }}
         <section class="journal-summary" aria-labelledby="summary-title">
           <h2 id="summary-title">Em 1 minuto</h2>
