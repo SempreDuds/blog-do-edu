@@ -4,4 +4,5 @@
     <div class="journal-review-score"><strong>{{ replace (printf "%.1f" $score) "." "," }}</strong><span>/ 10</span></div>
     <progress max="10" value="{{ $score }}" aria-label="Nota do Edu"></progress>
   {{ else }}<p class="journal-review-pending">Nota ainda não definida pelo autor.</p>{{ end }}
+{{ else if eq .estado "nao-avaliado" }}<p class="journal-review-pending">Não avaliado pelo Edu.</p>
 {{ else }}<p class="journal-review-pending">Nota ainda não definida pelo autor.</p>{{ end }}

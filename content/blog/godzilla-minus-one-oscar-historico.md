@@ -9,7 +9,7 @@ image: "images/godzilla-minus-one-oscar-historico.svg"
 assunto: "cinema"
 resumo: ["Godzilla Minus One ganhou o Oscar de Melhores Efeitos Visuais em 2024.", "A vitória foi inédita na história da franquia e superou grandes produções internacionais.", "O reconhecimento destaca como o cinema japonês combina tecnologia e narrativa."]
 debate: {"tema": "O reconhecimento técnico no cinema", "favor": "O Oscar demonstra que a excelência em efeitos visuais não é exclusividade de Hollywood.", "contrario": "Um prêmio técnico reconhece uma categoria específica; não significa que uma produção seja superior em todos os aspectos."}
-avaliacao: {"obra": "Godzilla Minus One", "tipo": "Filme"}
+avaliacao: {"obra":"Godzilla Minus One","tipo":"Filme","nota":9.5,"comentario":"Filme muito bom, a qualidade dos efeitos é top!"}
 draft: false
 image_alt: "Silhueta estilizada dos espinhos de Godzilla sobre fundo escuro e a frase Godzilla venceu."
 image_credit: "Blog do Edu · ilustração vetorial produzida com auxílio de IA"

@@ -9,7 +9,7 @@ image: "images/interestelar-buraco-negro-ciencia-real.svg"
 assunto: "cinema"
 resumo: ["Interestelar (2014) recorreu à consultoria científica do físico Kip Thorne.", "Em 2019, o Event Horizon Telescope apresentou a primeira imagem de um buraco negro, na galáxia M87.", "A visualização do filme não era uma fotografia nem uma previsão exata da imagem real."]
 debate: {"tema": "Ciência e liberdade artística", "favor": "A colaboração com físicos pode tornar fenômenos científicos mais compreensíveis e estimular a curiosidade.", "contrario": "O cinema precisa atender à narrativa: sua representação artística não equivale a uma observação científica."}
-avaliacao: {"obra": "Interestelar", "tipo": "Filme"}
+avaliacao: {"obra":"Interestelar","tipo":"Filme","nota":8.5,"comentario":"Filme muito bom, efeitos top. Gostei!"}
 draft: false
 image_alt: "Buraco negro estilizado com anéis elípticos e estrelas em fundo escuro, com a frase Além do horizonte."
 image_credit: "Blog do Edu · ilustração vetorial produzida com auxílio de IA"

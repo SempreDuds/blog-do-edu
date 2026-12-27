@@ -9,7 +9,7 @@ image: "images/percy-jackson-terceira-temporada-mitologia.svg"
 assunto: "series"
 resumo: ["A terceira temporada adapta A Maldição do Titã, terceiro livro da saga.", "A série aproxima o público moderno de personagens inspirados na mitologia grega.", "Trata-se de ficção; a adaptação não substitui os relatos mitológicos tradicionais."]
 debate: {"tema": "Aprender mitologia por meio de ficção", "favor": "A série pode despertar interesse por literatura, cultura antiga e mitologia grega.", "contrario": "A adaptação toma liberdades criativas; não deve ser confundida com as diferentes tradições mitológicas."}
-avaliacao: {"obra": "Percy Jackson e os Olimpianos", "tipo": "Série"}
+avaliacao: {"obra":"Percy Jackson e os Olimpianos","tipo":"Série","nota":9.5,"comentario":"Top demais!"}
 draft: false
 image_alt: "Templo grego estilizado com colunas e a frase Os deuses voltaram."
 image_credit: "Blog do Edu · ilustração vetorial produzida com auxílio de IA"
