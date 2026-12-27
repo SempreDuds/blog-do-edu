@@ -11,7 +11,6 @@
       {{ range $topics }}<a href="{{ printf "temas/%s/" .s | relURL }}">{{ .n }}</a>{{ end }}
     </nav>
   </header>
-  <div class="journal-editorial-note">Jornal de notícias e opinião pessoal. As matérias apresentam informações, contexto e fontes; a análise do autor vem em uma seção separada. Produção com auxílio de IA. <a href="{{ "transparencia/" | relURL }}">Como utilizo IA</a>.</div>
   <div class="journal-heading"><h2>Em destaque</h2><span>Últimas publicações</span></div>
   {{ if $posts }}
   <section class="journal-front" aria-label="Manchetes">
