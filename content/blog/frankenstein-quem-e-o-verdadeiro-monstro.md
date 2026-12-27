@@ -1,6 +1,7 @@
 ---
 title: "Você provavelmente chamou o personagem errado de Frankenstein a vida inteira"
 date: 2026-12-26T20:49:01-03:00
+seo_title: "Quem é Frankenstein no livro de Mary Shelley?"
 description: "O romance de Mary Shelley é muito mais do que uma história de monstros. Conheça sua premissa sem spoilers."
 temas: ["cultura-e-vida"]
 tags: ["Mary Shelley","Frankenstein","Literatura","Ficção científica"]
@@ -10,9 +11,11 @@ resumo: ["Frankenstein é o sobrenome do cientista Victor, não da criatura.", "
 debate: {"tema": "Progresso e responsabilidade", "favor": "A inovação científica pode ampliar aquilo que a humanidade consegue compreender e criar.", "contrario": "A obra questiona se a capacidade de criar é suficiente sem responsabilidade pelas consequências."}
 avaliacao: {"obra": "Frankenstein", "tipo": "Livro"}
 draft: false
+image_alt: "Frasco de laboratório com um raio e pequenas bolhas, acompanhado da pergunta Quem é Frankenstein?"
+image_credit: "Blog do Edu · ilustração vetorial produzida com auxílio de IA"
 ---
 
-![Ilustração editorial: QUEM É FRANKENSTEIN?](https://sempreduds.github.io/blog-do-edu/images/frankenstein-quem-e-o-verdadeiro-monstro.svg)
+{{< editorial-cover >}}
 
 Quando alguém diz Frankenstein, é provável que você pense imediatamente em uma criatura assustadora. Mas o nome pertence ao cientista que a criou: Victor Frankenstein.
 
@@ -30,7 +33,7 @@ Mais de dois séculos depois, o livro oferece uma discussão atual sobre o progr
 
 O texto original em inglês está disponível gratuitamente em domínio público.
 
-**Leia:** [Frankenstein, edição original de 1818 no Project Gutenberg](https://www.gutenberg.org/ebooks/41445). Veja também a [edição comentada para cientistas e engenheiros na Biblioteca do Congresso dos EUA](https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/66/80/13/2019668013/2019668013.pdf).
+**Leia:** [Frankenstein, edição original de 1818 no Project Gutenberg](https://www.gutenberg.org/ebooks/41445). Veja também a [edição comentada para cientistas e engenheiros, apresentada pela Arizona State University](https://csi.asu.edu/books/frankenstein/).
 
 {{< editorial-debate >}}
 

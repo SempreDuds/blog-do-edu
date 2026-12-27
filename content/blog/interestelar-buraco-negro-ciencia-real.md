@@ -1,6 +1,7 @@
 ---
 title: "Interestelar mostrou um buraco negro cinco anos antes da primeira imagem real"
 date: 2026-12-26T20:49:04-03:00
+seo_title: "Interestelar e a imagem de um buraco negro"
 description: "O filme de Christopher Nolan contou com um físico renomado para transformar teorias científicas em imagens cinematográficas impressionantes."
 temas: ["cultura-e-vida"]
 tags: ["Interestelar","Christopher Nolan","NASA","Ciência","Astronomia"]
@@ -10,9 +11,11 @@ resumo: ["Interestelar (2014) recorreu à consultoria científica do físico Kip
 debate: {"tema": "Ciência e liberdade artística", "favor": "A colaboração com físicos pode tornar fenômenos científicos mais compreensíveis e estimular a curiosidade.", "contrario": "O cinema precisa atender à narrativa: sua representação artística não equivale a uma observação científica."}
 avaliacao: {"obra": "Interestelar", "tipo": "Filme"}
 draft: false
+image_alt: "Buraco negro estilizado com anéis elípticos e estrelas em fundo escuro, com a frase Além do horizonte."
+image_credit: "Blog do Edu · ilustração vetorial produzida com auxílio de IA"
 ---
 
-![Ilustração editorial: ALÉM DO HORIZONTE](https://sempreduds.github.io/blog-do-edu/images/interestelar-buraco-negro-ciencia-real.svg)
+{{< editorial-cover >}}
 
 Em 2014, Christopher Nolan levou aos cinemas uma das produções de ficção científica mais ambiciosas de sua carreira. Mas um detalhe de *Interestelar* impressiona ainda mais quando olhamos para o que aconteceu cinco anos depois.
 

@@ -1,6 +1,7 @@
 ---
 title: "Apenas 9 minutos: o que torna o boxe amador tão brutalmente difícil?"
 date: 2026-12-26T20:49:13-03:00
+seo_title: "Boxe amador: por que 9 minutos são difíceis"
 description: "Lutas mais curtas não significam adversários mais fáceis. Entenda o boxe competitivo."
 temas: ["esportes"]
 tags: ["Boxe","Esporte amador","Olimpíadas"]
@@ -8,9 +9,11 @@ image: "images/boxe-amador-nove-minutos.svg"
 resumo: ["Nas competições de elite citadas, são três rounds de três minutos.", "Os juízes levam em conta golpes válidos, técnica e competitividade, não apenas força.", "Treinamento orientado e preparação adequada são fundamentais para competir."]
 debate: {"tema": "O formato curto do boxe amador", "favor": "A duração reduzida valoriza ritmo, técnica e decisões rápidas.", "contrario": "Nove minutos de luta não tornam a modalidade fácil nem eliminam os riscos. Preparação e regras de segurança continuam essenciais."}
 draft: false
+image_alt: "Ilustração de uma luva de boxe diante das cordas de um ringue, com o texto 9 minutos no ringue e 3 × 3."
+image_credit: "Blog do Edu · ilustração vetorial produzida com auxílio de IA"
 ---
 
-![Ilustração editorial: 9 MINUTOS NO RINGUE](https://sempreduds.github.io/blog-do-edu/images/boxe-amador-nove-minutos.svg)
+{{< editorial-cover >}}
 
 Quem acompanha o boxe profissional está acostumado a assistir a grandes confrontos que podem durar dezenas de minutos. Mas existe outra realidade dentro dos ringues: o boxe de competição amadora.
 

@@ -21,6 +21,7 @@ try {
   {{ with $image }}{{ $schema = merge $schema (dict "image" (slice (. | absURL))) }}<meta property="og:image" content="{{ . | absURL }}"><meta name="twitter:image" content="{{ . | absURL }}">{{ end }}
   <script type="application/ld+json">{{ $schema | jsonify | safeJS }}</script>
   {{ if hugo.IsProduction }}<script defer src="{{ "js/readings.js" | relURL }}" data-article="{{ .Permalink }}"></script>{{ end }}
+  {{ with .Params.image_alt }}<meta property="og:image:alt" content="{{ . }}"><meta name="twitter:image:alt" content="{{ . }}">{{ end }}
 {{ else if .IsHome }}
   <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "WebSite" "name" site.Title "url" site.Home.Permalink "description" site.Params.description "inLanguage" "pt-BR" | jsonify | safeJS }}</script>
 {{ end }}
@@ -33,3 +34,5 @@ try {
 
 <script>try { if (localStorage.getItem('edu-high-contrast') === '1') document.documentElement.classList.add('edu-high-contrast'); } catch (_) {}</script>
 <script defer src="{{ "js/contrast.js" | relURL }}"></script>
+
+{{ if .IsHome }}{{ with site.Params.googleSiteVerification }}<meta name="google-site-verification" content="{{ . }}">{{ end }}{{ end }}

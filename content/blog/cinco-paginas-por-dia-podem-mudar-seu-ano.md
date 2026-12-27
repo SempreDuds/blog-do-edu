@@ -1,6 +1,7 @@
 ---
 title: "Leia apenas 5 páginas por dia e veja o que acontece em um ano"
 date: 2026-12-26T20:49:00-03:00
+seo_title: "5 páginas por dia: 1.825 páginas em um ano"
 description: "Uma meta pequena pode render mais de 1.800 páginas lidas em 2027."
 temas: ["cultura-e-vida"]
 tags: ["Livros","Hábitos","Disciplina","Metas","2027"]
@@ -9,9 +10,11 @@ assunto: "livros"
 resumo: ["Cinco páginas por dia somam 1.825 páginas em 365 dias.", "Não existe um prazo universal de 21 dias para criar um hábito.", "Uma rotina simples e repetível é mais importante que metas exageradas."]
 debate: {"tema": "Uma meta pequena de leitura", "favor": "Uma meta de cinco páginas torna mais fácil encaixar a leitura na rotina e manter a constância.", "contrario": "Quantidade não é tudo: a compreensão importa, e o ritmo deve ser adaptado ao tempo e às necessidades de cada pessoa."}
 draft: false
+image_alt: "Caderno pautado com uma marca de verificação e o texto 5 páginas por dia."
+image_credit: "Blog do Edu · ilustração vetorial produzida com auxílio de IA"
 ---
 
-![Ilustração editorial: 5 PÁGINAS POR DIA](https://sempreduds.github.io/blog-do-edu/images/cinco-paginas-por-dia-podem-mudar-seu-ano.svg)
+{{< editorial-cover >}}
 
 Todo começo de ano é praticamente igual: queremos ler mais livros, estudar, praticar exercícios, aprender um idioma e transformar nossa vida completamente. O problema é que, muitas vezes, tentamos mudar tudo ao mesmo tempo.
 

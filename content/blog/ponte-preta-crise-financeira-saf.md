@@ -1,6 +1,7 @@
 ---
 title: "Ponte Preta: crise financeira reacende debate sobre a SAF"
 date: 2026-12-26
+seo_title: "Ponte Preta: crise financeira e possível SAF"
 description: "Entenda o debate sobre a SAF, as votações de 2026 e os desafios da Macaca para 2027."
 temas: ["esportes"]
 tags: ["Ponte Preta", "Futebol", "SAF"]
@@ -8,7 +9,12 @@ assunto: "futebol"
 resumo: ["O Conselho Deliberativo aprovou a continuidade do processo da SAF, mas a proposta não alcançou dois terços na votação dos associados.", "A Ponte Preta buscou recuperação judicial; os créditos foram estimados provisoriamente em cerca de R$ 174,9 milhões.", "A SAF ainda depende de novas deliberações; o autor defende sua aprovação na seção de opinião."]
 debate: {"tema": "A transformação da Ponte Preta em SAF", "favor": "Uma SAF pode facilitar a entrada de investimentos e a reorganização da gestão, alternativas defendidas pela diretoria.", "contrario": "Investimentos não são garantia de recuperação. O processo exige aprovação estatutária, transparência e avaliação cuidadosa das condições propostas."}
 draft: false
+image: "images/futebol-editorial.svg"
+image_alt: "Bola de futebol em um campo delineado por linhas claras, sobre fundo escuro."
+image_credit: "Blog do Edu · ilustração vetorial produzida com auxílio de IA"
 ---
+
+{{< editorial-cover >}}
 
 A Ponte Preta encerra 2026 diante de um dos maiores desafios administrativos e financeiros de sua história. A atual diretoria defende a retomada das discussões sobre a criação de uma Sociedade Anônima do Futebol (SAF), vista como uma alternativa para atrair investimentos e reorganizar as finanças da Macaca.
 

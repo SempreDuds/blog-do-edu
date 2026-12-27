@@ -1,6 +1,7 @@
 ---
 title: "O brasileiro que transformou Mônaco em seu território particular"
 date: 2026-12-26T20:49:05-03:00
+seo_title: "Ayrton Senna: seis vitórias em Mônaco"
 description: "Ayrton Senna venceu seis vezes uma das provas mais tradicionais da Fórmula 1."
 temas: ["esportes"]
 tags: ["Fórmula 1","Ayrton Senna","Automobilismo","Mônaco"]
@@ -8,9 +9,11 @@ image: "images/senna-monaco-seis-vitorias.svg"
 resumo: ["Ayrton Senna venceu seis vezes o Grande Prêmio de Mônaco.", "A última vitória no principado foi em 1993, pela McLaren.", "O circuito de rua valoriza precisão e classificação, além da velocidade."]
 debate: {"tema": "A importância das seis vitórias em Mônaco", "favor": "O desempenho de Senna destaca precisão, concentração e domínio de um dos circuitos mais desafiadores.", "contrario": "Comparações absolutas entre pilotos de épocas diferentes devem considerar mudanças de carros, regras e equipes."}
 draft: false
+image_alt: "Traçado estilizado de uma pista de corrida com marcador dourado, acompanhado da frase Senna em Mônaco."
+image_credit: "Blog do Edu · ilustração vetorial produzida com auxílio de IA"
 ---
 
-![Ilustração editorial: SENNA EM MÔNACO](https://sempreduds.github.io/blog-do-edu/images/senna-monaco-seis-vitorias.svg)
+{{< editorial-cover >}}
 
 Existem pilotos que entram para a história por seus títulos. Outros são lembrados por ultrapassagens, rivalidades e corridas extraordinárias. Ayrton Senna conseguiu deixar sua marca em praticamente todos esses aspectos.
 

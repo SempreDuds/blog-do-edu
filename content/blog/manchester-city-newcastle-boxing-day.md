@@ -1,6 +1,7 @@
 ---
 title: "O Arsenal que se cuide: City vence Newcastle após falha inacreditável"
 date: 2026-12-26T19:50:23-03:00
+seo_title: "Manchester City vence Newcastle por 2 a 1"
 description: "Haaland e Doku garantem o 2 a 1 fora de casa e o City volta a pressionar o líder da Premier League."
 temas: ["esportes"]
 tags: ["Premier League","Manchester City","Newcastle","Futebol"]
@@ -9,9 +10,11 @@ assunto: "futebol"
 resumo: ["O Manchester City derrotou o Newcastle por 2 a 1 no Boxing Day.", "Haaland e Doku marcaram para os visitantes; Jacob Murphy fez o gol do Newcastle.", "A vitória levou o City a 34 pontos e manteve a disputa pelo título aberta."]
 debate: {"tema": "A vitória do Manchester City", "favor": "O time recuperou a vantagem e conquistou três pontos relevantes fora de casa.", "contrario": "A falha que permitiu o empate mostrou como erros individuais podem colocar o resultado em risco."}
 draft: false
+image_alt: "Placar ilustrado de Newcastle 1 a 2 Manchester City, datado de 26 de dezembro de 2026."
+image_credit: "Blog do Edu · ilustração vetorial produzida com auxílio de IA"
 ---
 
-![Ilustração editorial](https://sempreduds.github.io/blog-do-edu/images/city-newcastle-boxing-day.svg)
+{{< editorial-cover >}}
 
 O Manchester City levou um susto, mas saiu do St. James' Park com três pontos. No Boxing Day deste sábado (26), a equipe derrotou o Newcastle por **2 a 1** e manteve a disputa pelo título do Campeonato Inglês em aberto.
 
@@ -35,4 +38,4 @@ Para mim, o que chama a atenção não é apenas o talento do Haaland. É a capa
 
 O Arsenal ainda tem a vantagem. Mas não pode se acomodar.
 
-**Fontes:** [Relato oficial do Newcastle](https://www.newcastleunited.com/en/news/man-city-h-report-26-27-1-2) e [cobertura do UOL](https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/26/newcastle-manchester-city-campeonato-ingles.ghtm).
+**Fontes:** [Relato oficial do Manchester City (em espanhol)](https://es.mancity.com/news/mens/newcastle-1-2-city-jornada-17-premier-league-63933909) e [cobertura do UOL](https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/26/newcastle-manchester-city-campeonato-ingles.ghtm).

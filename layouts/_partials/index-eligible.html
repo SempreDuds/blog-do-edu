@@ -1,0 +1,7 @@
+{{- $ok := not (.Params.noindex | default false) -}}
+{{- $tagPrefix := "tags/" | relURL -}}
+{{- if hasPrefix .RelPermalink $tagPrefix -}}
+  {{- /* Keep substantive topic aggregations; a tag with one or two stories is still navigable but noindexed. */ -}}
+  {{- $ok = and $ok (eq .Kind "term") (ge (len .RegularPages) 3) -}}
+{{- end -}}
+{{- return $ok -}}

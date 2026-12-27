@@ -1,0 +1,7 @@
+{{ $p := .Page }}
+{{ with $p.Params.image }}
+<figure class="journal-editorial-cover">
+  <img src="{{ . | relURL }}" alt="{{ $p.Params.image_alt | default (printf "Ilustração editorial: %s" $p.Title) }}" width="800" height="420" decoding="async">
+  <figcaption>{{ $p.Params.image_credit | default "Blog do Edu · ilustração vetorial produzida com auxílio de IA" }}. Imagem ilustrativa, não é fotografia do acontecimento.</figcaption>
+</figure>
+{{ end }}

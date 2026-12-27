@@ -1,6 +1,7 @@
 ---
 title: "Suas senhas podem estar com os dias contados, e isso é uma ótima notícia"
 date: 2026-12-26T20:49:11-03:00
+seo_title: "Passkeys: como entrar em contas sem senha"
 description: "As passkeys prometem substituir uma das etapas mais irritantes e vulneráveis da vida digital."
 temas: ["inovacao"]
 tags: ["Segurança digital","Passkeys","Internet","Privacidade"]
@@ -9,9 +10,11 @@ assunto: "seguranca-digital"
 resumo: ["Passkeys usam chaves criptográficas em vez de senhas compartilhadas.", "A tecnologia aumenta a resistência ao phishing e pode usar o desbloqueio do aparelho.", "A adoção varia conforme o serviço, e a recuperação de contas precisa ser planejada."]
 debate: {"tema": "Substituir senhas por passkeys", "favor": "As chaves de acesso reduzem a exposição a phishing e dispensam a digitação de senhas em serviços compatíveis.", "contrario": "A adoção varia por plataforma, e recuperar contas ou trocar de aparelho precisa ser planejado."}
 draft: false
+image_alt: "Cadeado desenhado em linhas azuis com o texto O fim das senhas?"
+image_credit: "Blog do Edu · ilustração vetorial produzida com auxílio de IA"
 ---
 
-![Ilustração editorial: O FIM DAS SENHAS?](https://sempreduds.github.io/blog-do-edu/images/senhas-podem-estar-com-dias-contados.svg)
+{{< editorial-cover >}}
 
 Quantas senhas você precisa lembrar? E-mail, banco, redes sociais, jogos, aplicativos e até mesmo serviços que utiliza poucas vezes por ano. Agora imagine conseguir entrar nessas contas sem precisar digitar uma senha tradicional.
 

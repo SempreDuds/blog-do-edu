@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<title>Página não encontrada | Blog do Edu</title>
+<link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
+<style>
+:root{color-scheme:dark;background:#13171b;color:#f1efe8;font:16px/1.6 system-ui,sans-serif}body{margin:0;padding:32px 20px}main{max-width:740px;margin:auto}header{display:flex;align-items:center;gap:12px;padding:12px 0 22px;border-bottom:3px double #5d676d}header img{width:44px;height:44px}header a{font:700 26px Georgia,serif;color:#f1efe8;text-decoration:none}.label{font-size:13px;letter-spacing:.14em;color:#8abfd0;margin-top:34px}h1{font:700 clamp(36px,7vw,66px)/1.04 Georgia,serif;margin:10px 0 14px}h2{font:700 22px Georgia,serif;color:#f1efe8}p{color:#c5cbcb;max-width:650px}.actions{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 36px}.actions a{padding:11px 17px;border:1px solid #8abfd0;border-radius:4px}.actions a:first-child{background:#8abfd0;color:#111;font-weight:700}a{color:#a9d9e8;text-underline-offset:3px}a:focus-visible{outline:3px solid #ffff66;outline-offset:3px}ul{list-style:none;padding:0;margin-top:12px}li{border-top:1px solid #485359;padding:12px 0}footer{border-top:3px double #5d676d;margin-top:36px;padding-top:12px;color:#c5cbcb;font-size:13px}
+</style>
+</head>
+<body><main><header><img src="{{ "icons/edu-mark.svg" | relURL }}" alt="" width="44" height="44"><a href="{{ site.Home.RelPermalink }}">Blog do Edu</a></header>
+<div class="label">ERRO 404 · JORNAL INDEPENDENTE</div><h1>Esta página não foi encontrada.</h1><p>O endereço pode ter sido alterado ou digitado incorretamente. O jornal continua disponível: volte à capa ou encontre outras matérias nas nossas editorias.</p>
+<nav class="actions" aria-label="Navegação de recuperação"><a href="{{ site.Home.RelPermalink }}">Voltar à capa</a><a href="{{ "blog/" | relURL }}">Ver artigos</a><a href="{{ "temas/" | relURL }}">Explorar editorias</a></nav>
+<h2>Notícias e análises recentes</h2><ul>{{ range first 3 (where site.RegularPages "Section" "blog").ByDate.Reverse }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}</ul>
+<footer>Notícias e fatos. Depois, a opinião do Edu.</footer></main></body></html>

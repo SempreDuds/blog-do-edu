@@ -1,6 +1,7 @@
 ---
 title: "MC Loma está viva: o erro do Google que enganou a internet"
 date: 2026-12-26T19:50:22-03:00
+seo_title: "MC Loma está viva: erro no Google"
 description: "Uma informação falsa em um painel de busca assustou os fãs da cantora e levantou uma questão sobre nossa confiança na tecnologia."
 temas: ["mundo"]
 tags: ["MC Loma","Google","Desinformação","Internet"]
@@ -9,9 +10,11 @@ assunto: "musica"
 resumo: ["MC Loma está viva; a informação de falecimento exibida pelo Google era falsa.", "Segundo a cobertura citada, a cantora publicou registros de uma viagem e o dado incorreto foi corrigido.", "Não há evidência apresentada de que a IA tenha causado o erro."]
 debate: {"tema": "Confiar em painéis de busca", "favor": "Painéis resumidos facilitam encontrar informações rapidamente.", "contrario": "Um resultado de busca não é prova por si só: neste caso, a informação de falecimento era falsa e foi corrigida."}
 draft: false
+image_alt: "Interface de pesquisa estilizada com um selo de verificação e o aviso Verifique antes de compartilhar."
+image_credit: "Blog do Edu · ilustração vetorial produzida com auxílio de IA"
 ---
 
-![Ilustração editorial](https://sempreduds.github.io/blog-do-edu/images/mc-loma-informacao-falsa.svg)
+{{< editorial-cover >}}
 
 Uma informação exibida no Google provocou uma onda de preocupação nas redes sociais neste sábado (26). O painel de busca da cantora MC Loma chegou a apresentar uma suposta data de falecimento. A notícia era falsa.
 

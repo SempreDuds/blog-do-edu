@@ -1,6 +1,7 @@
 ---
 title: "Este livro brasileiro de 1882 está disponível de graça e continua assustadoramente atual"
 date: 2026-12-26T20:49:07-03:00
+seo_title: "O Alienista, de Machado de Assis, grátis"
 description: "O Alienista, de Machado de Assis, utiliza humor e ironia para discutir poder, ciência e os limites daquilo que consideramos normal."
 temas: ["cultura-e-vida"]
 tags: ["Machado de Assis","O Alienista","Literatura brasileira","Leitura","Domínio público"]
@@ -10,9 +11,11 @@ resumo: ["O Alienista integra Papéis Avulsos, publicado em 1882.", "Machado de 
 debate: {"tema": "Começar a ler pelos clássicos", "favor": "O Alienista é uma obra acessível gratuitamente, com humor e discussões sobre poder e autoridade.", "contrario": "A linguagem e o contexto histórico podem exigir uma leitura mais cuidadosa; isso não diminui seu valor."}
 avaliacao: {"obra": "O Alienista", "tipo": "Livro"}
 draft: false
+image_alt: "Livro aberto desenhado em linhas claras, com o texto Um clássico inquietante."
+image_credit: "Blog do Edu · ilustração vetorial produzida com auxílio de IA"
 ---
 
-![Ilustração editorial: UM CLÁSSICO INQUIETANTE](https://sempreduds.github.io/blog-do-edu/images/o-alienista-machado-de-assis-gratuito.svg)
+{{< editorial-cover >}}
 
 A ideia de começar a ler clássicos brasileiros pode parecer intimidante. Muita gente associa essas obras às provas escolares, à linguagem antiga ou às leituras obrigatórias. Mas existe um excelente ponto de partida: *O Alienista*, de Machado de Assis.
 
@@ -26,9 +29,9 @@ A narrativa permite refletir sobre o exercício do poder, a confiança depositad
 
 O humor e a ironia são elementos fundamentais da escrita de Machado de Assis. Por meio da ficção, o autor mostra como determinadas convicções podem se transformar em instrumentos de controle.
 
-E existe uma vantagem: você não precisa gastar dinheiro para conhecer a obra. O Ministério da Educação disponibiliza gratuitamente uma versão digital da coletânea.
+E existe uma vantagem: você não precisa gastar dinheiro para conhecer a obra. O portal Domínio Público do Ministério da Educação disponibiliza gratuitamente uma versão digital de O Alienista.
 
-**Leia gratuitamente:** [Papéis Avulsos, no portal Machado de Assis do MEC](https://machado.mec.gov.br/obra-completa-lista/item/download/29_008edfdf58623bb13d27157722a7281e).
+**Leia gratuitamente:** [O Alienista, no portal Domínio Público do MEC](https://dominiopublico.mec.gov.br/pesquisa/DetalheObraForm.do?co_obra=1939&select_action=).
 
 {{< editorial-debate >}}
 

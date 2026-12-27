@@ -1,6 +1,7 @@
 ---
 title: "O computador como conhecemos vai morrer"
 date: 2026-12-26T19:29:00-03:00
+seo_title: "O futuro dos computadores com IA"
 description: "Um artigo de opinião sobre como a inteligência artificial e os dispositivos vestíveis podem transformar nossa relação com os computadores."
 temas: ["inovacao"]
 tags: ["IA", "Futuro", "Computação", "Tecnologia"]
@@ -9,7 +10,12 @@ assunto: "ia"
 resumo: ["Hipótese do autor: telas e teclados podem perder protagonismo para assistentes de IA e dispositivos vestíveis.", "Interações por voz poderiam facilitar tarefas profissionais, estudos e atividades cotidianas.", "O texto também alerta para riscos à privacidade, à autonomia e à responsabilidade humana."]
 debate: {"tema": "A computação por voz e dispositivos vestíveis", "favor": "Assistentes pessoais poderiam reduzir etapas manuais e facilitar tarefas sem depender de uma tela.", "contrario": "A dependência, a privacidade e o controle humano se tornariam ainda mais importantes. A troca de interface é uma hipótese, não um fato confirmado."}
 draft: false
+image: "images/computacao-editorial.svg"
+image_alt: "Interface futurista com círculos concêntricos e uma linha de sinal, com o título O futuro das interfaces."
+image_credit: "Blog do Edu · ilustração vetorial produzida com auxílio de IA"
 ---
+
+{{< editorial-cover >}}
 
 Acredito que estamos caminhando para uma das maiores mudanças na forma como interagimos com a tecnologia. O computador, como conhecemos hoje, pode deixar de ocupar o centro da nossa vida digital.
 

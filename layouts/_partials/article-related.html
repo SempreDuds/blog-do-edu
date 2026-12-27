@@ -16,7 +16,7 @@
   <div class="journal-related-grid">
     {{ range first 3 (sort $ranked "score" "desc") }}
       {{ $p := .page }}<article><a href="{{ $p.RelPermalink }}">
-        {{ with $p.Params.image }}<img src="{{ . | relURL }}" width="800" height="420" alt="Ilustração editorial" loading="lazy">{{ end }}
+        {{ with $p.Params.image }}<img src="{{ . | relURL }}" width="800" height="420" alt="{{ $p.Params.image_alt | default (printf "Ilustração editorial: %s" $p.Title) }}" loading="lazy">{{ end }}
         <h3>{{ $p.Title }}</h3><p>{{ $p.Description }}</p>
       </a></article>
     {{ end }}

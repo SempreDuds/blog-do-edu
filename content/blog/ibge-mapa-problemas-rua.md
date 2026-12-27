@@ -1,6 +1,7 @@
 ---
 title: "O IBGE publicou dados que podem revelar problemas na sua própria rua"
 date: 2026-12-26T20:49:09-03:00
+seo_title: "IBGE: dados de infraestrutura por quadra"
 description: "Informações do Censo 2022 ganharam uma apresentação mais detalhada em dezembro de 2026."
 temas: ["mundo"]
 tags: ["IBGE","Infraestrutura","Cidades","Dados públicos"]
@@ -8,9 +9,11 @@ image: "images/ibge-mapa-problemas-rua.svg"
 resumo: ["O IBGE divulgou dados experimentais de infraestrutura urbana por face de quadra.", "É possível investigar aspectos como iluminação, calçadas, arborização e pavimentação.", "Os dados vêm do Censo 2022 e não comprovam as condições atuais de cada rua."]
 debate: {"tema": "Dados detalhados para avaliar a infraestrutura", "favor": "O recorte por face de quadra permite observar desigualdades que indicadores municipais gerais podem esconder.", "contrario": "A informação é experimental e retrata o Censo 2022; não substitui a verificação atual no local."}
 draft: false
+image_alt: "Mapa esquemático com quadras e uma área destacada em azul, com o texto O mapa das cidades."
+image_credit: "Blog do Edu · ilustração vetorial produzida com auxílio de IA"
 ---
 
-![Ilustração editorial: O MAPA DAS CIDADES](https://sempreduds.github.io/blog-do-edu/images/ibge-mapa-problemas-rua.svg)
+{{< editorial-cover >}}
 
 Quando uma prefeitura afirma que uma cidade está melhorando, como o cidadão pode verificar se os avanços realmente chegaram ao seu bairro?
 

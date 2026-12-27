@@ -1,6 +1,7 @@
 ---
 title: "Jovem Sherlock desafia tudo o que você conhece sobre o famoso detetive"
 date: 2026-12-26T20:49:10-03:00
+seo_title: "Jovem Sherlock: nova versão do detetive"
 description: "A produção do Prime Video apresenta uma nova abordagem para a juventude de Sherlock Holmes. Sem spoilers."
 temas: ["cultura-e-vida"]
 tags: ["Jovem Sherlock","Sherlock Holmes","Guy Ritchie","Prime Video","Mistério"]
@@ -10,9 +11,11 @@ resumo: ["A série explora a juventude de Sherlock Holmes, com Hero Fiennes Tiff
 debate: {"tema": "Reinventar um personagem clássico", "favor": "Uma história sobre a juventude permite explorar o desenvolvimento do detetive por outros ângulos.", "contrario": "Modificar características centrais demais pode afastar quem aprecia a identidade tradicional do personagem."}
 avaliacao: {"obra": "Jovem Sherlock", "tipo": "Série"}
 draft: false
+image_alt: "Lupa estilizada em roxo sobre fundo escuro e o texto Antes do detetive."
+image_credit: "Blog do Edu · ilustração vetorial produzida com auxílio de IA"
 ---
 
-![Ilustração editorial: ANTES DO DETETIVE](https://sempreduds.github.io/blog-do-edu/images/jovem-sherlock-renova-detetive-classico.svg)
+{{< editorial-cover >}}
 
 Sherlock Holmes é um daqueles personagens que parecem estar em todos os lugares. Livros, filmes, séries e diferentes versões do famoso detetive atravessaram gerações. A proposta de *Jovem Sherlock*, entretanto, segue uma direção diferente.
 

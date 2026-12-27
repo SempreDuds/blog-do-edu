@@ -1,6 +1,7 @@
 ---
 title: "Você pode estar contando a história do samba pela metade"
 date: 2026-12-26T20:49:08-03:00
+seo_title: "Samba de roda e as origens do samba"
 description: "Muito antes de se tornar símbolo nacional, o samba já possuía raízes culturais profundas na Bahia."
 temas: ["cultura-e-vida"]
 tags: ["Samba","Cultura brasileira","História","Bahia","UNESCO"]
@@ -9,9 +10,11 @@ assunto: "musica"
 resumo: ["O samba de roda do Recôncavo Baiano tem raízes afro-brasileiras que remontam ao século XVII.", "A migração dessas tradições influenciou o desenvolvimento do samba urbano no Rio.", "A UNESCO reconheceu o samba de roda em 2005 e o incorporou à lista representativa em 2008."]
 debate: {"tema": "Ampliar a narrativa sobre o samba", "favor": "O destaque ao Recôncavo Baiano reconhece raízes afro-brasileiras e a diversidade da história do gênero.", "contrario": "O reconhecimento dessas raízes não apaga as contribuições posteriores do Rio e de outras comunidades. Não há uma única história de todos os estilos."}
 draft: false
+image_alt: "Instrumento de percussão circular estilizado, com desenhos em rosa e o texto As raízes do samba."
+image_credit: "Blog do Edu · ilustração vetorial produzida com auxílio de IA"
 ---
 
-![Ilustração editorial: AS RAÍZES DO SAMBA](https://sempreduds.github.io/blog-do-edu/images/samba-historia-alem-do-rio.svg)
+{{< editorial-cover >}}
 
 Quando falamos de samba, muita gente imediatamente imagina o Rio de Janeiro, as escolas de samba e o Carnaval.
 

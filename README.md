@@ -48,3 +48,5 @@ Para editar a página Sobre, use `content/about.md`.
 Hextra e o starter são licenciados sob MIT. Os avisos de licença originais estão incluídos.
 
 Para avaliações, inclua `avaliacao: {obra: "Título", tipo: "Livro"}` no cabeçalho. Acrescente `nota: 8.5` e `comentario` dentro desse objeto **apenas quando o Edu informar sua nota pessoal**. O intervalo válido é 0 a 10.
+
+SEO: `seo_title` apresenta um título curto e descritivo no Google sem substituir a manchete editorial. `image_alt` descreve visualmente a capa; `image_credit` identifica sua origem. Use `{{< editorial-cover >}}` no início das matérias, com a imagem local indicada em `image`. Tags com menos de 3 matérias continuam acessíveis, mas ficam fora do sitemap e recebem noindex.

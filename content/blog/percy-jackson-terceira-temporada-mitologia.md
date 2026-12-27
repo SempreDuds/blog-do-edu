@@ -1,6 +1,7 @@
 ---
 title: "Por que Percy Jackson pode fazer uma geração redescobrir os deuses gregos"
 date: 2026-12-26T20:49:02-03:00
+seo_title: "Percy Jackson: 3ª temporada e mitologia"
 description: "A terceira temporada adapta A Maldição do Titã e aproxima mitologia clássica e entretenimento moderno, sem spoilers."
 temas: ["cultura-e-vida"]
 tags: ["Percy Jackson","Disney+","Rick Riordan","Mitologia grega","Fantasia"]
@@ -10,9 +11,11 @@ resumo: ["A terceira temporada adapta A Maldição do Titã, terceiro livro da s
 debate: {"tema": "Aprender mitologia por meio de ficção", "favor": "A série pode despertar interesse por literatura, cultura antiga e mitologia grega.", "contrario": "A adaptação toma liberdades criativas; não deve ser confundida com as diferentes tradições mitológicas."}
 avaliacao: {"obra": "Percy Jackson e os Olimpianos", "tipo": "Série"}
 draft: false
+image_alt: "Templo grego estilizado com colunas e a frase Os deuses voltaram."
+image_credit: "Blog do Edu · ilustração vetorial produzida com auxílio de IA"
 ---
 
-![Ilustração editorial: OS DEUSES VOLTARAM](https://sempreduds.github.io/blog-do-edu/images/percy-jackson-terceira-temporada-mitologia.svg)
+{{< editorial-cover >}}
 
 Histórias sobre deuses gregos existem há séculos, mas Rick Riordan encontrou uma maneira de apresentá-las a um público que talvez nunca tivesse interesse em abrir um livro de mitologia.
 

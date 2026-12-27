@@ -1,6 +1,7 @@
 ---
 title: "A inteligência artificial pode inventar uma resposta inteira e você nem perceber"
 date: 2026-12-26T20:49:06-03:00
+seo_title: "Alucinação da IA: por que chatbots inventam"
 description: "Textos convincentes não são garantia de verdade. Entenda por que a IA pode cometer erros com tanta confiança."
 temas: ["inovacao"]
 tags: ["IA","Chatbots","Tecnologia","Desinformação"]
@@ -9,9 +10,11 @@ assunto: "ia"
 resumo: ["Uma IA pode gerar informações incorretas com aparência convincente.", "O fenômeno é conhecido como alucinação e pode envolver citações inventadas.", "Conferir documentos e fontes independentes continua indispensável."]
 debate: {"tema": "Usar IA para pesquisar e trabalhar", "favor": "A tecnologia pode organizar informações, acelerar tarefas e ajudar a explorar perguntas.", "contrario": "Uma resposta fluente pode conter erros ou referências inexistentes. Dados decisivos precisam de verificação independente."}
 draft: false
+image_alt: "Tela com linhas de texto e um grande ponto de interrogação, ao lado da frase Quando a IA erra."
+image_credit: "Blog do Edu · ilustração vetorial produzida com auxílio de IA"
 ---
 
-![Ilustração editorial: QUANDO A IA ERRA](https://sempreduds.github.io/blog-do-edu/images/inteligencia-artificial-pode-inventar-respostas.svg)
+{{< editorial-cover >}}
 
 Imagine pedir para uma inteligência artificial escrever uma reportagem, encontrar uma pesquisa científica ou explicar uma lei. Em poucos segundos, você recebe um texto aparentemente perfeito. O problema? Parte dele pode não ser verdadeira.
 

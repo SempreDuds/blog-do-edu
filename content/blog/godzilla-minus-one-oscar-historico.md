@@ -1,6 +1,7 @@
 ---
 title: "Godzilla fez o que ninguém esperava: derrotou Hollywood no Oscar"
 date: 2026-12-26T20:49:12-03:00
+seo_title: "Godzilla Minus One venceu o Oscar de 2024"
 description: "O monstro japonês conquistou uma vitória histórica e provou que grandes efeitos visuais não são exclusividade de Hollywood."
 temas: ["cultura-e-vida"]
 tags: ["Godzilla","Oscar","Cinema japonês","Hollywood","Efeitos visuais"]
@@ -10,9 +11,11 @@ resumo: ["Godzilla Minus One ganhou o Oscar de Melhores Efeitos Visuais em 2024.
 debate: {"tema": "O reconhecimento técnico no cinema", "favor": "O Oscar demonstra que a excelência em efeitos visuais não é exclusividade de Hollywood.", "contrario": "Um prêmio técnico reconhece uma categoria específica; não significa que uma produção seja superior em todos os aspectos."}
 avaliacao: {"obra": "Godzilla Minus One", "tipo": "Filme"}
 draft: false
+image_alt: "Silhueta estilizada dos espinhos de Godzilla sobre fundo escuro e a frase Godzilla venceu."
+image_credit: "Blog do Edu · ilustração vetorial produzida com auxílio de IA"
 ---
 
-![Ilustração editorial: GODZILLA VENCEU](https://sempreduds.github.io/blog-do-edu/images/godzilla-minus-one-oscar-historico.svg)
+{{< editorial-cover >}}
 
 Em 2024, o cinema japonês conquistou uma vitória que merece ser lembrada. *Godzilla Minus One* recebeu o Oscar de Melhores Efeitos Visuais, superando grandes produções internacionais em uma das categorias técnicas da premiação.
 
@@ -26,7 +29,7 @@ O diretor Takashi Yamazaki também trabalhou como supervisor de efeitos visuais 
 
 O reconhecimento reforça que o cinema produzido fora dos Estados Unidos merece mais atenção. Existem excelentes histórias, profissionais e tecnologias em diferentes partes do mundo.
 
-**Fontes:** [Lista oficial do Oscar de 2024](https://www.oscars.org/oscars/ceremonies/2024) e [site oficial de Godzilla](https://godzilla.com/en-gb/blogs/news/godzilla-minus-one-wins-academy-award-for-best-visual-effects).
+**Fontes:** [Lista de vencedores do Oscar de 2024 (ABC, emissora da premiação)](https://abc.com/news/c283ec35-ff54-4f8f-8957-d53785cef09e/category/3590742) e [site oficial de Godzilla](https://godzilla.com/en-gb/blogs/news/godzilla-minus-one-wins-academy-award-for-best-visual-effects).
 
 {{< editorial-debate >}}
 
