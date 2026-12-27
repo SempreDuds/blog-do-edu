@@ -6,6 +6,7 @@ temas: ["mundo"]
 tags: ["IBGE","Infraestrutura","Cidades","Dados públicos"]
 image: "images/ibge-mapa-problemas-rua.svg"
 resumo: ["O IBGE divulgou dados experimentais de infraestrutura urbana por face de quadra.", "É possível investigar aspectos como iluminação, calçadas, arborização e pavimentação.", "Os dados vêm do Censo 2022 e não comprovam as condições atuais de cada rua."]
+debate: {"tema": "Dados detalhados para avaliar a infraestrutura", "favor": "O recorte por face de quadra permite observar desigualdades que indicadores municipais gerais podem esconder.", "contrario": "A informação é experimental e retrata o Censo 2022; não substitui a verificação atual no local."}
 draft: false
 ---
 
@@ -26,6 +27,8 @@ O detalhamento territorial ajuda pesquisadores, moradores e gestores públicos a
 Existe uma ressalva importante: os dados foram coletados durante o Censo Demográfico de 2022 e têm caráter experimental. Eles ajudam a compreender a situação observada naquela época, não necessariamente as condições atuais de cada rua. Falta de informação também não é prova de ausência de infraestrutura.
 
 **Fontes:** [Comunicado oficial do IBGE](https://www.ibge.gov.br/comunicados/48649) e [notas metodológicas da pesquisa](https://www.ibge.gov.br/apps/PUED/2022/pdf/Notas_metodologicas_pesquisa_do_entorno_divulgacao_por_face_de_quadra_2026_rev02.pdf).
+
+{{< editorial-debate >}}
 
 ## Minha opinião
 

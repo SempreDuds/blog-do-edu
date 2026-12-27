@@ -7,6 +7,7 @@ tags: ["Premier League","Liverpool","Hull City","Futebol"]
 image: "images/hull-liverpool-boxing-day.svg"
 assunto: "futebol"
 resumo: ["Liverpool e Hull City empataram por 1 a 1 na rodada de Boxing Day.", "Mac Allister abriu o placar; John Egan empatou no segundo tempo.", "O Liverpool ficou com 30 pontos e desperdiçou a chance de avançar na classificação."]
+debate: {"tema": "O empate do Liverpool", "favor": "Um ponto fora de casa tem valor, e o Hull demonstrou competitividade.", "contrario": "O Liverpool estava em vantagem e perdeu a chance de somar três pontos importantes na classificação."}
 draft: false
 ---
 
@@ -27,6 +28,8 @@ O time de Andoni Iraola tentou recuperar a vantagem, mas não conseguiu marcar n
 O Liverpool ficou com 30 pontos e perdeu a chance de ultrapassar o Manchester City naquele momento. O rival, que jogou mais tarde, venceu o Newcastle e ampliou a distância.
 
 Em um campeonato desse nível, desperdiçar uma vantagem pode ter consequências além de uma única rodada.
+
+{{< editorial-debate >}}
 
 ### Minha opinião
 

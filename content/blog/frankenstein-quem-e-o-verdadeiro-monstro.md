@@ -7,6 +7,7 @@ tags: ["Mary Shelley","Frankenstein","Literatura","Ficção científica"]
 image: "images/frankenstein-quem-e-o-verdadeiro-monstro.svg"
 assunto: "livros"
 resumo: ["Frankenstein é o sobrenome do cientista Victor, não da criatura.", "O romance de Mary Shelley foi publicado em 1818 e discute responsabilidade e ambição científica.", "O original em inglês está disponível gratuitamente em domínio público."]
+debate: {"tema": "Progresso e responsabilidade", "favor": "A inovação científica pode ampliar aquilo que a humanidade consegue compreender e criar.", "contrario": "A obra questiona se a capacidade de criar é suficiente sem responsabilidade pelas consequências."}
 draft: false
 ---
 
@@ -29,6 +30,8 @@ Mais de dois séculos depois, o livro oferece uma discussão atual sobre o progr
 O texto original em inglês está disponível gratuitamente em domínio público.
 
 **Leia:** [Frankenstein, edição original de 1818 no Project Gutenberg](https://www.gutenberg.org/ebooks/41445). Veja também a [edição comentada para cientistas e engenheiros na Biblioteca do Congresso dos EUA](https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/66/80/13/2019668013/2019668013.pdf).
+
+{{< editorial-debate >}}
 
 ## Minha opinião
 

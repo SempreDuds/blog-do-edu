@@ -1,0 +1,16 @@
+<div class="journal-reading-progress" role="progressbar" aria-label="Progresso da leitura" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span></span></div>
+<section class="journal-reader-tools" aria-label="Ferramentas de leitura">
+  <div class="reader-tool-group" role="group" aria-label="Tamanho da fonte">
+    <button type="button" data-reader-font="-1" aria-label="Diminuir fonte" title="Diminuir fonte">A−</button>
+    <button type="button" data-reader-font="0" aria-label="Restaurar fonte" title="Restaurar fonte">A</button>
+    <button type="button" data-reader-font="1" aria-label="Aumentar fonte" title="Aumentar fonte">A+</button>
+  </div>
+  <button type="button" id="edu-focus-toggle" aria-pressed="false">Modo leitura</button>
+  <div class="reader-tool-group" role="group" aria-label="Narração da matéria">
+    <button type="button" id="edu-speak" aria-pressed="false">▶ Ouvir matéria</button>
+    <button type="button" id="edu-stop" hidden>Parar</button>
+  </div>
+  <span role="status" id="edu-reader-status" class="reader-status"></span>
+</section>
+<button id="edu-focus-exit" type="button" hidden>Sair do modo leitura</button>
+<script defer src="{{ "js/reader-tools.js" | relURL }}"></script>

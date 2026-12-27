@@ -7,6 +7,7 @@ tags: ["Backup","Celular","Segurança digital","Armazenamento"]
 image: "images/seu-celular-pode-apagar-suas-memorias.svg"
 assunto: "seguranca-digital"
 resumo: ["A regra 3-2-1 recomenda três cópias, dois tipos de armazenamento e uma cópia fora do local principal.", "Sincronização em nuvem não é necessariamente um backup independente.", "Testar a recuperação dos arquivos ajuda a evitar surpresas."]
+debate: {"tema": "Manter cópias independentes de arquivos", "favor": "Distribuir cópias entre armazenamentos diferentes diminui o risco de uma única falha apagar tudo.", "contrario": "Backups exigem organização, proteção das contas e testes de recuperação; sincronizar arquivos não basta."}
 draft: false
 ---
 
@@ -37,6 +38,8 @@ Dependendo da configuração do serviço, apagar um arquivo do aparelho pode res
 Não basta presumir que tudo está protegido: faça um teste de recuperação.
 
 **Fonte:** [CISA – Opções de backup e regra 3-2-1](https://www.cisa.gov/sites/default/files/publications/data_backup_options.pdf).
+
+{{< editorial-debate >}}
 
 ## Minha opinião
 

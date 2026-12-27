@@ -24,3 +24,9 @@ try {
 {{ else if .IsHome }}
   <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "WebSite" "name" site.Title "url" site.Home.Permalink "description" site.Params.description "inLanguage" "pt-BR" | jsonify | safeJS }}</script>
 {{ end }}
+
+<link rel="manifest" href="{{ "manifest.webmanifest" | relURL }}">
+<meta name="theme-color" content="#13171b">
+<link rel="apple-touch-icon" sizes="180x180" href="{{ "icons/edu-180.png" | relURL }}">
+<meta name="apple-mobile-web-app-capable" content="yes">
+{{ if hugo.IsProduction }}<script defer src="{{ "js/install-journal.js" | relURL }}" data-root="{{ site.Home.RelPermalink }}"></script>{{ end }}

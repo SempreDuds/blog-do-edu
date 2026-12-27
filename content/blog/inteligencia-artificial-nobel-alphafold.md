@@ -7,6 +7,7 @@ tags: ["IA","Ciência","AlphaFold","Prêmio Nobel"]
 image: "images/inteligencia-artificial-nobel-alphafold.svg"
 assunto: "ia"
 resumo: ["Metade do Nobel de Química de 2024 foi concedida a Demis Hassabis e John Jumper pela previsão de estruturas de proteínas.", "O AlphaFold utiliza IA para prever estruturas tridimensionais.", "Previsões ajudam a pesquisa, mas não substituem testes laboratoriais."]
+debate: {"tema": "O uso de IA na ciência", "favor": "A previsão de estruturas proteicas ajuda pesquisadores a formular hipóteses e explorar novas possibilidades.", "contrario": "Uma previsão computacional não comprova a eficácia de medicamentos; experimentos e validação permanecem necessários."}
 draft: false
 ---
 
@@ -29,6 +30,8 @@ A tecnologia pode contribuir para pesquisas sobre doenças, novas moléculas e c
 Enquanto muita gente discute se a IA escreve melhor que um humano, pesquisadores exploram seu potencial para resolver problemas científicos complexos.
 
 **Fonte:** [Comunicado oficial do Prêmio Nobel de Química de 2024](https://www.nobelprize.org/uploads/2024/10/press-chemistryprize2024-3.pdf).
+
+{{< editorial-debate >}}
 
 ## Minha opinião
 

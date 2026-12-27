@@ -7,6 +7,7 @@ tags: ["Samba","Cultura brasileira","História","Bahia","UNESCO"]
 image: "images/samba-historia-alem-do-rio.svg"
 assunto: "musica"
 resumo: ["O samba de roda do Recôncavo Baiano tem raízes afro-brasileiras que remontam ao século XVII.", "A migração dessas tradições influenciou o desenvolvimento do samba urbano no Rio.", "A UNESCO reconheceu o samba de roda em 2005 e o incorporou à lista representativa em 2008."]
+debate: {"tema": "Ampliar a narrativa sobre o samba", "favor": "O destaque ao Recôncavo Baiano reconhece raízes afro-brasileiras e a diversidade da história do gênero.", "contrario": "O reconhecimento dessas raízes não apaga as contribuições posteriores do Rio e de outras comunidades. Não há uma única história de todos os estilos."}
 draft: false
 ---
 
@@ -29,6 +30,8 @@ Isso não significa que todos os estilos de samba sejam iguais ou tenham uma ún
 É uma história construída por muitas gerações.
 
 **Fonte:** [UNESCO – Samba de Roda do Recôncavo da Bahia](https://ich.unesco.org/en/RL/samba-de-roda-of-the-recncavo-of-bahia-00101).
+
+{{< editorial-debate >}}
 
 ## Minha opinião
 

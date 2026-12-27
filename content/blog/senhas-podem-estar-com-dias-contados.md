@@ -7,6 +7,7 @@ tags: ["Segurança digital","Passkeys","Internet","Privacidade"]
 image: "images/senhas-podem-estar-com-dias-contados.svg"
 assunto: "seguranca-digital"
 resumo: ["Passkeys usam chaves criptográficas em vez de senhas compartilhadas.", "A tecnologia aumenta a resistência ao phishing e pode usar o desbloqueio do aparelho.", "A adoção varia conforme o serviço, e a recuperação de contas precisa ser planejada."]
+debate: {"tema": "Substituir senhas por passkeys", "favor": "As chaves de acesso reduzem a exposição a phishing e dispensam a digitação de senhas em serviços compatíveis.", "contrario": "A adoção varia por plataforma, e recuperar contas ou trocar de aparelho precisa ser planejado."}
 draft: false
 ---
 
@@ -31,6 +32,8 @@ Não. A adoção depende de cada aplicativo e plataforma, e ainda existem desafi
 Mas já podemos configurar passkeys em serviços compatíveis. Vale começar pelas contas mais importantes e manter opções seguras de recuperação.
 
 **Fonte:** [FIDO Alliance – Como funcionam as passkeys](https://fidoalliance.org/passkeys/).
+
+{{< editorial-debate >}}
 
 ## Minha opinião
 

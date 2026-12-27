@@ -6,6 +6,7 @@ temas: ["esportes"]
 tags: ["Ponte Preta", "Futebol", "SAF"]
 assunto: "futebol"
 resumo: ["O Conselho Deliberativo aprovou a continuidade do processo da SAF, mas a proposta não alcançou dois terços na votação dos associados.", "A Ponte Preta buscou recuperação judicial; os créditos foram estimados provisoriamente em cerca de R$ 174,9 milhões.", "A SAF ainda depende de novas deliberações; o autor defende sua aprovação na seção de opinião."]
+debate: {"tema": "A transformação da Ponte Preta em SAF", "favor": "Uma SAF pode facilitar a entrada de investimentos e a reorganização da gestão, alternativas defendidas pela diretoria.", "contrario": "Investimentos não são garantia de recuperação. O processo exige aprovação estatutária, transparência e avaliação cuidadosa das condições propostas."}
 draft: false
 ---
 
@@ -26,6 +27,8 @@ Em dezembro, a situação financeira levou o clube a buscar a recuperação judi
 A criação de uma SAF permanece uma possibilidade, mas não está aprovada. A continuidade do projeto dependerá de novas deliberações e do cumprimento das exigências estatutárias.
 
 O desafio para 2027 será conciliar a recuperação financeira com a reconstrução esportiva e preservar a história de um dos clubes mais tradicionais do futebol brasileiro.
+
+{{< editorial-debate >}}
 
 ### Minha opinião: ou a Ponte vira SAF, ou corre o risco de desaparecer
 

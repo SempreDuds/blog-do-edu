@@ -5,8 +5,9 @@
 <main id="content" class="journal">
   <header class="journal-masthead">
     <div class="journal-topline"><span>JORNAL INDEPENDENTE</span><span>{{ if $posts }}{{ with index $posts 0 }}Edição · {{ .Date.Format "02/01/2006" }}{{ end }}{{ else }}Edição inaugural{{ end }}</span><a href="{{ "index.xml" | relURL }}">RSS</a></div>
-    <h1><a href="{{ site.Home.RelPermalink }}">Blog do Edu</a></h1>
+    <h1><a href="{{ site.Home.RelPermalink }}"><img class="journal-brand-mark" src="{{ "icons/edu-mark.svg" | relURL }}" alt="" width="72" height="72"><span>Blog do Edu</span></a></h1>
     <p>Notícias e fatos. Depois, a opinião do Edu.</p>
+    <div class="journal-install"><button type="button" data-install-journal>Instalar no celular</button><div id="edu-install-guide" hidden>Abra o menu de compartilhamento no Safari ou o menu do navegador no Android e adicione o jornal à tela inicial. <a href="{{ "instalar/" | relURL }}">Ver instruções.</a></div></div>
     <nav class="journal-sections" aria-label="Editorias">
       {{ range $topics }}<a href="{{ printf "temas/%s/" .s | relURL }}">{{ .n }}</a>{{ end }}
     </nav>

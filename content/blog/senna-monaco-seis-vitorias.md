@@ -6,6 +6,7 @@ temas: ["esportes"]
 tags: ["Fórmula 1","Ayrton Senna","Automobilismo","Mônaco"]
 image: "images/senna-monaco-seis-vitorias.svg"
 resumo: ["Ayrton Senna venceu seis vezes o Grande Prêmio de Mônaco.", "A última vitória no principado foi em 1993, pela McLaren.", "O circuito de rua valoriza precisão e classificação, além da velocidade."]
+debate: {"tema": "A importância das seis vitórias em Mônaco", "favor": "O desempenho de Senna destaca precisão, concentração e domínio de um dos circuitos mais desafiadores.", "contrario": "Comparações absolutas entre pilotos de épocas diferentes devem considerar mudanças de carros, regras e equipes."}
 draft: false
 ---
 
@@ -28,6 +29,8 @@ Andar rápido é apenas parte do desafio. Em um circuito urbano como Mônaco, pr
 Carros evoluem, regulamentos mudam e equipes atravessam diferentes períodos de domínio. Comparar pilotos de épocas distintas nunca será uma ciência exata.
 
 **Fonte:** [Fórmula 1 – Histórico da McLaren de Senna de 1993](https://www.formula1.com/en/latest/article/the-5-most-expensive-formula-1-cars-ever-to-be-sold-at-auction-including.3UiGZfQsMwTXBxC1jAEk44).
+
+{{< editorial-debate >}}
 
 ## Minha opinião
 

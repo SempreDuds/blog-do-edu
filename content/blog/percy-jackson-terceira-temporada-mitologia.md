@@ -7,6 +7,7 @@ tags: ["Percy Jackson","Disney+","Rick Riordan","Mitologia grega","Fantasia"]
 image: "images/percy-jackson-terceira-temporada-mitologia.svg"
 assunto: "series"
 resumo: ["A terceira temporada adapta A Maldição do Titã, terceiro livro da saga.", "A série aproxima o público moderno de personagens inspirados na mitologia grega.", "Trata-se de ficção; a adaptação não substitui os relatos mitológicos tradicionais."]
+debate: {"tema": "Aprender mitologia por meio de ficção", "favor": "A série pode despertar interesse por literatura, cultura antiga e mitologia grega.", "contrario": "A adaptação toma liberdades criativas; não deve ser confundida com as diferentes tradições mitológicas."}
 draft: false
 ---
 
@@ -27,6 +28,8 @@ Essa combinação abre espaço para despertar curiosidade sobre civilizações a
 É importante lembrar que os acontecimentos apresentados na série são criações ficcionais. As histórias tradicionais da mitologia grega também possuem diferentes versões, e a adaptação de Riordan não pretende substituí-las.
 
 **Fonte:** [Apresentação oficial da terceira temporada pela Disney](https://thewaltdisneycompany.com/news/percy-jackson-season-3-preview/). A página contém detalhes narrativos que podem ser considerados spoilers.
+
+{{< editorial-debate >}}
 
 ## Minha opinião
 

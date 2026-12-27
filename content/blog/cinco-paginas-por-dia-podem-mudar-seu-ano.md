@@ -7,6 +7,7 @@ tags: ["Livros","Hábitos","Disciplina","Metas","2027"]
 image: "images/cinco-paginas-por-dia-podem-mudar-seu-ano.svg"
 assunto: "livros"
 resumo: ["Cinco páginas por dia somam 1.825 páginas em 365 dias.", "Não existe um prazo universal de 21 dias para criar um hábito.", "Uma rotina simples e repetível é mais importante que metas exageradas."]
+debate: {"tema": "Uma meta pequena de leitura", "favor": "Uma meta de cinco páginas torna mais fácil encaixar a leitura na rotina e manter a constância.", "contrario": "Quantidade não é tudo: a compreensão importa, e o ritmo deve ser adaptado ao tempo e às necessidades de cada pessoa."}
 draft: false
 ---
 
@@ -35,6 +36,8 @@ Escolha um livro interessante, deixe-o próximo da cama e estabeleça um momento
 O objetivo não é transformar a leitura em uma obrigação desagradável. É criar espaço para ela na sua vida.
 
 **Fonte:** [University College London – Quanto tempo leva para formar um hábito?](https://blogs.ucl.ac.uk/bsh/tag/66-days/).
+
+{{< editorial-debate >}}
 
 ## Minha opinião
 

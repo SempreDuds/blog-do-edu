@@ -37,7 +37,7 @@ draft: true
 ```
 Escreva o texto abaixo do cabeçalho. Quando estiver pronto para tornar o texto público, altere `draft: true` para `draft: false`. A publicação exclui rascunhos.
 
-Editorias disponíveis: `mundo`, `inovacao`, `esportes`, `cultura-e-vida`. Escolha a editoria principal; use tags para temas específicos. `assunto` reúne matérias afins (ex.: `cinema`, `livros`, `futebol`, `ia`); `resumo` contém 2–3 fatos principais ou hipóteses claramente marcadas.
+Editorias disponíveis: `mundo`, `inovacao`, `esportes`, `cultura-e-vida`. Escolha a editoria principal; use tags para temas específicos. `assunto` reúne matérias afins (ex.: `cinema`, `livros`, `futebol`, `ia`); `resumo` contém 2–3 fatos principais ou hipóteses claramente marcadas. Para comparar perspectivas, inclua `debate: {tema: "Questão", favor: "Argumentos", contrario: "Ressalvas"}` e a chamada `{{< editorial-debate >}}` antes de Minha opinião.
 
 Para alterar o nome do site, edite `title` em hugo.yaml e `content/_index.md`.
 Para alterar a apresentação inicial e os cards, edite `layouts/home.html`.

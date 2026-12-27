@@ -1,0 +1,12 @@
+{{ with .Page.Params.debate }}
+<section class="journal-debate" aria-label="Argumentos e contrapontos">
+  <div class="journal-debate-kicker">ANÁLISE DE PERSPECTIVAS</div>
+  <h2>Argumentos e contrapontos</h2>
+  <p class="journal-debate-topic">{{ .tema }}</p>
+  <div class="journal-debate-grid">
+    <div><h3>Pontos a favor</h3><p>{{ .favor }}</p></div>
+    <div><h3>Contrapontos e ressalvas</h3><p>{{ .contrario }}</p></div>
+  </div>
+  <p class="journal-debate-note">Comparação de perspectivas para contextualizar o assunto; não são novas informações confirmadas.</p>
+</section>
+{{ end }}

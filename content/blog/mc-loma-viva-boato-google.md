@@ -7,6 +7,7 @@ tags: ["MC Loma","Google","Desinformação","Internet"]
 image: "images/mc-loma-informacao-falsa.svg"
 assunto: "musica"
 resumo: ["MC Loma está viva; a informação de falecimento exibida pelo Google era falsa.", "Segundo a cobertura citada, a cantora publicou registros de uma viagem e o dado incorreto foi corrigido.", "Não há evidência apresentada de que a IA tenha causado o erro."]
+debate: {"tema": "Confiar em painéis de busca", "favor": "Painéis resumidos facilitam encontrar informações rapidamente.", "contrario": "Um resultado de busca não é prova por si só: neste caso, a informação de falecimento era falsa e foi corrigida."}
 draft: false
 ---
 
@@ -29,6 +30,8 @@ Não há evidência de que uma inteligência artificial tenha causado a falha. E
 A situação mostra como a aparência de uma informação pode influenciar a confiança das pessoas. Um dado apresentado em um painel de uma plataforma conhecida parece mais confiável do que uma postagem aleatória, mas nenhum dos dois é uma garantia de verdade.
 
 Quando o assunto envolve a vida de alguém, a responsabilidade deve ser ainda maior.
+
+{{< editorial-debate >}}
 
 ### Minha opinião
 

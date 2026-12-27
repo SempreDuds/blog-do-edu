@@ -7,6 +7,7 @@ tags: ["IA", "Futuro", "Computação", "Tecnologia"]
 editorial: opiniao
 assunto: "ia"
 resumo: ["Hipótese do autor: telas e teclados podem perder protagonismo para assistentes de IA e dispositivos vestíveis.", "Interações por voz poderiam facilitar tarefas profissionais, estudos e atividades cotidianas.", "O texto também alerta para riscos à privacidade, à autonomia e à responsabilidade humana."]
+debate: {"tema": "A computação por voz e dispositivos vestíveis", "favor": "Assistentes pessoais poderiam reduzir etapas manuais e facilitar tarefas sem depender de uma tela.", "contrario": "A dependência, a privacidade e o controle humano se tornariam ainda mais importantes. A troca de interface é uma hipótese, não um fato confirmado."}
 draft: false
 ---
 
@@ -47,6 +48,8 @@ Imagine olhar para a geladeira e pedir sugestões de refeições com o que você
 ### Na saúde
 
 Dispositivos inteligentes poderiam acompanhar indicadores do corpo, perceber alterações nos padrões habituais e ajudar a organizar informações para uma consulta médica, sem substituir o diagnóstico profissional.
+
+{{< editorial-debate >}}
 
 ## E daí para pior
 

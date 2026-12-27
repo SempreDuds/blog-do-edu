@@ -1,5 +1,5 @@
 {{ define "main" }}
-  <div class="hx:mx-auto hx:flex hextra-max-page-width">
+  <div class="edu-article-shell hx:mx-auto hx:flex hextra-max-page-width">
     {{ partial "sidebar.html" (dict "context" . "disableSidebar" true "displayPlaceholder" true) }}
     {{ partial "toc.html" . }}
     <article class="hx:w-full hx:break-words hx:flex hx:min-h-[calc(100vh-var(--navbar-height))] hx:min-w-0 hx:justify-center hx:pb-8 hx:pr-[calc(env(safe-area-inset-right)-1.5rem)]">
@@ -41,6 +41,7 @@
           {{- end -}}
         </div>
         <div class="journal-article-note">{{ if eq .Params.editorial "opiniao" }}<strong>Artigo de opinião</strong> · <a href="{{ "autor/" | relURL }}">Edu</a><br>Visão pessoal do autor; previsões e interpretações não são fatos confirmados.{{ else }}<strong>Informação e opinião</strong> · <a href="{{ "autor/" | relURL }}">Edu</a><br>Informações e contexto na matéria; a opinião pessoal do autor aparece separadamente ao final, quando aplicável.{{ end }}</div>
+        {{ partial "reader-tools.html" . }}
         <section class="journal-summary" aria-labelledby="summary-title">
           <h2 id="summary-title">Em 1 minuto</h2>
           {{ with .Params.resumo }}<ul>{{ range . }}<li>{{ . }}</li>{{ end }}</ul>{{ else }}<p>{{ .Description | default (.Summary | plainify) }}</p>{{ end }}

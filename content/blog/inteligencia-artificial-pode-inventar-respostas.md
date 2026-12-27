@@ -7,6 +7,7 @@ tags: ["IA","Chatbots","Tecnologia","Desinformação"]
 image: "images/inteligencia-artificial-pode-inventar-respostas.svg"
 assunto: "ia"
 resumo: ["Uma IA pode gerar informações incorretas com aparência convincente.", "O fenômeno é conhecido como alucinação e pode envolver citações inventadas.", "Conferir documentos e fontes independentes continua indispensável."]
+debate: {"tema": "Usar IA para pesquisar e trabalhar", "favor": "A tecnologia pode organizar informações, acelerar tarefas e ajudar a explorar perguntas.", "contrario": "Uma resposta fluente pode conter erros ou referências inexistentes. Dados decisivos precisam de verificação independente."}
 draft: false
 ---
 
@@ -34,6 +35,8 @@ Isso não significa que a ferramenta seja inútil. Significa que precisamos apre
 A IA pode acelerar pesquisas, organizar pensamentos e aumentar nossa produtividade. Mas a responsabilidade pela verificação continua existindo.
 
 **Fonte:** [NIST – Perfil de gerenciamento de riscos da IA generativa](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf).
+
+{{< editorial-debate >}}
 
 ## Minha opinião
 

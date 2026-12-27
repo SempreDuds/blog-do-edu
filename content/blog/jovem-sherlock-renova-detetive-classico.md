@@ -7,6 +7,7 @@ tags: ["Jovem Sherlock","Sherlock Holmes","Guy Ritchie","Prime Video","Mistério
 image: "images/jovem-sherlock-renova-detetive-classico.svg"
 assunto: "series"
 resumo: ["A série explora a juventude de Sherlock Holmes, com Hero Fiennes Tiffin no papel principal.", "Guy Ritchie participa da criação, e a primeira temporada tem oito episódios.", "A proposta é revisitar o personagem clássico sem depender de sua versão mais conhecida."]
+debate: {"tema": "Reinventar um personagem clássico", "favor": "Uma história sobre a juventude permite explorar o desenvolvimento do detetive por outros ângulos.", "contrario": "Modificar características centrais demais pode afastar quem aprecia a identidade tradicional do personagem."}
 draft: false
 ---
 
@@ -27,6 +28,8 @@ Em vez de depender exclusivamente da imagem do investigador experiente, uma hist
 Mas existe um desafio: criar novidades sem descaracterizar aquilo que conquistou os leitores e espectadores ao longo das gerações.
 
 **Fonte:** [Guia oficial da Amazon sobre a série](https://www.aboutamazon.com/news/entertainment/guy-ritchie-sherlock-holmes-young-sherlock-prime-video). A página apresenta detalhes narrativos, portanto evite-a se estiver fugindo de spoilers.
+
+{{< editorial-debate >}}
 
 ## Minha opinião
 

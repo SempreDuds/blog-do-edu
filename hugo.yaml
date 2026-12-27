@@ -33,8 +33,11 @@ menu:
     - name: Mais lidas
       pageRef: /estatisticas
       weight: 6
-    - name: Buscar
+    - name: Instalar
+      pageRef: /instalar
       weight: 7
+    - name: Buscar
+      weight: 8
       params:
         type: search
 params:
@@ -42,7 +45,12 @@ params:
   title: "Blog do Edu"
   navbar:
     displayTitle: true
-    displayLogo: false
+    displayLogo: true
+    logo:
+      path: icons/edu-mark.svg
+      dark: icons/edu-mark.svg
+      width: 28
+      height: 28
   theme:
     default: dark
     displayToggle: true

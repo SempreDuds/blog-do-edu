@@ -7,6 +7,7 @@ tags: ["Premier League","Manchester City","Newcastle","Futebol"]
 image: "images/city-newcastle-boxing-day.svg"
 assunto: "futebol"
 resumo: ["O Manchester City derrotou o Newcastle por 2 a 1 no Boxing Day.", "Haaland e Doku marcaram para os visitantes; Jacob Murphy fez o gol do Newcastle.", "A vitória levou o City a 34 pontos e manteve a disputa pelo título aberta."]
+debate: {"tema": "A vitória do Manchester City", "favor": "O time recuperou a vantagem e conquistou três pontos relevantes fora de casa.", "contrario": "A falha que permitiu o empate mostrou como erros individuais podem colocar o resultado em risco."}
 draft: false
 ---
 
@@ -25,6 +26,8 @@ O empate durou pouco. Jérémy Doku recolocou o Manchester City na frente. Após
 Com a vitória, o City chegou a **34 pontos**, retomando provisoriamente a vice-liderança. O Arsenal tinha 37 pontos ao final do jogo e ainda enfrentaria o Crystal Palace na rodada.
 
 É uma diferença que mantém a pressão sobre o líder. O campeonato ainda tem muito pela frente, e cada ponto conquistado fora de casa pode fazer a diferença na reta final.
+
+{{< editorial-debate >}}
 
 ### Minha opinião
 

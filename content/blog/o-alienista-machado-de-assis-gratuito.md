@@ -7,6 +7,7 @@ tags: ["Machado de Assis","O Alienista","Literatura brasileira","Leitura","Domí
 image: "images/o-alienista-machado-de-assis-gratuito.svg"
 assunto: "livros"
 resumo: ["O Alienista integra Papéis Avulsos, publicado em 1882.", "Machado de Assis explora ciência, poder e autoridade por meio de humor e ironia.", "A coletânea está disponível gratuitamente no portal do Ministério da Educação."]
+debate: {"tema": "Começar a ler pelos clássicos", "favor": "O Alienista é uma obra acessível gratuitamente, com humor e discussões sobre poder e autoridade.", "contrario": "A linguagem e o contexto histórico podem exigir uma leitura mais cuidadosa; isso não diminui seu valor."}
 draft: false
 ---
 
@@ -27,6 +28,8 @@ O humor e a ironia são elementos fundamentais da escrita de Machado de Assis. P
 E existe uma vantagem: você não precisa gastar dinheiro para conhecer a obra. O Ministério da Educação disponibiliza gratuitamente uma versão digital da coletânea.
 
 **Leia gratuitamente:** [Papéis Avulsos, no portal Machado de Assis do MEC](https://machado.mec.gov.br/obra-completa-lista/item/download/29_008edfdf58623bb13d27157722a7281e).
+
+{{< editorial-debate >}}
 
 ## Minha opinião
 
