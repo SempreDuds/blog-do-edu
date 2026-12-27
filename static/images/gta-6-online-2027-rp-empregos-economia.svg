@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" role="img" aria-labelledby="title desc">
+ <title id="title">GTA 6 Online: Vice City em 2027?</title><desc id="desc">Ilustração vetorial original de uma cidade litorânea neon com edifícios, palmeiras e avenida, representando a expectativa pelo futuro multiplayer.</desc>
+ <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1d1730"/><stop offset=".62" stop-color="#131e30"/><stop offset="1" stop-color="#10151e"/></linearGradient><linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f5b69f"/><stop offset="1" stop-color="#a94b96"/></linearGradient><pattern id="grain" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M0 18L18 0" stroke="#e4d8ed" stroke-width=".45" opacity=".12"/></pattern></defs>
+ <rect width="800" height="420" fill="url(#bg)"/><rect width="800" height="420" fill="url(#grain)"/>
+ <path d="M42 42H758M42 378H758" fill="none" stroke="#99cbd4" opacity=".45"/>
+ <circle cx="620" cy="161" r="90" fill="url(#sun)" opacity=".9"/><path d="M532 159H708M535 180H705M544 201H696M555 220H685" stroke="#2b2140" opacity=".55" stroke-width="3"/>
+ <g fill="#182335" stroke="#74bcc9" stroke-width="1.5" opacity=".96"><path d="M468 270v-98h42v98M514 270V143h58v127M579 270V118h49v152M633 270v-82h43v82M680 270V151h50v119M734 270v-56h25v56"/></g>
+ <g stroke="#e89cc5" opacity=".8"><path d="M522 161h42m-42 18h42m-42 18h42m-42 18h42m-42 18h42m26-95h34m-34 19h34m-34 19h34m-34 19h34m-34 19h34m-34 19h34m60-70h36m-36 20h36m-36 20h36m-36 20h36"/></g>
+ <path d="M448 270h311M450 285h309L795 367H420z" fill="#101620" stroke="#74bcc9" stroke-width="2"/><path d="M595 285l-25 82m61-82 27 82" stroke="#eeb5c7" stroke-width="2" stroke-dasharray="10 8"/>
+ <g fill="none" stroke="#c7d4b8" stroke-width="3" stroke-linecap="round"><path d="M460 264q10-64 0-103m0 0q-29-20-39-5m39 5q-8-27-15-34m15 34q26-28 43-13m-43 13q35-2 44 11M743 267q-9-58 0-98m0 0q-26-23-39-6m39 6q3-30 18-40m-18 40q27-13 37 4"/></g>
+ <rect x="42" y="58" width="10" height="268" fill="#87c5d0"/>
+ <g fill="#f0eced" font-family="Georgia,serif"><text x="69" y="92" font-family="system-ui,sans-serif" font-size="14" font-weight="700" letter-spacing="3" fill="#87c5d0">CULTURA E VIDA · GAMES</text><text x="66" y="168" font-size="52" font-weight="700">GTA 6 ONLINE</text><text x="68" y="225" font-size="40" font-weight="700" fill="#f3c0d0">VICE CITY EM</text><text x="68" y="291" font-size="63" font-weight="700">2027?</text><text x="70" y="326" font-family="system-ui,sans-serif" font-size="17" fill="#a9c9d0">RP · EMPREGOS · ECONOMIA</text></g>
+ <rect x="42" y="348" width="716" height="30" fill="#10151f" opacity=".8"/><text x="53" y="368" font-family="system-ui,sans-serif" font-size="11" letter-spacing="2.3" fill="#e6d7e1">BLOG DO EDU · TEORIAS E FATOS</text>
+</svg>
