@@ -5,6 +5,7 @@
     <button type="button" data-reader-font="0" aria-label="Restaurar fonte" title="Restaurar fonte">A</button>
     <button type="button" data-reader-font="1" aria-label="Aumentar fonte" title="Aumentar fonte">A+</button>
   </div>
+  {{ partial "contrast-button.html" (dict "compact" false) }}
   <button type="button" id="edu-focus-toggle" aria-pressed="false">Modo leitura</button>
   <div class="reader-tool-group" role="group" aria-label="Narração da matéria">
     <button type="button" id="edu-speak" aria-pressed="false">▶ Ouvir matéria</button>

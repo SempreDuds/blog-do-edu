@@ -30,3 +30,6 @@ try {
 <link rel="apple-touch-icon" sizes="180x180" href="{{ "icons/edu-180.png" | relURL }}">
 <meta name="apple-mobile-web-app-capable" content="yes">
 {{ if hugo.IsProduction }}<script defer src="{{ "js/install-journal.js" | relURL }}" data-root="{{ site.Home.RelPermalink }}"></script>{{ end }}
+
+<script>try { if (localStorage.getItem('edu-high-contrast') === '1') document.documentElement.classList.add('edu-high-contrast'); } catch (_) {}</script>
+<script defer src="{{ "js/contrast.js" | relURL }}"></script>

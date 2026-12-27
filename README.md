@@ -46,3 +46,5 @@ Para editar a página Sobre, use `content/about.md`.
 
 ## Licença do tema
 Hextra e o starter são licenciados sob MIT. Os avisos de licença originais estão incluídos.
+
+Para avaliações, inclua `avaliacao: {obra: "Título", tipo: "Livro"}` no cabeçalho. Acrescente `nota: 8.5` e `comentario` dentro desse objeto **apenas quando o Edu informar sua nota pessoal**. O intervalo válido é 0 a 10.

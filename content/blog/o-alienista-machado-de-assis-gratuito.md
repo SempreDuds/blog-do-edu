@@ -8,6 +8,7 @@ image: "images/o-alienista-machado-de-assis-gratuito.svg"
 assunto: "livros"
 resumo: ["O Alienista integra Papéis Avulsos, publicado em 1882.", "Machado de Assis explora ciência, poder e autoridade por meio de humor e ironia.", "A coletânea está disponível gratuitamente no portal do Ministério da Educação."]
 debate: {"tema": "Começar a ler pelos clássicos", "favor": "O Alienista é uma obra acessível gratuitamente, com humor e discussões sobre poder e autoridade.", "contrario": "A linguagem e o contexto histórico podem exigir uma leitura mais cuidadosa; isso não diminui seu valor."}
+avaliacao: {"obra": "O Alienista", "tipo": "Livro"}
 draft: false
 ---
 

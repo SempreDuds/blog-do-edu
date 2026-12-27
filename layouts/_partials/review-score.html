@@ -1,0 +1,7 @@
+{{ if and (isset . "nota") (ne .nota nil) }}
+  {{ $score := float .nota }}
+  {{ if and (ge $score 0) (le $score 10) }}
+    <div class="journal-review-score"><strong>{{ replace (printf "%.1f" $score) "." "," }}</strong><span>/ 10</span></div>
+    <progress max="10" value="{{ $score }}" aria-label="Nota do Edu"></progress>
+  {{ else }}<p class="journal-review-pending">Nota ainda não definida pelo autor.</p>{{ end }}
+{{ else }}<p class="journal-review-pending">Nota ainda não definida pelo autor.</p>{{ end }}

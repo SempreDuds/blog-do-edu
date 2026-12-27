@@ -1,9 +1,9 @@
 const PREFIX = 'blog-do-edu-pwa-';
-const CACHE = PREFIX + 'v1';
+const CACHE = PREFIX + 'v2';
 const SCOPE = new URL(self.registration.scope);
 const resolve = path => new URL(path,SCOPE).href;
 const offline = resolve('offline.html');
-const shell = ['','offline.html','manifest.webmanifest','icons/edu-192.png','icons/edu-512.png','icons/edu-180.png','icons/edu-mark.svg','js/reader-tools.js','js/install-journal.js','js/share-article.js'].map(resolve);
+const shell = ['','offline.html','manifest.webmanifest','icons/edu-192.png','icons/edu-512.png','icons/edu-180.png','icons/edu-mark.svg','js/reader-tools.js','js/install-journal.js','js/share-article.js','js/contrast.js'].map(resolve);
 self.addEventListener('install',event => event.waitUntil((async()=>{
   const cache=await caches.open(CACHE);await cache.addAll(shell);
   const home=await cache.match(resolve(''));

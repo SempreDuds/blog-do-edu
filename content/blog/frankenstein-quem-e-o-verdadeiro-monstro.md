@@ -8,6 +8,7 @@ image: "images/frankenstein-quem-e-o-verdadeiro-monstro.svg"
 assunto: "livros"
 resumo: ["Frankenstein é o sobrenome do cientista Victor, não da criatura.", "O romance de Mary Shelley foi publicado em 1818 e discute responsabilidade e ambição científica.", "O original em inglês está disponível gratuitamente em domínio público."]
 debate: {"tema": "Progresso e responsabilidade", "favor": "A inovação científica pode ampliar aquilo que a humanidade consegue compreender e criar.", "contrario": "A obra questiona se a capacidade de criar é suficiente sem responsabilidade pelas consequências."}
+avaliacao: {"obra": "Frankenstein", "tipo": "Livro"}
 draft: false
 ---
 

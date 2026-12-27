@@ -8,6 +8,7 @@ image: "images/jovem-sherlock-renova-detetive-classico.svg"
 assunto: "series"
 resumo: ["A série explora a juventude de Sherlock Holmes, com Hero Fiennes Tiffin no papel principal.", "Guy Ritchie participa da criação, e a primeira temporada tem oito episódios.", "A proposta é revisitar o personagem clássico sem depender de sua versão mais conhecida."]
 debate: {"tema": "Reinventar um personagem clássico", "favor": "Uma história sobre a juventude permite explorar o desenvolvimento do detetive por outros ângulos.", "contrario": "Modificar características centrais demais pode afastar quem aprecia a identidade tradicional do personagem."}
+avaliacao: {"obra": "Jovem Sherlock", "tipo": "Série"}
 draft: false
 ---
 

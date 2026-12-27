@@ -33,11 +33,8 @@ menu:
     - name: Mais lidas
       pageRef: /estatisticas
       weight: 6
-    - name: Instalar
-      pageRef: /instalar
-      weight: 7
     - name: Buscar
-      weight: 8
+      weight: 7
       params:
         type: search
 params:

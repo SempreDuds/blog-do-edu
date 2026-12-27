@@ -18,4 +18,4 @@ Este jornal nasceu da minha vontade de acompanhar notícias, entender como o mun
 
 Acredito que os fatos precisam estar claros antes de qualquer opinião. Por isso, o jornal separa informações e contexto das análises pessoais. Nem toda previsão é um fato, nem toda divergência precisa virar uma briga. O objetivo é informar, questionar, aprender e compartilhar ideias.
 
-Este é um projeto independente. [Conheça nossa proposta editorial](../about/) ou [explore as quatro editorias](../temas/).
+Este é um projeto independente. Uso inteligência artificial para agilizar pesquisa, organização e redação; a visão editorial e minhas opiniões são de minha responsabilidade. Saiba mais em [transparência sobre IA](../transparencia/). [Conheça nossa proposta editorial](../about/) ou [explore as quatro editorias](../temas/).

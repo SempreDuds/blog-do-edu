@@ -1,0 +1,18 @@
+{{ define "main" }}
+{{ partial "sidebar.html" (dict "context" . "disableSidebar" true "displayPlaceholder" false) }}
+<main id="content" class="journal journal-stats journal-reviews-index">
+  <header class="journal-heading"><h1>Avaliações do Edu</h1><a href="{{ "temas/cultura-e-vida/" | relURL }}">Cultura e Vida</a></header>
+  <p class="journal-deck">Notas pessoais de 0 a 10 para filmes, séries, livros e jogos. As notas são atribuídas pelo autor; obras ainda não avaliadas aparecem sem nota.</p>
+  <div class="journal-review-list">
+  {{ range where site.RegularPages "Section" "blog" }}
+    {{ $p := . }}{{ with .Params.avaliacao }}<article class="journal-review">
+      <div class="journal-review-label">{{ upper .tipo }}</div>
+      <h2><a href="{{ $p.RelPermalink }}">{{ .obra }}</a></h2>
+      {{ partial "review-score.html" . }}
+      {{ with .comentario }}<p>{{ . }}</p>{{ end }}
+      <a class="journal-read" href="{{ $p.RelPermalink }}">Ler matéria</a>
+    </article>{{ end }}
+  {{ end }}
+  </div>
+</main>
+{{ end }}

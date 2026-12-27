@@ -1,0 +1,10 @@
+{{ with .Params.avaliacao }}
+<section class="journal-review" aria-label="Avaliação pessoal do Edu">
+  <div class="journal-review-label">AVALIAÇÃO PESSOAL · {{ upper .tipo }}</div>
+  <h2>{{ .obra }}</h2>
+  {{ partial "review-score.html" . }}
+  {{ with .comentario }}<p>{{ . }}</p>{{ end }}
+  <p class="journal-review-note">Escala de 0 a 10. Uma nota só aparece quando definida pelo Edu. A ausência de nota não representa uma avaliação negativa.</p>
+  <a href="{{ "avaliacoes/" | relURL }}">Ver todas as avaliações</a>
+</section>
+{{ end }}

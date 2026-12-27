@@ -40,7 +40,7 @@
             {{- end -}}
           {{- end -}}
         </div>
-        <div class="journal-article-note">{{ if eq .Params.editorial "opiniao" }}<strong>Artigo de opinião</strong> · <a href="{{ "autor/" | relURL }}">Edu</a><br>Visão pessoal do autor; previsões e interpretações não são fatos confirmados.{{ else }}<strong>Informação e opinião</strong> · <a href="{{ "autor/" | relURL }}">Edu</a><br>Informações e contexto na matéria; a opinião pessoal do autor aparece separadamente ao final, quando aplicável.{{ end }}</div>
+        <div class="journal-article-note">{{ if eq .Params.editorial "opiniao" }}<strong>Artigo de opinião</strong> · <a href="{{ "autor/" | relURL }}">Edu</a><br>Visão pessoal do autor; previsões e interpretações não são fatos confirmados.{{ else }}<strong>Informação e opinião</strong> · <a href="{{ "autor/" | relURL }}">Edu</a><br>Informações e contexto na matéria; a opinião pessoal do autor aparece separadamente ao final, quando aplicável.{{ end }}<br><a class="journal-ai-note" href="{{ "transparencia/" | relURL }}">Produção com auxílio de IA · opinião editorial do Edu</a></div>
         {{ partial "reader-tools.html" . }}
         <section class="journal-summary" aria-labelledby="summary-title">
           <h2 id="summary-title">Em 1 minuto</h2>
@@ -49,6 +49,7 @@
         <div class="content">
           {{ .Content }}
         </div>
+        {{ partial "article-review.html" . }}
         {{ partial "article-share.html" . }}
         {{ partial "article-related.html" . }}
         {{- partial "components/last-updated.html" . -}}

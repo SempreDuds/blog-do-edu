@@ -7,12 +7,11 @@
     <div class="journal-topline"><span>JORNAL INDEPENDENTE</span><span>{{ if $posts }}{{ with index $posts 0 }}Edição · {{ .Date.Format "02/01/2006" }}{{ end }}{{ else }}Edição inaugural{{ end }}</span><a href="{{ "index.xml" | relURL }}">RSS</a></div>
     <h1><a href="{{ site.Home.RelPermalink }}"><img class="journal-brand-mark" src="{{ "icons/edu-mark.svg" | relURL }}" alt="" width="72" height="72"><span>Blog do Edu</span></a></h1>
     <p>Notícias e fatos. Depois, a opinião do Edu.</p>
-    <div class="journal-install"><button type="button" data-install-journal>Instalar no celular</button><div id="edu-install-guide" hidden>Abra o menu de compartilhamento no Safari ou o menu do navegador no Android e adicione o jornal à tela inicial. <a href="{{ "instalar/" | relURL }}">Ver instruções.</a></div></div>
     <nav class="journal-sections" aria-label="Editorias">
       {{ range $topics }}<a href="{{ printf "temas/%s/" .s | relURL }}">{{ .n }}</a>{{ end }}
     </nav>
   </header>
-  <div class="journal-editorial-note">Jornal de notícias e opinião pessoal. As matérias apresentam informações, contexto e fontes; a análise do autor vem em uma seção separada.</div>
+  <div class="journal-editorial-note">Jornal de notícias e opinião pessoal. As matérias apresentam informações, contexto e fontes; a análise do autor vem em uma seção separada. Produção com auxílio de IA. <a href="{{ "transparencia/" | relURL }}">Como utilizo IA</a>.</div>
   <div class="journal-heading"><h2>Em destaque</h2><span>Últimas publicações</span></div>
   {{ if $posts }}
   <section class="journal-front" aria-label="Manchetes">
@@ -51,6 +50,6 @@
     </aside>
   </section>
   {{ else }}<p class="journal-empty">Os primeiros artigos estão a caminho.</p>{{ end }}
-  <footer class="journal-bottom"><span>Blog do Edu</span><a href="{{ "about/" | relURL }}">Sobre</a><a href="{{ "autor/" | relURL }}">Autor</a><a href="{{ "index.xml" | relURL }}">RSS</a></footer>
+  <footer class="journal-bottom"><span>Blog do Edu</span><a href="{{ "about/" | relURL }}">Sobre</a><a href="{{ "autor/" | relURL }}">Autor</a><a href="{{ "avaliacoes/" | relURL }}">Avaliações</a><a href="{{ "transparencia/" | relURL }}">Transparência</a><a href="{{ "index.xml" | relURL }}">RSS</a></footer>
 </main>
 {{ end }}
