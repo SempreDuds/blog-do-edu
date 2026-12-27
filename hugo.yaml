@@ -27,12 +27,16 @@ menu:
     - name: Sobre
       pageRef: /about
       weight: 4
-    - name: Buscar
+    - name: Mais lidas
+      pageRef: /estatisticas
       weight: 5
+    - name: Buscar
+      weight: 6
       params:
         type: search
 params:
-  description: "Um espaço para ideias, cultura, tecnologia e vida cotidiana."
+  description: "Jornal independente de notícias, cultura, esportes, tecnologia e opinião pessoal do Edu."
+  title: "Blog do Edu"
   navbar:
     displayTitle: true
     displayLogo: false

@@ -4,13 +4,14 @@
 {{ partial "sidebar.html" (dict "context" . "disableSidebar" true "displayPlaceholder" false) }}
 <main id="content" class="journal">
   <header class="journal-masthead">
-    <div class="journal-topline"><span>PUBLICAÇÃO INDEPENDENTE</span><span>{{ if $posts }}{{ with index $posts 0 }}Edição · {{ .Date.Format "02/01/2006" }}{{ end }}{{ else }}Edição inaugural{{ end }}</span><a href="{{ "index.xml" | relURL }}">RSS</a></div>
+    <div class="journal-topline"><span>JORNAL INDEPENDENTE</span><span>{{ if $posts }}{{ with index $posts 0 }}Edição · {{ .Date.Format "02/01/2006" }}{{ end }}{{ else }}Edição inaugural{{ end }}</span><a href="{{ "index.xml" | relURL }}">RSS</a></div>
     <h1><a href="{{ site.Home.RelPermalink }}">Blog do Edu</a></h1>
-    <p>Notícias, cultura, tecnologia e opinião</p>
+    <p>Notícias e fatos. Depois, a opinião do Edu.</p>
     <nav class="journal-sections" aria-label="Editorias">
       {{ range $topics }}<a href="{{ printf "temas/%s/" .s | relURL }}">{{ .n }}</a>{{ end }}
     </nav>
   </header>
+  <div class="journal-editorial-note">Jornal de notícias e opinião pessoal. As matérias apresentam informações, contexto e fontes; a análise do autor vem em uma seção separada.</div>
   <div class="journal-heading"><h2>Em destaque</h2><span>Últimas publicações</span></div>
   {{ if $posts }}
   <section class="journal-front" aria-label="Manchetes">
@@ -39,12 +40,13 @@
       {{ else }}<p class="journal-muted">Novos artigos serão publicados em breve.</p>{{ end }}
     </div>
     <aside class="journal-editions">
+      <div class="journal-popular">{{ partial "popular.html" (dict "context" . "limit" 5) }}</div>
       <h2 class="journal-column-title">Editorias</h2>
       {{ range $topics }}
         {{ $term := site.GetPage (printf "/temas/%s" .s) }}
         <a href="{{ printf "temas/%s/" .s | relURL }}"><span>{{ .n }}</span>{{ with $term }}<span>{{ len .RegularPages }}</span>{{ end }}</a>
       {{ end }}
-      <div class="journal-about"><h3>Sobre o jornal</h3><p>Um espaço pessoal para acompanhar o mundo, compartilhar ideias e refletir sobre o cotidiano.</p><a href="{{ "about/" | relURL }}">Conheça o blog</a></div>
+      <div class="journal-about"><h3>Sobre o jornal</h3><p>Jornal independente de informações e análises. Primeiro os fatos; depois, a opinião pessoal do Edu.</p><a href="{{ "about/" | relURL }}">Conheça o blog</a></div>
     </aside>
   </section>
   {{ else }}<p class="journal-empty">Os primeiros artigos estão a caminho.</p>{{ end }}

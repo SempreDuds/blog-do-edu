@@ -5,3 +5,7 @@ resources/
 
 # Editor
 .vscode/
+
+# Generated aggregate counters
+data/readings.json
+__pycache__/

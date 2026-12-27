@@ -12,3 +12,15 @@ try {
   }
 } catch (_) {}
 </script>
+
+<meta name="author" content="Edu">
+{{ if and .IsPage (eq .Section "blog") }}
+  {{ $image := .Params.image }}
+  {{ if not $image }}{{ if in .Params.tags "Ponte Preta" }}{{ $image = "images/futebol-editorial.svg" }}{{ else if in .Params.temas "tecnologia" }}{{ $image = "images/computacao-editorial.svg" }}{{ end }}{{ end }}
+  {{ $schema := dict "@context" "https://schema.org" "@type" "Article" "headline" .Title "description" (.Description | default .Summary | plainify) "datePublished" (.Date.Format "2006-01-02T15:04:05-07:00") "dateModified" (.Lastmod.Format "2006-01-02T15:04:05-07:00") "inLanguage" "pt-BR" "mainEntityOfPage" .Permalink "author" (dict "@type" "Person" "name" "Edu" "url" ("about/" | absURL)) "publisher" (dict "@type" "Organization" "name" site.Title "url" site.Home.Permalink) }}
+  {{ with $image }}{{ $schema = merge $schema (dict "image" (slice (. | absURL))) }}<meta property="og:image" content="{{ . | absURL }}"><meta name="twitter:image" content="{{ . | absURL }}">{{ end }}
+  <script type="application/ld+json">{{ $schema | jsonify | safeJS }}</script>
+  {{ if hugo.IsProduction }}<script defer src="{{ "js/readings.js" | relURL }}" data-article="{{ .Permalink }}"></script>{{ end }}
+{{ else if .IsHome }}
+  <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "WebSite" "name" site.Title "url" site.Home.Permalink "description" site.Params.description "inLanguage" "pt-BR" | jsonify | safeJS }}</script>
+{{ end }}

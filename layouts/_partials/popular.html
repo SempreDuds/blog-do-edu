@@ -1,0 +1,20 @@
+{{ $stats := site.Data.readings | default (dict "available" false "entries" (slice)) }}
+{{ $rows := slice }}
+{{ range $stats.entries }}
+  {{ $entry := . }}
+  {{ with site.GetPage (printf "/blog/%s" $entry.slug) }}
+    {{ if gt $entry.views 0 }}{{ $rows = $rows | append (dict "page" . "views" $entry.views) }}{{ end }}
+  {{ end }}
+{{ end }}
+{{ $rows = sort $rows "views" "desc" }}
+<section class="journal-most-read" aria-label="Ranking de matérias mais lidas">
+  {{ if not .full }}<h2 class="journal-column-title">Mais lidas</h2>{{ end }}
+  {{ if $stats.available }}
+    {{ if .full }}<div class="journal-stat-total"><strong>{{ $stats.total }}</strong> visualizações de matérias registradas</div>{{ end }}
+    {{ if $rows }}<ol class="journal-ranking">
+      {{ range first .limit $rows }}<li><a href="{{ .page.RelPermalink }}"><span>{{ .page.Title }}</span><small>{{ .views }} {{ if eq .views 1 }}visualização{{ else }}visualizações{{ end }}</small></a></li>{{ end }}
+    </ol>{{ else }}<p class="journal-muted">A contagem começou agora. Assim que chegarem acessos registrados, o ranking aparece aqui.</p>{{ end }}
+    {{ with $stats.updated }}<p class="journal-ranking-date">Atualizado em {{ . }} (horário de Brasília)</p>{{ end }}
+  {{ else }}<p class="journal-muted">Aguardando dados do contador de acessos. O ranking não usa números estimados ou inventados.</p>{{ end }}
+  {{ if not .full }}<a class="journal-read" href="{{ "estatisticas/" | relURL }}">Ver ranking completo</a>{{ end }}
+</section>

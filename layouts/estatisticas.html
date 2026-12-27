@@ -1,0 +1,9 @@
+{{ define "main" }}
+{{ partial "sidebar.html" (dict "context" . "disableSidebar" true "displayPlaceholder" false) }}
+<main id="content" class="journal journal-stats">
+  <header class="journal-heading"><h1>Mais lidas</h1><a href="{{ site.Home.RelPermalink }}">Voltar à capa</a></header>
+  <p class="journal-deck">As matérias que mais despertam interesse no Blog do Edu, de acordo com os acessos registrados.</p>
+  {{ partial "popular.html" (dict "context" . "limit" 10000 "full" true) }}
+  <p class="journal-muted">Contagem aproximada de visualizações desde 26/12/2026. Não equivale a leitores únicos. <a href="{{ "about/" | relURL }}">Sobre a metodologia e privacidade.</a></p>
+</main>
+{{ end }}
