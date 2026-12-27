@@ -12,7 +12,7 @@ debate: {"tema": "Começar a ler pelos clássicos", "favor": "O Alienista é uma
 avaliacao: {"obra":"O Alienista","tipo":"Livro","estado":"nao-avaliado"}
 draft: false
 image_alt: "Livro aberto desenhado em linhas claras, com o texto Um clássico inquietante."
-image_credit: "Blog do Edu · ilustração vetorial produzida com auxílio de IA"
+image_credit: "Edu em Pauta · ilustração vetorial produzida com auxílio de IA"
 ---
 
 {{< editorial-cover >}}

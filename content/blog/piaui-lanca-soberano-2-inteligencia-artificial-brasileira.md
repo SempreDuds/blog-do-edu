@@ -10,7 +10,7 @@ editorial: "analise"
 resumo: ["O governo do Piauí apresentou o Soberano 2 em 26 de dezembro.","A nova versão é multimodal e a janela de contexto aumentou de 32 mil para 256 mil tokens, segundo o governo.","A disponibilização aos órgãos contratantes está prevista para janeiro de 2027."]
 image: "images/piaui-lanca-soberano-2-inteligencia-artificial-brasileira.svg"
 image_alt: "Circuitos digitais, balão de diálogo e documento estilizados com destaque para Soberano 2."
-image_credit: "Blog do Edu · ilustração vetorial produzida com auxílio de IA"
+image_credit: "Edu em Pauta · ilustração vetorial produzida com auxílio de IA"
 debate: {"tema":"IA desenvolvida no Brasil para serviços públicos","favor":"Pode ampliar autonomia e adaptação ao português e aos processos nacionais.","contrario":"Desempenho, segurança, custos, supervisão humana e proteção de dados ainda exigem avaliação."}
 draft: false
 ---

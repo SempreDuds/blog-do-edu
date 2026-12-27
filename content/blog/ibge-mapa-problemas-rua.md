@@ -10,7 +10,7 @@ resumo: ["O IBGE divulgou dados experimentais de infraestrutura urbana por face 
 debate: {"tema": "Dados detalhados para avaliar a infraestrutura", "favor": "O recorte por face de quadra permite observar desigualdades que indicadores municipais gerais podem esconder.", "contrario": "A informação é experimental e retrata o Censo 2022; não substitui a verificação atual no local."}
 draft: false
 image_alt: "Mapa esquemático com quadras e uma área destacada em azul, com o texto O mapa das cidades."
-image_credit: "Blog do Edu · ilustração vetorial produzida com auxílio de IA"
+image_credit: "Edu em Pauta · ilustração vetorial produzida com auxílio de IA"
 ---
 
 {{< editorial-cover >}}

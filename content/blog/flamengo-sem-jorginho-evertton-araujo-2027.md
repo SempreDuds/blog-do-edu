@@ -10,7 +10,7 @@ editorial: "analise"
 resumo: ["Jorginho recebeu quatro meses de suspensão em primeira instância, segundo Reuters e ge; a decisão admite recurso.","Reportagem do UOL em 26 de dezembro informa que o Flamengo considera manter Evertton Araújo.","A Supercopa Rei entre Flamengo e Palmeiras está prevista para 24 de janeiro de 2027."]
 image: "images/flamengo-sem-jorginho-evertton-araujo-2027.svg"
 image_alt: "Campo de futebol esquemático, círculo central e peças táticas em vermelho e preto."
-image_credit: "Blog do Edu · ilustração vetorial produzida com auxílio de IA"
+image_credit: "Edu em Pauta · ilustração vetorial produzida com auxílio de IA"
 debate: {"tema":"Buscar reforço ou utilizar a base","favor":"Aproveitar jogadores do clube preserva recursos e pode valorizar atletas desenvolvidos internamente.","contrario":"Contratação ou ajustes táticos podem ser necessários; um jovem não replica automaticamente o desempenho de um titular experiente."}
 draft: false
 ---

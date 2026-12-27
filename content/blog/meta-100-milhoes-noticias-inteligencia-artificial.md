@@ -10,7 +10,7 @@ editorial: "analise"
 resumo: ["Petição judicial menciona ritmo anualizado acima de US$ 100 milhões com acordos de notícias da Meta.","Processo da Entrepreneur Media questiona uso de obras protegidas no treinamento de modelos; a Meta contesta as acusações.","Licenciar notícias para respostas atuais e utilizar obras no treinamento são práticas diferentes."]
 image: "images/meta-100-milhoes-noticias-inteligencia-artificial.svg"
 image_alt: "Página de jornal, balão de resposta digital e símbolos monetários, ilustração editorial."
-image_credit: "Blog do Edu · ilustração vetorial produzida com auxílio de IA"
+image_credit: "Edu em Pauta · ilustração vetorial produzida com auxílio de IA"
 debate: {"tema":"Remuneração de notícias usadas por IA","favor":"Acordos podem remunerar veículos, melhorar acesso a informação e incentivar inovação.","contrario":"Concentração de poder de negociação e redução de visitas diretas podem pressionar veículos independentes."}
 draft: false
 ---

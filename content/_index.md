@@ -1,3 +1,3 @@
 ---
-title: "Blog do Edu"
+title: "Edu em Pauta"
 ---

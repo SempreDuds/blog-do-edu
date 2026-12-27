@@ -10,7 +10,7 @@ resumo: ["GTA VI chegou em 19 de novembro de 2026, e conquistou o prêmio de Jog
 avaliacao: {"obra":"Grand Theft Auto VI","tipo":"Jogo","nota":10,"comentario":"Para mim, é o jogo do ano, da geração e tem tudo para ser lembrado como o jogo do século. É GTA, né?"}
 image: "images/gta-6-online-2027-rp-empregos-economia.svg"
 image_alt: "Cidade litorânea estilizada em neon rosa e azul, com palmeiras, prédios e estrada, acompanhada do texto GTA 6 Online e Vice City em 2027?"
-image_credit: "Blog do Edu · ilustração vetorial produzida com auxílio de IA"
+image_credit: "Edu em Pauta · ilustração vetorial produzida com auxílio de IA"
 draft: false
 ---
 

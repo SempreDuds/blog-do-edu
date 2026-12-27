@@ -11,7 +11,7 @@ resumo: ["O Manchester City derrotou o Newcastle por 2 a 1 no Boxing Day.", "Haa
 debate: {"tema": "A vitória do Manchester City", "favor": "O time recuperou a vantagem e conquistou três pontos relevantes fora de casa.", "contrario": "A falha que permitiu o empate mostrou como erros individuais podem colocar o resultado em risco."}
 draft: false
 image_alt: "Placar ilustrado de Newcastle 1 a 2 Manchester City, datado de 26 de dezembro de 2026."
-image_credit: "Blog do Edu · ilustração vetorial produzida com auxílio de IA"
+image_credit: "Edu em Pauta · ilustração vetorial produzida com auxílio de IA"
 ---
 
 {{< editorial-cover >}}

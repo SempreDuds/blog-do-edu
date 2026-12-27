@@ -10,7 +10,7 @@ resumo: ["Ayrton Senna venceu seis vezes o Grande Prêmio de Mônaco.", "A últi
 debate: {"tema": "A importância das seis vitórias em Mônaco", "favor": "O desempenho de Senna destaca precisão, concentração e domínio de um dos circuitos mais desafiadores.", "contrario": "Comparações absolutas entre pilotos de épocas diferentes devem considerar mudanças de carros, regras e equipes."}
 draft: false
 image_alt: "Traçado estilizado de uma pista de corrida com marcador dourado, acompanhado da frase Senna em Mônaco."
-image_credit: "Blog do Edu · ilustração vetorial produzida com auxílio de IA"
+image_credit: "Edu em Pauta · ilustração vetorial produzida com auxílio de IA"
 ---
 
 {{< editorial-cover >}}

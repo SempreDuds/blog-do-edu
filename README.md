@@ -1,4 +1,4 @@
-# Blog do Edu
+# Edu em Pauta
 Blog pessoal em português feito com Hugo Extended 0.156.0 e Hextra 0.12.3 (tema incluído como submódulo Git).
 Hospedagem sugerida: GitHub Pages, em um repositório público **novo**, no plano gratuito.
 Não é necessário comprar domínio, servidor, banco de dados ou assinar serviço.

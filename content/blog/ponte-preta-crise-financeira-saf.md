@@ -11,7 +11,7 @@ debate: {"tema": "A transformação da Ponte Preta em SAF", "favor": "Uma SAF po
 draft: false
 image: "images/futebol-editorial.svg"
 image_alt: "Bola de futebol em um campo delineado por linhas claras, sobre fundo escuro."
-image_credit: "Blog do Edu · ilustração vetorial produzida com auxílio de IA"
+image_credit: "Edu em Pauta · ilustração vetorial produzida com auxílio de IA"
 ---
 
 {{< editorial-cover >}}

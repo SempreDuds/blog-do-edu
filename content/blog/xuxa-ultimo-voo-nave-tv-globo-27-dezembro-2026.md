@@ -10,7 +10,7 @@ editorial: "analise"
 resumo: ["O espetáculo O Último Voo da Nave foi realizado no Maracanã em dezembro.","A TV Globo anunciou a exibição de um especial no domingo, 27, depois de Em Família com Eliana.","A nave marcou a trajetória da apresentadora e o Xou da Xuxa desde o fim dos anos 1980."]
 image: "images/xuxa-ultimo-voo-nave-tv-globo-27-dezembro-2026.svg"
 image_alt: "Uma televisão retrô e uma nave espacial estilizada em tons de rosa, ilustração editorial."
-image_credit: "Blog do Edu · ilustração vetorial produzida com auxílio de IA"
+image_credit: "Edu em Pauta · ilustração vetorial produzida com auxílio de IA"
 debate: {"tema":"Nostalgia na televisão","favor":"Especiais recuperam memórias afetivas e podem reunir famílias.","contrario":"A edição não é o show integral; novos formatos também merecem espaço."}
 draft: false
 ---

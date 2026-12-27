@@ -11,7 +11,7 @@ resumo: ["Passkeys usam chaves criptográficas em vez de senhas compartilhadas."
 debate: {"tema": "Substituir senhas por passkeys", "favor": "As chaves de acesso reduzem a exposição a phishing e dispensam a digitação de senhas em serviços compatíveis.", "contrario": "A adoção varia por plataforma, e recuperar contas ou trocar de aparelho precisa ser planejado."}
 draft: false
 image_alt: "Cadeado desenhado em linhas azuis com o texto O fim das senhas?"
-image_credit: "Blog do Edu · ilustração vetorial produzida com auxílio de IA"
+image_credit: "Edu em Pauta · ilustração vetorial produzida com auxílio de IA"
 ---
 
 {{< editorial-cover >}}

@@ -12,7 +12,7 @@ debate: {"tema": "Ciência e liberdade artística", "favor": "A colaboração co
 avaliacao: {"obra":"Interestelar","tipo":"Filme","nota":8.5,"comentario":"Filme muito bom, efeitos top. Gostei!"}
 draft: false
 image_alt: "Buraco negro estilizado com anéis elípticos e estrelas em fundo escuro, com a frase Além do horizonte."
-image_credit: "Blog do Edu · ilustração vetorial produzida com auxílio de IA"
+image_credit: "Edu em Pauta · ilustração vetorial produzida com auxílio de IA"
 ---
 
 {{< editorial-cover >}}

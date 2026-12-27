@@ -10,7 +10,7 @@ editorial: "analise"
 resumo: ["Em transmissão de 26 de dezembro, Lula afirmou que pretende participar do Fórum Econômico Mundial em janeiro de 2027.","A reunião está marcada para 18 a 22 de janeiro, nos Alpes suíços; reúne governo, empresas e sociedade civil.","O IBGE aponta queda de 0,4% do PIB no terceiro trimestre frente ao anterior; o BC projeta 0,7% de crescimento em 2027, não um resultado já realizado."]
 image: "images/lula-retorno-davos-2027-economia-brasil.svg"
 image_alt: "Montanhas suíças com balões de diálogo e gráfico econômico, ilustração sobre o encontro de Davos."
-image_credit: "Blog do Edu · ilustração vetorial produzida com auxílio de IA"
+image_credit: "Edu em Pauta · ilustração vetorial produzida com auxílio de IA"
 debate: {"tema":"Participação brasileira em Davos","favor":"A presença pode facilitar diálogo, articulação internacional e contatos para futuros investimentos.","contrario":"A viagem por si só não garante investimentos ou crescimento; resultados dependem de medidas concretas e condições internas."}
 draft: false
 ---

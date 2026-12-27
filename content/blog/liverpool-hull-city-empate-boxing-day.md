@@ -11,7 +11,7 @@ resumo: ["Liverpool e Hull City empataram por 1 a 1 na rodada de Boxing Day.", "
 debate: {"tema": "O empate do Liverpool", "favor": "Um ponto fora de casa tem valor, e o Hull demonstrou competitividade.", "contrario": "O Liverpool estava em vantagem e perdeu a chance de somar três pontos importantes na classificação."}
 draft: false
 image_alt: "Placar ilustrado de 1 a 1 entre Hull City e Liverpool, com referência ao Boxing Day de 26 de dezembro de 2026."
-image_credit: "Blog do Edu · ilustração vetorial produzida com auxílio de IA"
+image_credit: "Edu em Pauta · ilustração vetorial produzida com auxílio de IA"
 ---
 
 {{< editorial-cover >}}

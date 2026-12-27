@@ -11,7 +11,7 @@ resumo: ["A regra 3-2-1 recomenda três cópias, dois tipos de armazenamento e u
 debate: {"tema": "Manter cópias independentes de arquivos", "favor": "Distribuir cópias entre armazenamentos diferentes diminui o risco de uma única falha apagar tudo.", "contrario": "Backups exigem organização, proteção das contas e testes de recuperação; sincronizar arquivos não basta."}
 draft: false
 image_alt: "Celular com uma imagem de paisagem na tela e um símbolo de transferência, com a frase Memórias em risco."
-image_credit: "Blog do Edu · ilustração vetorial produzida com auxílio de IA"
+image_credit: "Edu em Pauta · ilustração vetorial produzida com auxílio de IA"
 ---
 
 {{< editorial-cover >}}

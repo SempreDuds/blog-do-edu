@@ -12,7 +12,7 @@ debate: {"tema": "Aprender mitologia por meio de ficção", "favor": "A série p
 avaliacao: {"obra":"Percy Jackson e os Olimpianos","tipo":"Série","nota":9.5,"comentario":"Top demais!"}
 draft: false
 image_alt: "Templo grego estilizado com colunas e a frase Os deuses voltaram."
-image_credit: "Blog do Edu · ilustração vetorial produzida com auxílio de IA"
+image_credit: "Edu em Pauta · ilustração vetorial produzida com auxílio de IA"
 ---
 
 {{< editorial-cover >}}

@@ -10,7 +10,7 @@ editorial: analise
 resumo: ["No trimestre encerrado em setembro de 2026, 81% da receita líquida contábil da Take-Two veio de gastos recorrentes dos consumidores, categoria que não se resume a microtransações.", "Fortnite, EA Sports FC e expansões como Phantom Liberty exemplificam modelos de monetização distintos.", "Cobrar por conteúdo adicional pode financiar jogos duradouros; o problema é transformar a progressão ou a diversão em pressão constante para comprar."]
 image: "images/por-que-jogos-querem-dinheiro-depois-da-compra.svg"
 image_alt: "Controle de videogame, moedas e um recibo estilizados sobre fundo escuro, com o texto Você já pagou. E agora?"
-image_credit: "Blog do Edu · ilustração vetorial produzida com auxílio de IA"
+image_credit: "Edu em Pauta · ilustração vetorial produzida com auxílio de IA"
 debate: {"tema": "Monetização depois da venda", "favor": "Receitas recorrentes podem financiar expansão de conteúdo, manutenção, servidores e jogos gratuitos.", "contrario": "Pressão para comprar, vantagens competitivas pagas ou progressão excessivamente frustrante podem comprometer a satisfação dos jogadores."}
 draft: false
 ---

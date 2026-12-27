@@ -11,7 +11,7 @@ resumo: ["O samba de roda do Recôncavo Baiano tem raízes afro-brasileiras que 
 debate: {"tema": "Ampliar a narrativa sobre o samba", "favor": "O destaque ao Recôncavo Baiano reconhece raízes afro-brasileiras e a diversidade da história do gênero.", "contrario": "O reconhecimento dessas raízes não apaga as contribuições posteriores do Rio e de outras comunidades. Não há uma única história de todos os estilos."}
 draft: false
 image_alt: "Instrumento de percussão circular estilizado, com desenhos em rosa e o texto As raízes do samba."
-image_credit: "Blog do Edu · ilustração vetorial produzida com auxílio de IA"
+image_credit: "Edu em Pauta · ilustração vetorial produzida com auxílio de IA"
 ---
 
 {{< editorial-cover >}}

@@ -12,7 +12,7 @@ debate: {"tema": "Reinventar um personagem clássico", "favor": "Uma história s
 avaliacao: {"obra":"Jovem Sherlock","tipo":"Série","nota":10,"comentario":"Top demais! Sou fã de tudo de Sherlock. Assistam!"}
 draft: false
 image_alt: "Lupa estilizada em roxo sobre fundo escuro e o texto Antes do detetive."
-image_credit: "Blog do Edu · ilustração vetorial produzida com auxílio de IA"
+image_credit: "Edu em Pauta · ilustração vetorial produzida com auxílio de IA"
 ---
 
 {{< editorial-cover >}}

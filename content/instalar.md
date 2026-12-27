@@ -1,9 +1,9 @@
 ---
 title: "Instalar o jornal"
-description: "Adicione o Blog do Edu à tela inicial do celular como um aplicativo da web."
+description: "Adicione o Edu em Pauta à tela inicial do celular como um aplicativo da web."
 ---
 
-O Blog do Edu pode ser aberto como um aplicativo da web, sem precisar entrar em uma loja de aplicativos. A disponibilidade depende do navegador e do aparelho.
+O Edu em Pauta pode ser aberto como um aplicativo da web, sem precisar entrar em uma loja de aplicativos. A disponibilidade depende do navegador e do aparelho.
 
 ## iPhone ou iPad
 

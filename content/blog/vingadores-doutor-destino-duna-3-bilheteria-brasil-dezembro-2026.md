@@ -10,7 +10,7 @@ editorial: "analise"
 resumo: ["Entre 17 e 20 de dezembro, Vingadores arrecadou R$ 114,61 milhões no Brasil e Duna: Parte Três, R$ 9,31 milhões.","A arrecadação da Marvel foi cerca de 12,3 vezes a de Duna no mesmo período.","Levantamento do Partiu Cinema identificou 6.082 sessões programadas para sábado (26), das quais 4.259 de Vingadores e 1.026 de Duna."]
 image: "images/vingadores-doutor-destino-duna-3-bilheteria-brasil-dezembro-2026.svg"
 image_alt: "Dois rolos de filme e barras de comparação de bilheteria, com a frase 12 vezes mais."
-image_credit: "Blog do Edu · ilustração vetorial produzida com auxílio de IA"
+image_credit: "Edu em Pauta · ilustração vetorial produzida com auxílio de IA"
 debate: {"tema":"O domínio das grandes franquias","favor":"Blockbusters movimentam salas, comércio e investimentos, trazendo público ao cinema.","contrario":"A concentração de horários pode reduzir a diversidade de produções disponíveis."}
 draft: false
 ---

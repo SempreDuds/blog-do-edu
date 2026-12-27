@@ -1,11 +1,11 @@
 ---
 title: "Transparência: como utilizo inteligência artificial"
-description: "Entenda o papel da IA no Blog do Edu: apoio à pesquisa e à produção, com opinião e responsabilidade editorial do autor."
+description: "Entenda o papel da IA no Edu em Pauta: apoio à pesquisa e à produção, com opinião e responsabilidade editorial do autor."
 ---
 
 **A opinião é minha. A inteligência artificial é uma ferramenta de auxílio.**
 
-Eu utilizo inteligência artificial no Blog do Edu para me ajudar a produzir e organizar conteúdo com mais rapidez. Ela pode auxiliar na pesquisa, na localização e organização de fontes, na criação de rascunhos, nos resumos, na revisão dos textos, nas ilustrações editoriais e na manutenção do site.
+Eu utilizo inteligência artificial no Edu em Pauta para me ajudar a produzir e organizar conteúdo com mais rapidez. Ela pode auxiliar na pesquisa, na localização e organização de fontes, na criação de rascunhos, nos resumos, na revisão dos textos, nas ilustrações editoriais e na manutenção do site.
 
 ## A opinião continua sendo do Edu
 

@@ -1,5 +1,5 @@
 ---
 title: "Mais lidas"
-description: "Ranking das matérias mais lidas do Blog do Edu, com visualizações registradas."
+description: "Ranking das matérias mais lidas do Edu em Pauta, com visualizações registradas."
 layout: estatisticas
 ---

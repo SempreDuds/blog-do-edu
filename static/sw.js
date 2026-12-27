@@ -1,5 +1,5 @@
 const PREFIX = 'blog-do-edu-pwa-';
-const CACHE = PREFIX + 'v2';
+const CACHE = PREFIX + 'v3';
 const SCOPE = new URL(self.registration.scope);
 const resolve = path => new URL(path,SCOPE).href;
 const offline = resolve('offline.html');

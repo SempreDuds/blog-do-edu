@@ -11,7 +11,7 @@ resumo: ["Cinco páginas por dia somam 1.825 páginas em 365 dias.", "Não exist
 debate: {"tema": "Uma meta pequena de leitura", "favor": "Uma meta de cinco páginas torna mais fácil encaixar a leitura na rotina e manter a constância.", "contrario": "Quantidade não é tudo: a compreensão importa, e o ritmo deve ser adaptado ao tempo e às necessidades de cada pessoa."}
 draft: false
 image_alt: "Caderno pautado com uma marca de verificação e o texto 5 páginas por dia."
-image_credit: "Blog do Edu · ilustração vetorial produzida com auxílio de IA"
+image_credit: "Edu em Pauta · ilustração vetorial produzida com auxílio de IA"
 ---
 
 {{< editorial-cover >}}

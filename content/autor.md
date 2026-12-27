@@ -1,9 +1,9 @@
 ---
 title: "Edu | O autor"
-description: "Conheça o autor do Blog do Edu e sua proposta de jornalismo independente e opinião."
+description: "Conheça o autor do Edu em Pauta e sua proposta de jornalismo independente e opinião."
 ---
 
-Olá, eu sou o **Edu**, criador do Blog do Edu.
+Olá, eu sou o **Edu**, criador do Edu em Pauta.
 
 Este jornal nasceu da minha vontade de acompanhar notícias, entender como o mundo está mudando e colocar minhas ideias em palavras. Quero falar sobre os assuntos que me despertam curiosidade: da inteligência artificial e do futuro da tecnologia ao futebol, ao cinema, às séries, aos livros e à vida cotidiana.
 

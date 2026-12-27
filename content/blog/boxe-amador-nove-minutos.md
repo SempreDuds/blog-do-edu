@@ -10,7 +10,7 @@ resumo: ["Nas competições de elite citadas, são três rounds de três minutos
 debate: {"tema": "O formato curto do boxe amador", "favor": "A duração reduzida valoriza ritmo, técnica e decisões rápidas.", "contrario": "Nove minutos de luta não tornam a modalidade fácil nem eliminam os riscos. Preparação e regras de segurança continuam essenciais."}
 draft: false
 image_alt: "Ilustração de uma luva de boxe diante das cordas de um ringue, com o texto 9 minutos no ringue e 3 × 3."
-image_credit: "Blog do Edu · ilustração vetorial produzida com auxílio de IA"
+image_credit: "Edu em Pauta · ilustração vetorial produzida com auxílio de IA"
 ---
 
 {{< editorial-cover >}}

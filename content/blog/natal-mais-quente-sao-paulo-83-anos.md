@@ -10,7 +10,7 @@ editorial: "analise"
 resumo: ["No Natal, a estação Mirante de Santana chegou a 36,6°C, a maior marca para 25 de dezembro da série iniciada em 1943.","A Defesa Civil confirmou 36,9°C em Interlagos na véspera de Natal, uma estação diferente; no sábado, o Inmet registrou 36,1°C no Mirante.","Calor e umidade favorecem chuva isolada e o risco à saúde exige atenção, especialmente entre pessoas vulneráveis."]
 image: "images/natal-mais-quente-sao-paulo-83-anos.svg"
 image_alt: "Termômetro marcando 36,6 graus e silhueta urbana sob um sol intenso, ilustração editorial."
-image_credit: "Blog do Edu · ilustração vetorial produzida com auxílio de IA"
+image_credit: "Edu em Pauta · ilustração vetorial produzida com auxílio de IA"
 debate: {"tema":"Como enfrentar ondas de calor nas cidades","favor":"Alertas, sombra, arborização, pontos de hidratação e horários adaptados de trabalho podem reduzir exposição.","contrario":"As soluções dependem do contexto local, investimento contínuo e acesso justo a água e abrigo; um recorde isolado não explica toda a tendência climática."}
 draft: false
 ---

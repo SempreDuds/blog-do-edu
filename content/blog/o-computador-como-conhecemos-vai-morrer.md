@@ -12,7 +12,7 @@ debate: {"tema": "A computação por voz e dispositivos vestíveis", "favor": "A
 draft: false
 image: "images/computacao-editorial.svg"
 image_alt: "Interface futurista com círculos concêntricos e uma linha de sinal, com o título O futuro das interfaces."
-image_credit: "Blog do Edu · ilustração vetorial produzida com auxílio de IA"
+image_credit: "Edu em Pauta · ilustração vetorial produzida com auxílio de IA"
 ---
 
 {{< editorial-cover >}}

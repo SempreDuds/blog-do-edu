@@ -10,7 +10,7 @@ editorial: analise
 resumo: ["Ubisoft apresentou o protótipo NEO NPC em 2024; PUBG testou uma companheira controlada por IA em 2026 e inZOI adicionou interações em linguagem natural em dezembro.", "Na prévia do relatório da GDC de novembro de 2026, 40% dos profissionais entrevistados afirmaram usar IA generativa no trabalho; 55% avaliaram negativamente seu impacto na indústria.", "A IA pode ampliar possibilidades, mas ainda é preciso cuidar de autoria, segurança, consistência narrativa e trabalho humano."]
 image: "images/inteligencia-artificial-vai-revolucionar-os-videogames.svg"
 image_alt: "Personagem digital com linhas de circuitos e balões de diálogo diante de um controle, com o texto IA nos jogos: criação ou ameaça?"
-image_credit: "Blog do Edu · ilustração vetorial produzida com auxílio de IA"
+image_credit: "Edu em Pauta · ilustração vetorial produzida com auxílio de IA"
 debate: {"tema": "IA generativa na criação de jogos", "favor": "Ferramentas podem ampliar interações, prototipagem e apoio a tarefas repetitivas, com supervisão humana.", "contrario": "Respostas imprevisíveis, consentimento, autoria, custos e efeitos sobre o trabalho criativo exigem limites e cuidados."}
 draft: false
 ---

@@ -11,7 +11,7 @@ resumo: ["Uma IA pode gerar informações incorretas com aparência convincente.
 debate: {"tema": "Usar IA para pesquisar e trabalhar", "favor": "A tecnologia pode organizar informações, acelerar tarefas e ajudar a explorar perguntas.", "contrario": "Uma resposta fluente pode conter erros ou referências inexistentes. Dados decisivos precisam de verificação independente."}
 draft: false
 image_alt: "Tela com linhas de texto e um grande ponto de interrogação, ao lado da frase Quando a IA erra."
-image_credit: "Blog do Edu · ilustração vetorial produzida com auxílio de IA"
+image_credit: "Edu em Pauta · ilustração vetorial produzida com auxílio de IA"
 ---
 
 {{< editorial-cover >}}

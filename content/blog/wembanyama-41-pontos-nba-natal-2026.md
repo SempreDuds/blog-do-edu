@@ -10,7 +10,7 @@ editorial: "analise"
 resumo: ["Os Spurs venceram os Knicks por 93 a 91 em 25 de dezembro.","Wembanyama fez 41 pontos, 13 rebotes, dois roubos de bola e dois bloqueios.","A equipe chegou a 27 vitórias e seis derrotas na temporada."]
 image: "images/wembanyama-41-pontos-nba-natal-2026.svg"
 image_alt: "Bola de basquete estilizada, aro e placar de 93 a 91."
-image_credit: "Blog do Edu · ilustração vetorial produzida com auxílio de IA"
+image_credit: "Edu em Pauta · ilustração vetorial produzida com auxílio de IA"
 debate: {"tema":"Os Spurs como candidatos ao título","favor":"A versatilidade de Wembanyama e a campanha consistente apoiam a competitividade da equipe.","contrario":"Playoffs exigem produção coletiva e regularidade, não apenas uma atuação excepcional."}
 draft: false
 ---

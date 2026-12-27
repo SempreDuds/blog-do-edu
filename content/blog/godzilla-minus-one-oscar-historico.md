@@ -12,7 +12,7 @@ debate: {"tema": "O reconhecimento técnico no cinema", "favor": "O Oscar demons
 avaliacao: {"obra":"Godzilla Minus One","tipo":"Filme","nota":9.5,"comentario":"Filme muito bom, a qualidade dos efeitos é top!"}
 draft: false
 image_alt: "Silhueta estilizada dos espinhos de Godzilla sobre fundo escuro e a frase Godzilla venceu."
-image_credit: "Blog do Edu · ilustração vetorial produzida com auxílio de IA"
+image_credit: "Edu em Pauta · ilustração vetorial produzida com auxílio de IA"
 ---
 
 {{< editorial-cover >}}

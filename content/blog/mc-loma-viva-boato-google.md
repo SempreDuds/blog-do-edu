@@ -11,7 +11,7 @@ resumo: ["MC Loma está viva; a informação de falecimento exibida pelo Google 
 debate: {"tema": "Confiar em painéis de busca", "favor": "Painéis resumidos facilitam encontrar informações rapidamente.", "contrario": "Um resultado de busca não é prova por si só: neste caso, a informação de falecimento era falsa e foi corrigida."}
 draft: false
 image_alt: "Interface de pesquisa estilizada com um selo de verificação e o aviso Verifique antes de compartilhar."
-image_credit: "Blog do Edu · ilustração vetorial produzida com auxílio de IA"
+image_credit: "Edu em Pauta · ilustração vetorial produzida com auxílio de IA"
 ---
 
 {{< editorial-cover >}}

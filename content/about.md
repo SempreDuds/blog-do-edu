@@ -1,9 +1,9 @@
 ---
 title: "Sobre o jornal"
-description: "Conheça a proposta editorial do Blog do Edu."
+description: "Conheça a proposta editorial do Edu em Pauta."
 ---
 
-O **Blog do Edu é um jornal independente de notícias e opinião pessoal**. A proposta é acompanhar os acontecimentos, explicar o que está em jogo e abrir espaço para reflexão em assuntos variados: inteligência artificial, tecnologia, esportes, filmes, séries, livros, música e cotidiano.
+O **Edu em Pauta é um jornal independente de notícias e opinião pessoal**, anteriormente chamado Blog do Edu. A proposta é acompanhar os acontecimentos, explicar o que está em jogo e abrir espaço para reflexão em assuntos variados: inteligência artificial, tecnologia, esportes, filmes, séries, livros, música e cotidiano.
 
 Conheça também [Edu, o autor do jornal](../autor/) e nossa [política de transparência sobre o uso de IA](../transparencia/). O jornal continua disponível como aplicativo web; veja as [instruções de instalação](../instalar/) se desejar.
 

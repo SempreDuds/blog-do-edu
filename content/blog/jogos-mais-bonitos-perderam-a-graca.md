@@ -10,7 +10,7 @@ editorial: analise
 resumo: ["Astro Bot e Balatro conquistaram prêmios importantes em 2024 com propostas visuais e mecânicas diferentes.", "Em 2026, GTA VI levou o prêmio de Jogo do Ano, enquanto Mina the Hollower foi premiado como melhor independente.", "O desafio não é escolher entre beleza e diversão, mas garantir que a tecnologia sirva à experiência do jogador."]
 image: "images/jogos-mais-bonitos-perderam-a-graca.svg"
 image_alt: "Ilustração de um controle de videogame diante de dois mundos, um feito de pixels e outro de formas tridimensionais. Texto: Beleza ou diversão?"
-image_credit: "Blog do Edu · ilustração vetorial produzida com auxílio de IA"
+image_credit: "Edu em Pauta · ilustração vetorial produzida com auxílio de IA"
 debate: {"tema": "Investir em gráficos de alta qualidade", "favor": "Visuais detalhados, animação e uma apresentação cuidadosa podem fortalecer a imersão e até ajudar a comunicar mecânicas.", "contrario": "Realismo visual não garante criatividade, desempenho ou um conjunto de regras divertido. Projetos independentes podem se destacar com outras propostas."}
 draft: false
 ---

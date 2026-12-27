@@ -5,8 +5,8 @@
 <main id="content" class="journal">
   <header class="journal-masthead">
     <div class="journal-topline"><span>JORNAL INDEPENDENTE</span><span>{{ if $posts }}{{ with index $posts 0 }}Edição · {{ .Date.Format "02/01/2006" }}{{ end }}{{ else }}Edição inaugural{{ end }}</span><a href="{{ "index.xml" | relURL }}">RSS</a></div>
-    <h1><a href="{{ site.Home.RelPermalink }}"><img class="journal-brand-mark" src="{{ "icons/edu-mark.svg" | relURL }}" alt="" width="72" height="72"><span>Blog do Edu</span></a></h1>
-    <p>Notícias e fatos. Depois, a opinião do Edu.</p>
+    <h1><a href="{{ site.Home.RelPermalink }}"><img class="journal-brand-mark" src="{{ "icons/edu-mark.svg" | relURL }}" alt="" width="72" height="72"><span>Edu em Pauta</span></a></h1>
+    <p>Notícias. Contexto. Opinião.</p>
     <nav class="journal-sections" aria-label="Editorias">
       {{ range $topics }}<a href="{{ printf "temas/%s/" .s | relURL }}">{{ .n }}</a>{{ end }}
     </nav>
@@ -49,6 +49,6 @@
     </aside>
   </section>
   {{ else }}<p class="journal-empty">Os primeiros artigos estão a caminho.</p>{{ end }}
-  <footer class="journal-bottom"><span>Blog do Edu</span><a href="{{ "about/" | relURL }}">Sobre</a><a href="{{ "autor/" | relURL }}">Autor</a><a href="{{ "avaliacoes/" | relURL }}">Avaliações</a><a href="{{ "transparencia/" | relURL }}">Transparência</a><a href="{{ "index.xml" | relURL }}">RSS</a></footer>
+  <footer class="journal-bottom"><span>Edu em Pauta</span><a href="{{ "about/" | relURL }}">Sobre</a><a href="{{ "autor/" | relURL }}">Autor</a><a href="{{ "avaliacoes/" | relURL }}">Avaliações</a><a href="{{ "transparencia/" | relURL }}">Transparência</a><a href="{{ "index.xml" | relURL }}">RSS</a></footer>
 </main>
 {{ end }}

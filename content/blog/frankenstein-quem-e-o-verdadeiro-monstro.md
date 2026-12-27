@@ -12,7 +12,7 @@ debate: {"tema": "Progresso e responsabilidade", "favor": "A inovação científ
 avaliacao: {"obra":"Frankenstein","tipo":"Livro","estado":"nao-avaliado"}
 draft: false
 image_alt: "Frasco de laboratório com um raio e pequenas bolhas, acompanhado da pergunta Quem é Frankenstein?"
-image_credit: "Blog do Edu · ilustração vetorial produzida com auxílio de IA"
+image_credit: "Edu em Pauta · ilustração vetorial produzida com auxílio de IA"
 ---
 
 {{< editorial-cover >}}

@@ -11,7 +11,7 @@ resumo: ["Metade do Nobel de Química de 2024 foi concedida a Demis Hassabis e J
 debate: {"tema": "O uso de IA na ciência", "favor": "A previsão de estruturas proteicas ajuda pesquisadores a formular hipóteses e explorar novas possibilidades.", "contrario": "Uma previsão computacional não comprova a eficácia de medicamentos; experimentos e validação permanecem necessários."}
 draft: false
 image_alt: "Estrutura helicoidal estilizada com traços azuis, acompanhada do título IA e ciência."
-image_credit: "Blog do Edu · ilustração vetorial produzida com auxílio de IA"
+image_credit: "Edu em Pauta · ilustração vetorial produzida com auxílio de IA"
 ---
 
 {{< editorial-cover >}}
