@@ -2,7 +2,7 @@
 title: "Você provavelmente chamou o personagem errado de Frankenstein a vida inteira"
 date: 2026-12-26T20:49:01-03:00
 description: "O romance de Mary Shelley é muito mais do que uma história de monstros. Conheça sua premissa sem spoilers."
-temas: ["livros"]
+temas: ["cultura-e-vida"]
 tags: ["Mary Shelley","Frankenstein","Literatura","Ficção científica"]
 image: "images/frankenstein-quem-e-o-verdadeiro-monstro.svg"
 draft: false

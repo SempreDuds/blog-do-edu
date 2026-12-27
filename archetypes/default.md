@@ -2,7 +2,7 @@
 title: "{{ replace .Name "-" " " | title }}"
 date: {{ .Date }}
 description: ""
-temas: ["geral"]
+temas: ["mundo"]
 tags: []
 draft: true
 ---

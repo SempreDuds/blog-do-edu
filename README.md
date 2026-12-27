@@ -28,14 +28,14 @@ Use um cabeçalho como este:
 title: "Meu primeiro artigo"
 date: 2027-01-01
 description: "Uma breve introdução."
-temas: ["livros"]
+temas: ["cultura-e-vida"]
 tags: ["leitura"]
 draft: true
 ---
 ```
 Escreva o texto abaixo do cabeçalho. Quando estiver pronto para tornar o texto público, altere `draft: true` para `draft: false`. A publicação exclui rascunhos.
 
-Temas disponíveis: filmes, series, livros, inteligencia-artificial, tecnologia, noticias, musica, esportes, vida-pessoal, geral.
+Editorias disponíveis: `mundo`, `inovacao`, `esportes`, `cultura-e-vida`. Escolha a editoria principal; use tags para temas específicos como filmes, séries, livros, IA e música.
 
 Para alterar o nome do site, edite `title` em hugo.yaml e `content/_index.md`.
 Para alterar a apresentação inicial e os cards, edite `layouts/home.html`.

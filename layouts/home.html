@@ -1,6 +1,6 @@
 {{ define "main" }}
 {{ $posts := (where site.RegularPages "Section" "blog").ByDate.Reverse }}
-{{ $topics := slice (dict "s" "noticias" "n" "Notícias") (dict "s" "esportes" "n" "Esportes") (dict "s" "tecnologia" "n" "Tecnologia") (dict "s" "inteligencia-artificial" "n" "IA") (dict "s" "filmes" "n" "Filmes") (dict "s" "series" "n" "Séries") (dict "s" "livros" "n" "Livros") (dict "s" "musica" "n" "Músicas") (dict "s" "vida-pessoal" "n" "Vida pessoal") (dict "s" "geral" "n" "Geral") }}
+{{ $topics := slice (dict "s" "mundo" "n" "Mundo") (dict "s" "inovacao" "n" "Inovação") (dict "s" "esportes" "n" "Esportes") (dict "s" "cultura-e-vida" "n" "Cultura e Vida") }}
 {{ partial "sidebar.html" (dict "context" . "disableSidebar" true "displayPlaceholder" false) }}
 <main id="content" class="journal">
   <header class="journal-masthead">
@@ -22,7 +22,7 @@
       <p class="journal-deck">{{ .Description | default .Summary }}</p>
       <div class="journal-meta">{{ .Date.Format "02/01/2006" }} · {{ .ReadingTime }} min de leitura</div>
       {{ $page := . }}{{ $illustration := .Params.image }}
-      {{ if not $illustration }}{{ if in .Params.temas "tecnologia" }}{{ $illustration = "images/computacao-editorial.svg" }}{{ else if in .Params.tags "Ponte Preta" }}{{ $illustration = "images/futebol-editorial.svg" }}{{ end }}{{ end }}
+      {{ if not $illustration }}{{ if in .Params.temas "inovacao" }}{{ $illustration = "images/computacao-editorial.svg" }}{{ else if in .Params.tags "Ponte Preta" }}{{ $illustration = "images/futebol-editorial.svg" }}{{ end }}{{ end }}
       {{ with $illustration }}<a href="{{ $page.RelPermalink }}" aria-label="{{ $page.Title }}" class="journal-art"><img src="{{ . | relURL }}" alt="Ilustração editorial" width="800" height="420"></a>{{ end }}
       <a class="journal-read" href="{{ .RelPermalink }}">Ler artigo completo</a>
     </article>
@@ -33,7 +33,7 @@
       <article class="journal-brief">
         <div class="journal-label">{{ with .Params.temas }}{{ $slug := index . 0 }}{{ with site.GetPage (printf "/temas/%s" $slug) }}{{ upper .Title }}{{ else }}{{ upper $slug }}{{ end }}{{ else }}BLOG{{ end }}</div>
         <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
-        {{ $page := . }}{{ $thumb := .Params.image }}{{ if not $thumb }}{{ if in .Params.tags "Ponte Preta" }}{{ $thumb = "images/futebol-editorial.svg" }}{{ else if in .Params.temas "tecnologia" }}{{ $thumb = "images/computacao-editorial.svg" }}{{ end }}{{ end }}{{ with $thumb }}<a class="journal-thumb" href="{{ $page.RelPermalink }}" aria-label="{{ $page.Title }}"><img src="{{ . | relURL }}" alt="Ilustração editorial" width="800" height="420" loading="lazy"></a>{{ end }}
+        {{ $page := . }}{{ $thumb := .Params.image }}{{ if not $thumb }}{{ if in .Params.tags "Ponte Preta" }}{{ $thumb = "images/futebol-editorial.svg" }}{{ else if in .Params.temas "inovacao" }}{{ $thumb = "images/computacao-editorial.svg" }}{{ end }}{{ end }}{{ with $thumb }}<a class="journal-thumb" href="{{ $page.RelPermalink }}" aria-label="{{ $page.Title }}"><img src="{{ . | relURL }}" alt="Ilustração editorial" width="800" height="420" loading="lazy"></a>{{ end }}
         <p>{{ .Description | default .Summary }}</p>
         <div class="journal-meta">{{ .Date.Format "02/01/2006" }} · {{ .ReadingTime }} min</div>
       </article>

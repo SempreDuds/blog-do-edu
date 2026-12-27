@@ -2,7 +2,7 @@
 title: "Leia apenas 5 páginas por dia e veja o que acontece em um ano"
 date: 2026-12-26T20:49:00-03:00
 description: "Uma meta pequena pode render mais de 1.800 páginas lidas em 2027."
-temas: ["vida-pessoal"]
+temas: ["cultura-e-vida"]
 tags: ["Livros","Hábitos","Disciplina","Metas","2027"]
 image: "images/cinco-paginas-por-dia-podem-mudar-seu-ano.svg"
 draft: false

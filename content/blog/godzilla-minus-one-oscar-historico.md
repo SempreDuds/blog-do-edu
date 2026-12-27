@@ -2,7 +2,7 @@
 title: "Godzilla fez o que ninguém esperava: derrotou Hollywood no Oscar"
 date: 2026-12-26T20:49:12-03:00
 description: "O monstro japonês conquistou uma vitória histórica e provou que grandes efeitos visuais não são exclusividade de Hollywood."
-temas: ["filmes"]
+temas: ["cultura-e-vida"]
 tags: ["Godzilla","Oscar","Cinema japonês","Hollywood","Efeitos visuais"]
 image: "images/godzilla-minus-one-oscar-historico.svg"
 draft: false

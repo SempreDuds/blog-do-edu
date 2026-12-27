@@ -2,7 +2,7 @@
 title: "A inteligência artificial pode inventar uma resposta inteira e você nem perceber"
 date: 2026-12-26T20:49:06-03:00
 description: "Textos convincentes não são garantia de verdade. Entenda por que a IA pode cometer erros com tanta confiança."
-temas: ["inteligencia-artificial"]
+temas: ["inovacao"]
 tags: ["IA","Chatbots","Tecnologia","Desinformação"]
 image: "images/inteligencia-artificial-pode-inventar-respostas.svg"
 draft: false

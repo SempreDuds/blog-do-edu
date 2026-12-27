@@ -2,7 +2,7 @@
 title: "Este livro brasileiro de 1882 está disponível de graça e continua assustadoramente atual"
 date: 2026-12-26T20:49:07-03:00
 description: "O Alienista, de Machado de Assis, utiliza humor e ironia para discutir poder, ciência e os limites daquilo que consideramos normal."
-temas: ["livros"]
+temas: ["cultura-e-vida"]
 tags: ["Machado de Assis","O Alienista","Literatura brasileira","Leitura","Domínio público"]
 image: "images/o-alienista-machado-de-assis-gratuito.svg"
 draft: false

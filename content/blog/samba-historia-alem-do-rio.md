@@ -2,7 +2,7 @@
 title: "Você pode estar contando a história do samba pela metade"
 date: 2026-12-26T20:49:08-03:00
 description: "Muito antes de se tornar símbolo nacional, o samba já possuía raízes culturais profundas na Bahia."
-temas: ["musica"]
+temas: ["cultura-e-vida"]
 tags: ["Samba","Cultura brasileira","História","Bahia","UNESCO"]
 image: "images/samba-historia-alem-do-rio.svg"
 draft: false

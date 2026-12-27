@@ -2,7 +2,7 @@
 title: "Suas senhas podem estar com os dias contados, e isso é uma ótima notícia"
 date: 2026-12-26T20:49:11-03:00
 description: "As passkeys prometem substituir uma das etapas mais irritantes e vulneráveis da vida digital."
-temas: ["tecnologia"]
+temas: ["inovacao"]
 tags: ["Segurança digital","Passkeys","Internet","Privacidade"]
 image: "images/senhas-podem-estar-com-dias-contados.svg"
 draft: false

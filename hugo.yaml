@@ -21,7 +21,7 @@ menu:
     - name: Artigos
       pageRef: /blog
       weight: 2
-    - name: Temas
+    - name: Editorias
       pageRef: /temas
       weight: 3
     - name: Sobre

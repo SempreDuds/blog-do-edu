@@ -2,7 +2,7 @@
 title: "O Arsenal que se cuide: City vence Newcastle após falha inacreditável"
 date: 2026-12-26T19:50:23-03:00
 description: "Haaland e Doku garantem o 2 a 1 fora de casa e o City volta a pressionar o líder da Premier League."
-temas: ["esportes", "noticias"]
+temas: ["esportes"]
 tags: ["Premier League","Manchester City","Newcastle","Futebol"]
 image: "images/city-newcastle-boxing-day.svg"
 draft: false

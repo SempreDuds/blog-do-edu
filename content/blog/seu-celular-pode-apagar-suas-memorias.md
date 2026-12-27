@@ -2,7 +2,7 @@
 title: "Seu celular pode levar anos de memórias embora: o erro que muita gente comete"
 date: 2026-12-26T20:49:03-03:00
 description: "Uma estratégia simples de backup pode evitar a perda definitiva de fotos, documentos e arquivos importantes."
-temas: ["tecnologia"]
+temas: ["inovacao"]
 tags: ["Backup","Celular","Segurança digital","Armazenamento"]
 image: "images/seu-celular-pode-apagar-suas-memorias.svg"
 draft: false

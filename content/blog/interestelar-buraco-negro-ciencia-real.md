@@ -2,7 +2,7 @@
 title: "Interestelar mostrou um buraco negro cinco anos antes da primeira imagem real"
 date: 2026-12-26T20:49:04-03:00
 description: "O filme de Christopher Nolan contou com um físico renomado para transformar teorias científicas em imagens cinematográficas impressionantes."
-temas: ["filmes"]
+temas: ["cultura-e-vida"]
 tags: ["Interestelar","Christopher Nolan","NASA","Ciência","Astronomia"]
 image: "images/interestelar-buraco-negro-ciencia-real.svg"
 draft: false

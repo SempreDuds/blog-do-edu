@@ -2,7 +2,7 @@
 title: "O IBGE publicou dados que podem revelar problemas na sua própria rua"
 date: 2026-12-26T20:49:09-03:00
 description: "Informações do Censo 2022 ganharam uma apresentação mais detalhada em dezembro de 2026."
-temas: ["noticias"]
+temas: ["mundo"]
 tags: ["IBGE","Infraestrutura","Cidades","Dados públicos"]
 image: "images/ibge-mapa-problemas-rua.svg"
 draft: false

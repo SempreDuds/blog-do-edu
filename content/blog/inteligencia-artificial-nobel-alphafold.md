@@ -2,7 +2,7 @@
 title: "Esqueça os chatbots: a inteligência artificial já ajudou a conquistar um Nobel"
 date: 2026-12-26T20:49:14-03:00
 description: "Uma aplicação da IA está transformando a maneira como cientistas estudam proteínas."
-temas: ["inteligencia-artificial"]
+temas: ["inovacao"]
 tags: ["IA","Ciência","AlphaFold","Prêmio Nobel"]
 image: "images/inteligencia-artificial-nobel-alphafold.svg"
 draft: false

@@ -2,7 +2,7 @@
 title: "MC Loma está viva: o erro do Google que enganou a internet"
 date: 2026-12-26T19:50:22-03:00
 description: "Uma informação falsa em um painel de busca assustou os fãs da cantora e levantou uma questão sobre nossa confiança na tecnologia."
-temas: ["noticias","tecnologia","musica"]
+temas: ["mundo"]
 tags: ["MC Loma","Google","Desinformação","Internet"]
 image: "images/mc-loma-informacao-falsa.svg"
 draft: false

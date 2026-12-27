@@ -2,7 +2,7 @@
 title: "Jovem Sherlock desafia tudo o que você conhece sobre o famoso detetive"
 date: 2026-12-26T20:49:10-03:00
 description: "A produção do Prime Video apresenta uma nova abordagem para a juventude de Sherlock Holmes. Sem spoilers."
-temas: ["series"]
+temas: ["cultura-e-vida"]
 tags: ["Jovem Sherlock","Sherlock Holmes","Guy Ritchie","Prime Video","Mistério"]
 image: "images/jovem-sherlock-renova-detetive-classico.svg"
 draft: false

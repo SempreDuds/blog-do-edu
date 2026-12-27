@@ -2,7 +2,7 @@
 title: "Por que Percy Jackson pode fazer uma geração redescobrir os deuses gregos"
 date: 2026-12-26T20:49:02-03:00
 description: "A terceira temporada adapta A Maldição do Titã e aproxima mitologia clássica e entretenimento moderno, sem spoilers."
-temas: ["series"]
+temas: ["cultura-e-vida"]
 tags: ["Percy Jackson","Disney+","Rick Riordan","Mitologia grega","Fantasia"]
 image: "images/percy-jackson-terceira-temporada-mitologia.svg"
 draft: false

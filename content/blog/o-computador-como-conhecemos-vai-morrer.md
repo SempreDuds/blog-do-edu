@@ -2,7 +2,7 @@
 title: "O computador como conhecemos vai morrer"
 date: 2026-12-26T19:29:00-03:00
 description: "Um artigo de opinião sobre como a inteligência artificial e os dispositivos vestíveis podem transformar nossa relação com os computadores."
-temas: ["tecnologia", "inteligencia-artificial"]
+temas: ["inovacao"]
 tags: ["IA", "Futuro", "Computação", "Tecnologia"]
 editorial: opiniao
 draft: false
