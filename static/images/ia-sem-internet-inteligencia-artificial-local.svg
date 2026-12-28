@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" role="img" aria-labelledby="title desc">
+<title id="title">IA SEM INTERNET?</title><desc id="desc">Chip iluminado no interior de um notebook e conexão interrompida com uma nuvem.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101a25"/><stop offset="1" stop-color="#1d4048"/></linearGradient>
+<linearGradient id="screen" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#172c36"/><stop offset="1" stop-color="#0c1921"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#5ce5ce" stop-opacity=".34"/><stop offset="1" stop-color="#5ce5ce" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#7cb3bf" stroke-opacity=".12"/></pattern>
+</defs>
+<rect width="800" height="420" fill="url(#bg)"/><rect width="800" height="420" fill="url(#grid)"/>
+<circle cx="590" cy="250" r="207" fill="url(#glow)"/>
+<g fill="none" stroke="#8cabb3" stroke-width="2" opacity=".55"><path d="M474 142c-23 0-32-19-23-34 8-13 23-16 36-9 4-26 46-36 61-8 22-9 44 6 42 25-1 16-12 26-30 26Z"/><path d="M520 143v19m0 25v18" stroke-dasharray="5 5"/></g>
+<g stroke="#f6b86f" stroke-width="4" stroke-linecap="round"><path d="m509 167 20 17m0-17-20 17"/></g>
+<g transform="translate(454 195)">
+<rect x="0" y="0" width="292" height="151" rx="10" fill="#6d8891" stroke="#b0d0d7" stroke-width="2"/>
+<rect x="9" y="10" width="274" height="129" rx="6" fill="url(#screen)"/>
+<circle cx="145" cy="75" r="90" fill="url(#glow)"/>
+<g stroke="#62c6bc" stroke-width="2" fill="none" opacity=".74"><path d="M101 47H68L48 27H21M100 65H38M100 92H60L42 111H15M188 47h40l20-18h23M188 66h77M188 92h32l28 20h23"/><path d="M129 30V20m30 10V20m-30 99v12m30-12v12"/></g>
+<g fill="#5ce5ce"><circle cx="21" cy="27" r="3"/><circle cx="38" cy="65" r="3"/><circle cx="15" cy="111" r="3"/><circle cx="271" cy="29" r="3"/><circle cx="265" cy="66" r="3"/><circle cx="271" cy="112" r="3"/></g>
+<rect x="102" y="31" width="85" height="88" rx="11" fill="#1f5656" stroke="#92f2dd" stroke-width="3"/>
+<rect x="115" y="44" width="59" height="62" rx="5" fill="#13282f" stroke="#5ce5ce"/>
+<text x="145" y="84" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="31" font-weight="bold" fill="#ecfff7">IA</text>
+<path d="M-22 155H314L328 171Q326 181 309 181H-17Q-34 181-36 171Z" fill="#607d85" stroke="#99b2b8" stroke-width="2"/><path d="M112 155H180L173 164H119Z" fill="#253942"/>
+</g>
+<path d="M30 40H770" stroke="#79adad" stroke-opacity=".55"/>
+<text x="32" y="28" font-family="DejaVu Sans,sans-serif" font-size="13" letter-spacing="2" font-weight="bold" fill="#a8d9d1">EDU EM PAUTA · INOVAÇÃO</text>
+<rect x="32" y="73" width="7" height="20" fill="#5ce5ce"/>
+<text x="51" y="89" font-family="DejaVu Sans,sans-serif" font-size="17" letter-spacing="2" font-weight="bold" fill="#6ff2d2">TECNOLOGIA LOCAL</text>
+<text x="30" y="164" font-family="DejaVu Sans,sans-serif" font-size="61" font-weight="bold" fill="#f0f5f6">IA SEM</text>
+<text x="30" y="227" font-family="DejaVu Sans,sans-serif" font-size="54" font-weight="bold" fill="#f0f5f6">INTERNET?</text>
+<text x="32" y="273" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#c0d5d6">O que já funciona no</text>
+<text x="32" y="302" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#c0d5d6">seu próprio aparelho.</text>
+<path d="M32 358H397" stroke="#789fa3" stroke-opacity=".6"/>
+<text x="32" y="381" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#a8d9d1">AUTONOMIA · PRIVACIDADE · LIMITES</text>
+<text x="32" y="406" font-family="DejaVu Sans,sans-serif" font-size="10" letter-spacing="1" fill="#8bafba">ILUSTRAÇÃO EDITORIAL · EDU EM PAUTA</text>
+</svg>
