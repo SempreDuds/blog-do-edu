@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111820"/><stop offset="1" stop-color="#252033"/></linearGradient><linearGradient id="paper"><stop stop-color="#d1c3a2"/><stop offset="1" stop-color="#eee1c3"/></linearGradient><pattern id="grain" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M0 32L32 0" stroke="#ffffff" opacity=".025"/></pattern></defs>
+<rect width="800" height="420" fill="url(#bg)"/><rect width="800" height="420" fill="url(#grain)"/>
+<path d="M34 66H766M34 369H766" stroke="#a88a58" stroke-opacity=".5"/>
+<rect x="34" y="25" width="5" height="22" fill="#d2af6f"/>
+<text x="50" y="41" fill="#d2af6f" font-family="DejaVu Sans" font-weight="bold" font-size="15" letter-spacing="2">EDU EM PAUTA · CULTURA E VIDA</text>
+<text x="36" y="116" font-family="DejaVu Sans" font-size="35" font-weight="bold" fill="#faf2de">O LIVRO ERA</text>
+<text x="36" y="161" font-family="DejaVu Sans" font-size="35" font-weight="bold" fill="#faf2de">MELHOR?</text>
+<text x="38" y="205" font-family="DejaVu Sans" font-size="19" fill="#c8c9cf">Jovem Sherlock</text>
+<text x="38" y="234" font-family="DejaVu Sans" font-size="19" fill="#c8c9cf">e Percy Jackson</text>
+<rect x="38" y="266" width="136" height="30" rx="4" fill="#d2af6f"/><text x="106" y="286" font-family="DejaVu Sans" font-size="13" text-anchor="middle" font-weight="bold" fill="#151820">SEM SPOILERS</text>
+<g transform="translate(390 96)">
+<rect x="0" y="0" width="176" height="122" rx="8" fill="#0e121a" stroke="#caac74" stroke-width="2"/><rect x="10" y="10" width="156" height="102" rx="4" fill="#25343c"/>
+<path d="M20 100L66 50L104 86L149 28" stroke="#8dbea6" stroke-width="1.4" fill="none" opacity=".25"/>
+<circle cx="80" cy="55" r="25" fill="none" stroke="#d2af6f" stroke-width="5"/><path d="M99 73l28 27" stroke="#d2af6f" stroke-width="9" stroke-linecap="round"/>
+<rect x="188" y="0" width="176" height="122" rx="8" fill="#0e121a" stroke="#80a7ce" stroke-width="2"/><rect x="198" y="10" width="156" height="102" rx="4" fill="#233450"/>
+<path d="M207 88q18 -18 36 0t36 0t36 0t29 0M207 99q18 -18 36 0t36 0t36 0t29 0" stroke="#75c3d7" stroke-width="2" fill="none"/>
+<path d="M275 21L249 62H271L259 88L307 42H280L292 21Z" fill="#f1d296"/>
+<path d="M89 129L143 165M276 129L220 165" stroke="#d8c39b" opacity=".5" stroke-dasharray="5 6" stroke-width="2"/>
+<g transform="translate(40 148)"><path d="M3 11Q77 -7 142 21Q207 -7 282 11V100Q205 78 142 109Q77 78 3 100Z" fill="#6e5132"/><path d="M12 4Q77 -10 142 16Q207 -10 273 4V91Q205 76 142 101Q77 76 12 91Z" fill="url(#paper)"/><path d="M142 16V101" stroke="#a28d67" stroke-width="2"/>
+<g stroke="#917e5f" opacity=".55" fill="none" stroke-width="2"><path d="M30 24Q77 15 127 32M30 39Q77 30 127 47M30 54Q77 45 127 62M30 69Q77 60 127 77M157 32Q207 15 255 24M157 47Q207 30 255 39M157 62Q207 45 255 54M157 77Q207 60 255 69"/></g></g>
+</g>
+<text x="35" y="395" fill="#aeb5bf" font-size="12" font-family="DejaVu Sans" letter-spacing="1.5">LIVROS · SÉRIES · ADAPTAÇÕES</text>
+<text x="765" y="395" text-anchor="end" fill="#aeb5bf" font-size="12" font-family="DejaVu Sans">30 DE DEZEMBRO DE 2026</text></svg>
