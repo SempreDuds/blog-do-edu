@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="800" height="420" viewBox="0 0 800 420">
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101726"/><stop offset="1" stop-color="#1a1324"/></linearGradient>
+<linearGradient id="silver" x2="1" y2="1"><stop stop-color="#f0f5fb"/><stop offset=".36" stop-color="#94a6bf"/><stop offset=".65" stop-color="#263447"/><stop offset="1" stop-color="#dbe3ea"/></linearGradient>
+<radialGradient id="blue"><stop stop-color="#cbf8ff"/><stop offset=".42" stop-color="#32c5ff"/><stop offset="1" stop-color="#143e9b"/></radialGradient>
+<radialGradient id="red"><stop stop-color="#fff1ce"/><stop offset=".42" stop-color="#ff824d"/><stop offset="1" stop-color="#a72a41"/></radialGradient>
+<radialGradient id="flash"><stop stop-color="#fffad0"/><stop offset=".4" stop-color="#ffce58" stop-opacity=".7"/><stop offset="1" stop-color="#ff8a36" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#a8c3db" stroke-opacity=".07"/></pattern>
+<g id="ring">
+<path d="M0 -72 L17 -57 L42 -62 L48 -39 L67 -27 L60 -6 L74 14 L55 31 L52 54 L27 56 L9 73 L-12 59 L-37 66 L-48 46 L-70 34 L-62 10 L-75 -9 L-57 -29 L-59 -51 L-35 -54 L-17 -72 Z" fill="url(#silver)" stroke="#f6faff" stroke-width="1.7"/>
+<circle r="49" fill="#111827" stroke="#b6c3d3" stroke-width="3"/><circle r="42" fill="currentColor" stroke="#d9e9f2" stroke-width="2"/>
+<path d="M-27 24L-20 -23L0 -8L26 -30L14 4L28 22L0 13Z" fill="#f7fbff" opacity=".8"/>
+<circle r="13" fill="#d5e3ef" stroke="#1f2937" stroke-width="2"/><circle r="6" fill="#253149"/>
+</g>
+</defs>
+<rect width="800" height="420" fill="url(#bg)"/><rect width="800" height="420" fill="url(#grid)"/>
+<path d="M34 66H766M34 369H766" stroke="#52657e" stroke-opacity=".75"/>
+<rect x="34" y="25" width="5" height="22" fill="#f2c453"/>
+<text x="50" y="41" fill="#f2c453" font-family="DejaVu Sans" font-weight="bold" font-size="15" letter-spacing="1.8">EDU EM PAUTA · CULTURA E VIDA</text>
+<text x="36" y="119" fill="#f7f9ff" font-family="DejaVu Sans" font-size="42" font-style="italic" font-weight="bold">BEYBLADE</text>
+<text x="34" y="177" fill="#55d9ff" font-family="DejaVu Sans" font-size="53" font-style="italic" font-weight="bold">VOLTOU!</text>
+<text x="38" y="248" fill="#f2c453" font-family="DejaVu Sans" font-size="55" font-weight="bold">56 MIL+</text>
+<text x="40" y="276" fill="#d1d9e9" font-family="DejaVu Sans" font-size="15" font-weight="bold">INSCRIÇÕES NO CIRCUITO</text>
+<text x="40" y="301" fill="#d1d9e9" font-family="DejaVu Sans" font-size="15">Mundial 2026 · Brasil na arena</text>
+<g transform="translate(574 220)">
+<ellipse rx="185" ry="125" fill="#111c31" stroke="#44596d" stroke-width="2"/>
+<ellipse rx="170" ry="108" fill="none" stroke="#a7bfd5" stroke-width="6" stroke-dasharray="8 7" opacity=".42"/>
+<ellipse rx="145" ry="86" fill="none" stroke="#2b4265" stroke-width="2"/>
+<path d="M-174 -8Q-138 -86 -36 -70T124 -31" fill="none" stroke="#1aaefa" stroke-width="7" stroke-linecap="round" opacity=".7"/>
+<path d="M169 20Q126 100 46 69T-124 23" fill="none" stroke="#ff7250" stroke-width="7" stroke-linecap="round" opacity=".7"/>
+<path d="M-174 4Q-107 -59 -55 -39Q-22 -27 -15 -2" fill="none" stroke="#a5f3ff" stroke-width="3"/>
+<path d="M170 8Q119 61 72 37Q40 24 17 4" fill="none" stroke="#ffc075" stroke-width="3"/>
+<circle r="67" fill="url(#flash)"/>
+<g transform="translate(-76 -31) rotate(14) scale(.91 .72)" color="#218bd7"><use xlink:href="#ring"/><circle r="40" fill="url(#blue)" opacity=".28"/></g>
+<g transform="translate(77 29) rotate(-18) scale(.91 .72)" color="#da4e36"><use xlink:href="#ring"/><circle r="40" fill="url(#red)" opacity=".28"/></g>
+<path d="M-7 -27L4 -10L26 -20L15 4L33 15L8 15L0 38L-8 15L-31 21L-17 1L-32 -16L-9 -10Z" fill="#fff3a6"/>
+<g stroke="#ffdb7d" stroke-width="3" stroke-linecap="round"><path d="M10 -34L16 -48M-25 -27L-38 -40M26 10L43 16M-10 31L-18 48M25 -20L42 -26"/></g>
+</g>
+<text x="36" y="395" fill="#b9c7d9" font-family="DejaVu Sans" font-size="12" letter-spacing="1.2">GEAR SPORTS · ANIME · COMPETIÇÃO</text>
+<text x="766" y="395" text-anchor="end" fill="#b9c7d9" font-family="DejaVu Sans" font-size="12">30 DE DEZEMBRO DE 2026</text>
+</svg>
