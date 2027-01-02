@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101b24"/><stop offset="1" stop-color="#17383a"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#a0f0ce" stroke-opacity=".07" fill="none"/></pattern>
+</defs>
+<rect width="800" height="420" fill="url(#bg)"/><rect width="800" height="420" fill="url(#grid)"/>
+<g font-family="DejaVu Sans,sans-serif">
+<text x="36" y="43" font-size="16" font-weight="bold" fill="#b6e7d1" letter-spacing="2">EDU EM PAUTA · ESPORTES</text>
+<path d="M36 61H764" stroke="#8bd0b5" opacity=".35"/>
+<text x="36" y="119" font-size="44" font-weight="bold" fill="#fff">CORRER SEM PARAR</text>
+<text x="37" y="151" font-size="21" fill="#c5e4db">O progresso que o ritmo médio esconde</text>
+<rect x="36" y="182" width="728" height="180" rx="20" fill="#0c1820" stroke="#497769"/>
+<g fill="none" stroke-linecap="round">
+<path d="M83 302H716" stroke="#304b4e" stroke-width="19"/>
+<path d="M83 302H340" stroke="#7dc6ad" stroke-width="19"/>
+<path d="M83 329H716" stroke="#304b4e" stroke-width="13"/>
+<path d="M83 329H468" stroke="#d8f795" stroke-width="13"/>
+</g>
+<text x="82" y="222" font-size="14" fill="#91bdb3" letter-spacing="2">TREINO A</text>
+<text x="82" y="278" font-size="56" font-weight="bold" fill="#9ee2c6">4 min</text>
+<path d="M357 250H425l-17-17m17 17-17 17" fill="none" stroke="#668e82" stroke-width="3" stroke-linecap="round"/>
+<text x="468" y="222" font-size="14" fill="#c1e89a" letter-spacing="2">TREINO B</text>
+<text x="468" y="278" font-size="56" font-weight="bold" fill="#d8f795">6 min</text>
+<text x="36" y="394" font-size="15" fill="#adc9c5">EXEMPLO ILUSTRATIVO · TEMPO CONTÍNUO CONFORTÁVEL</text>
+</g></svg>
